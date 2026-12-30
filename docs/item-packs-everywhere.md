@@ -35,7 +35,7 @@ Everyone in a room uses the new version, so we can add to the messages instead o
 2. **Joining a room.** A joining player gets every other player's pack. That needs a second part after the original 30 item list.
 3. **The host's copy.** Whoever plays the server's part must know all 45 slots, or it will refuse items it has never heard of.
 4. **The three items.** Rico's Blessing, Elly's Grace and Soul of Heathcliff need to work online, once per character and in order, as they do offline.
-5. **Every list.** The game's menus had room for 30 to 33 items. The PC version already shows longer lists; new menus must do the same.
+5. **Every list.** The game's menus had room for 30 to 33 items. On PC, the shop, bank, mag and equip menus still show only the first 30.
 6. **Battle and Challenge mode** use their own packs. Items must not cross over.
 
 Connecting to an ordinary server with players of the original game means going back to 30 and the pocket idea.
