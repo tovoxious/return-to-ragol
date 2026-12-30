@@ -1,0 +1,28 @@
+{
+  "note": "Release 1.2.1c5 (1.2.0c5 had ELYSION 15, DRAGON'S CLAW 25 and TWIN BLAZE always 15; GMK found those too strong, 2026-11-15). One row per weapon tech, one or two patched words of PsoV3.dol each (Wide and Native hold the same words at the same addresses). level is the shown level tovox picked; the instruction gets level minus 1 (li rD,level-1). kind literal: the word is an li with a fixed level now; kind random: the word copies the level rolled after each cast (mr, or DRAGON'S CLAW's addi) and becomes a fixed li; kind random_range (TWIN BLAZE): the level is still rolled, between level and max_level: the mr becomes addi rD,r3,level-1 and the roll range word (li r4,N at range_address, original range_original, its next call is the range setter 0x80121CB0) becomes N = max_level - level + 1. register is the register the tech factory reads the level from; original is the word now in the game; factory is the tech factory the next bl after the word calls. Evidence: docs/research/game-program.md. SOUL EATER shares SOUL BANISH's item class, but tovox reports (2026-11-15) that it does not cast Megid in normal play: checklist R3 step 4 confirms it.",
+  "rows": [
+    {"weapon": "SOUL BANISH", "tech": "Megid", "level": 25, "kind": "literal", "address": "8012D31C", "register": 6, "original": "38C00000", "factory": "80235638"},
+    {"weapon": "ELYSION", "tech": "Foie", "level": 12, "kind": "literal", "address": "80127ABC", "register": 6, "original": "38C00005", "factory": "802300EC"},
+    {"weapon": "TECHNICAL CROZIER", "tech": "Barta", "level": 20, "kind": "literal", "address": "8012F528", "register": 6, "original": "38C00003", "factory": "8022B89C"},
+    {"weapon": "CADUCEUS", "tech": "Foie", "level": 25, "kind": "literal", "address": "80122BB8", "register": 6, "original": "38C00003", "factory": "802300EC"},
+    {"weapon": "MAGICAL PIECE", "tech": "Zonde", "level": 25, "kind": "literal", "address": "80127778", "register": 6, "original": "38C00003", "factory": "8023C65C"},
+    {"weapon": "S-RED'S BLADE", "tech": "Deband", "level": 6, "kind": "literal", "address": "8012EADC", "register": 5, "original": "38A00002", "factory": "8022F690"},
+    {"weapon": "S-RED'S BLADE", "tech": "Shifta", "level": 6, "kind": "literal", "address": "8012EAF0", "register": 5, "original": "38A00002", "factory": "8023AE3C"},
+    {"weapon": "KAMUI", "tech": "Jellen", "level": 7, "kind": "literal", "address": "80127928", "register": 6, "original": "38C00004", "factory": "80233694"},
+    {"weapon": "KAMUI", "tech": "Zalure", "level": 7, "kind": "literal", "address": "80127940", "register": 6, "original": "38C00004", "factory": "8023C15C"},
+    {"weapon": "HILDEBEAR'S CANE", "tech": "Foie", "level": 15, "kind": "random", "address": "801219CC", "register": 6, "original": "7C661B78", "factory": "802300EC"},
+    {"weapon": "HILDEBLUE'S CANE", "tech": "Gibarta", "level": 20, "kind": "random", "address": "80122648", "register": 6, "original": "7C661B78", "factory": "80230AF0"},
+    {"weapon": "TWIN BLAZE", "tech": "Gifoie", "level": 7, "max_level": 10, "kind": "random_range", "address": "80125C38", "register": 5, "original": "7C651B78", "factory": "802314FC", "range_address": "80125E08", "range_original": "3880000A"},
+    {"weapon": "DRAGON'S CLAW", "tech": "Foie", "level": 20, "kind": "random", "address": "80125208", "register": 6, "original": "38C60002", "factory": "802300EC"},
+    {"weapon": "EVIL CURST", "tech": "Megid", "level": 25, "kind": "random", "address": "80124338", "register": 6, "original": "7C661B78", "factory": "80235638"}
+  ],
+  "test_drops_note": "Test builds only (python -m ragol.rename --tech --test-drops, never a release): Episode 1 Normal, every section ID, slot k of each box area drops the k-th listed item (rates drops.TEST_RATES by slot); a slot that is not listed stays as it is. Forest 1 and Cave 1 are what tovox asked for; the others make sure every pick can be played; Mines 1 has the three item packs because the saved test character has none.",
+  "test_drops": {
+    "Box-Forest1": [["001101", "SOUL BANISH"], ["001100", "SOUL EATER"], ["005400", "HILDEBLUE'S CANE"]],
+    "Box-Cave1": [["005E00", "TWIN BLAZE"], ["006200", "S-RED'S BLADE"]],
+    "Box-Forest2": [["002C00", "ELYSION"], ["002500", "TECHNICAL CROZIER"], ["002200", "CADUCEUS"]],
+    "Box-Cave2": [["002400", "MAGICAL PIECE"], ["005A00", "KAMUI"], ["005300", "HILDEBEAR'S CANE"]],
+    "Box-Cave3": [["006000", "DRAGON'S CLAW"], ["005100", "EVIL CURST"]],
+    "Box-Mine1": [["031103", "Rico's Blessing"], ["031104", "Elly's Grace"], ["031105", "Soul of Heathcliff"]]
+  }
+}

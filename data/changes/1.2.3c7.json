@@ -1,0 +1,41 @@
+{
+  "release": "1.2.3c7",
+  "base": "1.2.2c6",
+  "note": "GMK's requests, 2026-11-23 (our work notes, section 4). Built by python -m ragol.release from the 1.2.2c6 images. Every change names what the base holds; the build refuses to write anything if one does not match. Drop rates are newserv fractions and must be storable exactly (13/8192 and 13/4096 are the storable rates closest to GMK's 1/640 and 1/320). Enemy keys are newserv's (the Ultimate names: GILLCHIC is Gillchich, SO_DIMENIAN is Del-D, RAG_RAPPY is El Rappy). section_ids \"all\" means all ten.",
+  "drops": [
+    {"why": "Gillchich ELECTRO FRAME: Greenill and Whitill stay at 1/256, the other eight go down to about 1/640",
+     "episode": 2, "difficulty": "Ultimate", "enemy": "GILLCHIC", "item": "010132", "item_name": "ELECTRO FRAME",
+     "section_ids": ["Viridia", "Skyly", "Bluefull", "Purplenum", "Pinkal", "Redria", "Oran", "Yellowboze"],
+     "old_rate": "1/512", "new_rate": "13/8192"},
+    {"why": "Sinow Zoa Book of KATANA3: Viridia and Redria stay at 1/128, the other eight go down to about 1/320",
+     "episode": 2, "difficulty": "Ultimate", "enemy": "SINOW_ZOA", "item": "031102", "item_name": "Book of KATANA3",
+     "section_ids": ["Greenill", "Skyly", "Bluefull", "Purplenum", "Pinkal", "Oran", "Yellowboze", "Whitill"],
+     "old_rate": "1/256", "new_rate": "13/4096"},
+    {"why": "Del-D PROPHETS OF MOTAV: Oran gets 2x",
+     "episode": 1, "difficulty": "Ultimate", "enemy": "SO_DIMENIAN", "item": "006E00", "item_name": "PROPHETS OF MOTAV",
+     "section_ids": ["Oran"], "old_rate": "1/512", "new_rate": "1/256"},
+    {"why": "El Rappy Easter Egg, Episode 1: 1/32 for everyone",
+     "episode": 1, "difficulty": "Ultimate", "enemy": "RAG_RAPPY", "item": "031501", "item_name": "Easter Egg",
+     "section_ids": "all", "old_rate": "1/16", "new_rate": "1/32"},
+    {"why": "El Rappy Easter Egg, Episode 2: 1/16 for everyone",
+     "episode": 2, "difficulty": "Ultimate", "enemy": "RAG_RAPPY", "item": "031501", "item_name": "Easter Egg",
+     "section_ids": "all", "old_rate": "1/8", "new_rate": "1/16"}
+  ],
+  "renames": [
+    {"why": "GMK's rename; only this code (the seven inscription variants 010274 to 01027A keep WHITE RING); the description stays",
+     "code": "010273", "old_name": "WHITE RING", "new_name": "ANTI-DARK RING"},
+    {"why": "GMK's rename; only this code (01027C to 010282 keep BLACK RING); the description stays",
+     "code": "01027B", "old_name": "BLACK RING", "new_name": "ANTI-LIGHT RING"}
+  ],
+  "dol_words": [
+    {"weapon": "PSYCHO WAND", "tech": "Foie", "level": 27, "kind": "literal", "address": "8012B980", "register": 6, "original": "38C0000A", "factory": "802300EC"},
+    {"weapon": "PSYCHO WAND", "tech": "Zonde", "level": 27, "kind": "literal", "address": "8012B968", "register": 6, "original": "38C0000A", "factory": "8023C65C"},
+    {"weapon": "PSYCHO WAND", "tech": "Barta", "level": 27, "kind": "literal", "address": "8012B998", "register": 6, "original": "38C0000A", "factory": "8022B89C"},
+    {"weapon": "THE SIGH OF A GOD", "tech": "Gizonde", "level": 20, "kind": "random", "address": "8012F980", "register": 6, "original": "7C661B78", "factory": "802324E8"}
+  ],
+  "code": {
+    "why": "split screen fix (tovox, 2026-11-25): each memory card keeps its own table of items 31 and up, the item pack is off online, a save writes only the record its session loaded; tested in Dolphin as S4 (our work notes)",
+    "base_section_sha256": "941235fb438d81f24001a87f2c6f6a12807a96dc4be73eb8df20f22e439e8580",
+    "section_sha256": "aac9bacedce57fe96153e42ced9cc1798f64a2ce2906ca4b5b2068f051e07b61"
+  }
+}

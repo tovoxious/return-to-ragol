@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ragol"
+version = "0.1.0"
+description = "Item Pack expansion romhack for Return to Ragol (Rico's Blessing, Elly's Grace, Soul of Heathcliff)"
+requires-python = ">=3.12"
+dependencies = [
+    "keystone-engine==0.9.2",
+    "capstone==5.0.7",
+    "unicorn==2.1.4",
+    "pillow==13.0.0",
+]
+
+[project.optional-dependencies]
+dev = ["pytest"]
+
+[tool.setuptools]
+packages = ["ragol", "ragol.maps"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-p no:faulthandler"  # Unicorn on Windows handles an access violation itself during mem_map; pytest would print it
+pythonpath = ["."]
+markers = [
+    "needs_iso: needs the original ISO named in local.json",
+    "needs_newserv: needs the newserv executable named in local.json",
+]

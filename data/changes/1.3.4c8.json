@@ -1,0 +1,448 @@
+{
+  "release": "1.3.4c8",
+  "base": "1.3.3c8",
+  "note": "tovox, 2026-12-29: a fix release for both discs, built by python -m ragol.release from the 1.3.3c8 images. Each word names the one disc it is for. Widescreen: the bank no longer damages the 31st item of the deposit list, and the server name is ragol.org as on Native. Native: holding a button moves quest talk on, the Decoction resets the materials used, and the player can step back and walk with enemies near, as on Widescreen (copied word for word). Evidence in docs/research/game-program.md (Bank deposit amount on Widescreen, Server name, Faster quest talk, Decoction and Movement on Native).",
+  "dol_patches": [
+    {
+      "address": "0x804F41A4",
+      "old": "0x901F0378",
+      "new": "0x901F051C",
+      "disc": "Wide",
+      "why": "tovox, 2026-12-29 (a TWIN CHAKRAM lost Machine 75 in the Common Bank): GMK's Widescreen bank stacking fix sets the deposit amount to 1 at the old field 0x378, which our 45 entry deposit window moved to 0x51C; 0x378 is now inside the 31st list entry, so a 31st item lost bytes 4 to 7. stw r0, 0x378(r31) becomes stw r0, 0x51C(r31)"
+    },
+    {
+      "address": "0x8043EDA0",
+      "old": "0x67616D65",
+      "new": "0x7261676F",
+      "disc": "Wide",
+      "why": "tovox, 2026-12-29: the server name ragol.org as on the Native disc (word 1 of 7 of game04.st-pso.games.sega.net)"
+    },
+    {
+      "address": "0x8043EDA4",
+      "old": "0x30342E73",
+      "new": "0x6C2E6F72",
+      "disc": "Wide",
+      "why": "tovox, 2026-12-29: the server name ragol.org as on the Native disc (word 2 of 7 of game04.st-pso.games.sega.net)"
+    },
+    {
+      "address": "0x8043EDA8",
+      "old": "0x742D7073",
+      "new": "0x67000000",
+      "disc": "Wide",
+      "why": "tovox, 2026-12-29: the server name ragol.org as on the Native disc (word 3 of 7 of game04.st-pso.games.sega.net)"
+    },
+    {
+      "address": "0x8043EDAC",
+      "old": "0x6F2E6761",
+      "new": "0x00000000",
+      "disc": "Wide",
+      "why": "tovox, 2026-12-29: the server name ragol.org as on the Native disc (word 4 of 7 of game04.st-pso.games.sega.net)"
+    },
+    {
+      "address": "0x8043EDB0",
+      "old": "0x6D65732E",
+      "new": "0x00000000",
+      "disc": "Wide",
+      "why": "tovox, 2026-12-29: the server name ragol.org as on the Native disc (word 5 of 7 of game04.st-pso.games.sega.net)"
+    },
+    {
+      "address": "0x8043EDB4",
+      "old": "0x73656761",
+      "new": "0x00000000",
+      "disc": "Wide",
+      "why": "tovox, 2026-12-29: the server name ragol.org as on the Native disc (word 6 of 7 of game04.st-pso.games.sega.net)"
+    },
+    {
+      "address": "0x8043EDB8",
+      "old": "0x2E6E6574",
+      "new": "0x00000000",
+      "disc": "Wide",
+      "why": "tovox, 2026-12-29: the server name ragol.org as on the Native disc (word 7 of 7 of game04.st-pso.games.sega.net)"
+    },
+    {
+      "address": "0x801F58BC",
+      "old": "0x41820234",
+      "new": "0x482FE4BC",
+      "disc": "Native",
+      "why": "tovox, 2026-12-29: holding a button moves quest talk on, as on the Widescreen disc: beq past the talk becomes b 0x804F3D78"
+    },
+    {
+      "address": "0x804F3D78",
+      "old": "0x412E0A00",
+      "new": "0x40820020",
+      "disc": "Native",
+      "why": "tovox, 2026-12-29: GMK's held button check from the Widescreen disc, over the L2 cache error text it also replaces there"
+    },
+    {
+      "address": "0x804F3D7C",
+      "old": "0x54686520",
+      "new": "0x3C608050",
+      "disc": "Native",
+      "why": "tovox, 2026-12-29: GMK's held button check from the Widescreen disc, over the L2 cache error text it also replaces there"
+    },
+    {
+      "address": "0x804F3D80",
+      "old": "0x666F6C6C",
+      "new": "0x6063E228",
+      "disc": "Native",
+      "why": "tovox, 2026-12-29: GMK's held button check from the Widescreen disc, over the L2 cache error text it also replaces there"
+    },
+    {
+      "address": "0x804F3D84",
+      "old": "0x6F77696E",
+      "new": "0x38800002",
+      "disc": "Native",
+      "why": "tovox, 2026-12-29: GMK's held button check from the Widescreen disc, over the L2 cache error text it also replaces there"
+    },
+    {
+      "address": "0x804F3D88",
+      "old": "0x67206572",
+      "new": "0x4BCB30D9",
+      "disc": "Native",
+      "why": "tovox, 2026-12-29: GMK's held button check from the Widescreen disc, over the L2 cache error text it also replaces there"
+    },
+    {
+      "address": "0x804F3D8C",
+      "old": "0x726F7273",
+      "new": "0x2C030000",
+      "disc": "Native",
+      "why": "tovox, 2026-12-29: GMK's held button check from the Widescreen disc, over the L2 cache error text it also replaces there"
+    },
+    {
+      "address": "0x804F3D90",
+      "old": "0x20686176",
+      "new": "0x40820008",
+      "disc": "Native",
+      "why": "tovox, 2026-12-29: GMK's held button check from the Widescreen disc, over the L2 cache error text it also replaces there"
+    },
+    {
+      "address": "0x804F3D94",
+      "old": "0x65206265",
+      "new": "0x4BD01D5C",
+      "disc": "Native",
+      "why": "tovox, 2026-12-29: GMK's held button check from the Widescreen disc, over the L2 cache error text it also replaces there"
+    },
+    {
+      "address": "0x804F3D98",
+      "old": "0x656E2064",
+      "new": "0x4BD01B28",
+      "disc": "Native",
+      "why": "tovox, 2026-12-29: GMK's held button check from the Widescreen disc, over the L2 cache error text it also replaces there"
+    },
+    {
+      "address": "0x801CEDF0",
+      "old": "0x4081000C",
+      "new": "0x4800000C",
+      "disc": "Native",
+      "why": "tovox, 2026-12-29: the Movement patch (Ralf and Aleron Ives, newserv Movement.s), as on the Widescreen disc: in apply_movement_if_ready the ble becomes b +0xC"
+    },
+    {
+      "address": "0x801CFCE0",
+      "old": "0x41820014",
+      "new": "0x48000014",
+      "disc": "Native",
+      "why": "tovox, 2026-12-29: the Movement patch, as on the Widescreen disc: in update_combat_stats the beq becomes b +0x14"
+    },
+    {
+      "address": "0x80353220",
+      "old": "0x7C7F1B78",
+      "new": "0x880300EE",
+      "disc": "Native",
+      "why": "tovox, 2026-12-29: the Decoction patch (Ralf and Aleron Ives, newserv Decoction.s, with GMK's sixth entry) from the Widescreen disc, word for word, over the tool use effect dispatch of apply_use_effect"
+    },
+    {
+      "address": "0x80353224",
+      "old": "0x38C10010",
+      "new": "0x2800000B",
+      "disc": "Native",
+      "why": "tovox, 2026-12-29: the Decoction patch (Ralf and Aleron Ives, newserv Decoction.s, with GMK's sixth entry) from the Widescreen disc, word for word, over the tool use effect dispatch of apply_use_effect"
+    },
+    {
+      "address": "0x80353228",
+      "old": "0x38A5FFFC",
+      "new": "0x40820144",
+      "disc": "Native",
+      "why": "tovox, 2026-12-29: the Decoction patch (Ralf and Aleron Ives, newserv Decoction.s, with GMK's sixth entry) from the Widescreen disc, word for word, over the tool use effect dispatch of apply_use_effect"
+    },
+    {
+      "address": "0x8035322C",
+      "old": "0x7C0903A6",
+      "new": "0x83E300F0",
+      "disc": "Native",
+      "why": "tovox, 2026-12-29: the Decoction patch (Ralf and Aleron Ives, newserv Decoction.s, with GMK's sixth entry) from the Widescreen disc, word for word, over the tool use effect dispatch of apply_use_effect"
+    },
+    {
+      "address": "0x80353230",
+      "old": "0x80650004",
+      "new": "0x38000000",
+      "disc": "Native",
+      "why": "tovox, 2026-12-29: the Decoction patch (Ralf and Aleron Ives, newserv Decoction.s, with GMK's sixth entry) from the Widescreen disc, word for word, over the tool use effect dispatch of apply_use_effect"
+    },
+    {
+      "address": "0x80353234",
+      "old": "0x84050008",
+      "new": "0x60000000",
+      "disc": "Native",
+      "why": "tovox, 2026-12-29: the Decoction patch (Ralf and Aleron Ives, newserv Decoction.s, with GMK's sixth entry) from the Widescreen disc, word for word, over the tool use effect dispatch of apply_use_effect"
+    },
+    {
+      "address": "0x80353238",
+      "old": "0x90660004",
+      "new": "0x38800374",
+      "disc": "Native",
+      "why": "tovox, 2026-12-29: the Decoction patch (Ralf and Aleron Ives, newserv Decoction.s, with GMK's sixth entry) from the Widescreen disc, word for word, over the tool use effect dispatch of apply_use_effect"
+    },
+    {
+      "address": "0x8035323C",
+      "old": "0x94060008",
+      "new": "0x38A00D38",
+      "disc": "Native",
+      "why": "tovox, 2026-12-29: the Decoction patch (Ralf and Aleron Ives, newserv Decoction.s, with GMK's sixth entry) from the Widescreen disc, word for word, over the tool use effect dispatch of apply_use_effect"
+    },
+    {
+      "address": "0x80353240",
+      "old": "0x4200FFF0",
+      "new": "0x48000061",
+      "disc": "Native",
+      "why": "tovox, 2026-12-29: the Decoction patch (Ralf and Aleron Ives, newserv Decoction.s, with GMK's sixth entry) from the Widescreen disc, word for word, over the tool use effect dispatch of apply_use_effect"
+    },
+    {
+      "address": "0x80353244",
+      "old": "0x80050004",
+      "new": "0x38A00D3A",
+      "disc": "Native",
+      "why": "tovox, 2026-12-29: the Decoction patch (Ralf and Aleron Ives, newserv Decoction.s, with GMK's sixth entry) from the Widescreen disc, word for word, over the tool use effect dispatch of apply_use_effect"
+    },
+    {
+      "address": "0x80353248",
+      "old": "0x7FE3FB78",
+      "new": "0x48000059",
+      "disc": "Native",
+      "why": "tovox, 2026-12-29: the Decoction patch (Ralf and Aleron Ives, newserv Decoction.s, with GMK's sixth entry) from the Widescreen disc, word for word, over the tool use effect dispatch of apply_use_effect"
+    },
+    {
+      "address": "0x8035324C",
+      "old": "0x81E40000",
+      "new": "0x38A00D3C",
+      "disc": "Native",
+      "why": "tovox, 2026-12-29: the Decoction patch (Ralf and Aleron Ives, newserv Decoction.s, with GMK's sixth entry) from the Widescreen disc, word for word, over the tool use effect dispatch of apply_use_effect"
+    },
+    {
+      "address": "0x80353250",
+      "old": "0x90060004",
+      "new": "0x48000051",
+      "disc": "Native",
+      "why": "tovox, 2026-12-29: the Decoction patch (Ralf and Aleron Ives, newserv Decoction.s, with GMK's sixth entry) from the Widescreen disc, word for word, over the tool use effect dispatch of apply_use_effect"
+    },
+    {
+      "address": "0x80353254",
+      "old": "0x82040004",
+      "new": "0x38A00D40",
+      "disc": "Native",
+      "why": "tovox, 2026-12-29: the Decoction patch (Ralf and Aleron Ives, newserv Decoction.s, with GMK's sixth entry) from the Widescreen disc, word for word, over the tool use effect dispatch of apply_use_effect"
+    },
+    {
+      "address": "0x80353258",
+      "old": "0x82240008",
+      "new": "0x48000049",
+      "disc": "Native",
+      "why": "tovox, 2026-12-29: the Decoction patch (Ralf and Aleron Ives, newserv Decoction.s, with GMK's sixth entry) from the Widescreen disc, word for word, over the tool use effect dispatch of apply_use_effect"
+    },
+    {
+      "address": "0x8035325C",
+      "old": "0x8244000C",
+      "new": "0x38A00D44",
+      "disc": "Native",
+      "why": "tovox, 2026-12-29: the Decoction patch (Ralf and Aleron Ives, newserv Decoction.s, with GMK's sixth entry) from the Widescreen disc, word for word, over the tool use effect dispatch of apply_use_effect"
+    },
+    {
+      "address": "0x80353260",
+      "old": "0x82640010",
+      "new": "0x48000041",
+      "disc": "Native",
+      "why": "tovox, 2026-12-29: the Decoction patch (Ralf and Aleron Ives, newserv Decoction.s, with GMK's sixth entry) from the Widescreen disc, word for word, over the tool use effect dispatch of apply_use_effect"
+    },
+    {
+      "address": "0x80353264",
+      "old": "0x82840014",
+      "new": "0x38A00D42",
+      "disc": "Native",
+      "why": "tovox, 2026-12-29: the Decoction patch (Ralf and Aleron Ives, newserv Decoction.s, with GMK's sixth entry) from the Widescreen disc, word for word, over the tool use effect dispatch of apply_use_effect"
+    },
+    {
+      "address": "0x80353268",
+      "old": "0x82A40018",
+      "new": "0x48000039",
+      "disc": "Native",
+      "why": "tovox, 2026-12-29: the Decoction patch (Ralf and Aleron Ives, newserv Decoction.s, with GMK's sixth entry) from the Widescreen disc, word for word, over the tool use effect dispatch of apply_use_effect"
+    },
+    {
+      "address": "0x8035326C",
+      "old": "0x82C4001C",
+      "new": "0x7FE3FB78",
+      "disc": "Native",
+      "why": "tovox, 2026-12-29: the Decoction patch (Ralf and Aleron Ives, newserv Decoction.s, with GMK's sixth entry) from the Widescreen disc, word for word, over the tool use effect dispatch of apply_use_effect"
+    },
+    {
+      "address": "0x80353270",
+      "old": "0x82E40020",
+      "new": "0x4BE6313D",
+      "disc": "Native",
+      "why": "tovox, 2026-12-29: the Decoction patch (Ralf and Aleron Ives, newserv Decoction.s, with GMK's sixth entry) from the Widescreen disc, word for word, over the tool use effect dispatch of apply_use_effect"
+    },
+    {
+      "address": "0x80353274",
+      "old": "0x83040024",
+      "new": "0xA01F032C",
+      "disc": "Native",
+      "why": "tovox, 2026-12-29: the Decoction patch (Ralf and Aleron Ives, newserv Decoction.s, with GMK's sixth entry) from the Widescreen disc, word for word, over the tool use effect dispatch of apply_use_effect"
+    },
+    {
+      "address": "0x80353278",
+      "old": "0x83240028",
+      "new": "0xA07F02B8",
+      "disc": "Native",
+      "why": "tovox, 2026-12-29: the Decoction patch (Ralf and Aleron Ives, newserv Decoction.s, with GMK's sixth entry) from the Widescreen disc, word for word, over the tool use effect dispatch of apply_use_effect"
+    },
+    {
+      "address": "0x8035327C",
+      "old": "0x8344002C",
+      "new": "0x7C001840",
+      "disc": "Native",
+      "why": "tovox, 2026-12-29: the Decoction patch (Ralf and Aleron Ives, newserv Decoction.s, with GMK's sixth entry) from the Widescreen disc, word for word, over the tool use effect dispatch of apply_use_effect"
+    },
+    {
+      "address": "0x80353280",
+      "old": "0x83640030",
+      "new": "0x40810008",
+      "disc": "Native",
+      "why": "tovox, 2026-12-29: the Decoction patch (Ralf and Aleron Ives, newserv Decoction.s, with GMK's sixth entry) from the Widescreen disc, word for word, over the tool use effect dispatch of apply_use_effect"
+    },
+    {
+      "address": "0x80353284",
+      "old": "0x83840034",
+      "new": "0xB07F032C",
+      "disc": "Native",
+      "why": "tovox, 2026-12-29: the Decoction patch (Ralf and Aleron Ives, newserv Decoction.s, with GMK's sixth entry) from the Widescreen disc, word for word, over the tool use effect dispatch of apply_use_effect"
+    },
+    {
+      "address": "0x80353288",
+      "old": "0x83A40038",
+      "new": "0xA01F032E",
+      "disc": "Native",
+      "why": "tovox, 2026-12-29: the Decoction patch (Ralf and Aleron Ives, newserv Decoction.s, with GMK's sixth entry) from the Widescreen disc, word for word, over the tool use effect dispatch of apply_use_effect"
+    },
+    {
+      "address": "0x8035328C",
+      "old": "0x83C4003C",
+      "new": "0xA07F02BA",
+      "disc": "Native",
+      "why": "tovox, 2026-12-29: the Decoction patch (Ralf and Aleron Ives, newserv Decoction.s, with GMK's sixth entry) from the Widescreen disc, word for word, over the tool use effect dispatch of apply_use_effect"
+    },
+    {
+      "address": "0x80353290",
+      "old": "0x81840040",
+      "new": "0x7C001840",
+      "disc": "Native",
+      "why": "tovox, 2026-12-29: the Decoction patch (Ralf and Aleron Ives, newserv Decoction.s, with GMK's sixth entry) from the Widescreen disc, word for word, over the tool use effect dispatch of apply_use_effect"
+    },
+    {
+      "address": "0x80353294",
+      "old": "0x81640044",
+      "new": "0x40810008",
+      "disc": "Native",
+      "why": "tovox, 2026-12-29: the Decoction patch (Ralf and Aleron Ives, newserv Decoction.s, with GMK's sixth entry) from the Widescreen disc, word for word, over the tool use effect dispatch of apply_use_effect"
+    },
+    {
+      "address": "0x80353298",
+      "old": "0x81440048",
+      "new": "0xB07F032E",
+      "disc": "Native",
+      "why": "tovox, 2026-12-29: the Decoction patch (Ralf and Aleron Ives, newserv Decoction.s, with GMK's sixth entry) from the Widescreen disc, word for word, over the tool use effect dispatch of apply_use_effect"
+    },
+    {
+      "address": "0x8035329C",
+      "old": "0x8124004C",
+      "new": "0x480000D0",
+      "disc": "Native",
+      "why": "tovox, 2026-12-29: the Decoction patch (Ralf and Aleron Ives, newserv Decoction.s, with GMK's sixth entry) from the Widescreen disc, word for word, over the tool use effect dispatch of apply_use_effect"
+    },
+    {
+      "address": "0x803532A0",
+      "old": "0x81040050",
+      "new": "0x7CDF20AE",
+      "disc": "Native",
+      "why": "tovox, 2026-12-29: the Decoction patch (Ralf and Aleron Ives, newserv Decoction.s, with GMK's sixth entry) from the Widescreen disc, word for word, over the tool use effect dispatch of apply_use_effect"
+    },
+    {
+      "address": "0x803532A4",
+      "old": "0x80E40054",
+      "new": "0x7CFF2A2E",
+      "disc": "Native",
+      "why": "tovox, 2026-12-29: the Decoction patch (Ralf and Aleron Ives, newserv Decoction.s, with GMK's sixth entry) from the Widescreen disc, word for word, over the tool use effect dispatch of apply_use_effect"
+    },
+    {
+      "address": "0x803532A8",
+      "old": "0x80C40058",
+      "new": "0x28050D42",
+      "disc": "Native",
+      "why": "tovox, 2026-12-29: the Decoction patch (Ralf and Aleron Ives, newserv Decoction.s, with GMK's sixth entry) from the Widescreen disc, word for word, over the tool use effect dispatch of apply_use_effect"
+    },
+    {
+      "address": "0x803532AC",
+      "old": "0x80A4005C",
+      "new": "0x1D060002",
+      "disc": "Native",
+      "why": "tovox, 2026-12-29: the Decoction patch (Ralf and Aleron Ives, newserv Decoction.s, with GMK's sixth entry) from the Widescreen disc, word for word, over the tool use effect dispatch of apply_use_effect"
+    },
+    {
+      "address": "0x803532B0",
+      "old": "0x80040060",
+      "new": "0x40820008",
+      "disc": "Native",
+      "why": "tovox, 2026-12-29: the Decoction patch (Ralf and Aleron Ives, newserv Decoction.s, with GMK's sixth entry) from the Widescreen disc, word for word, over the tool use effect dispatch of apply_use_effect"
+    },
+    {
+      "address": "0x803532B4",
+      "old": "0x81C40064",
+      "new": "0x1D060014",
+      "disc": "Native",
+      "why": "tovox, 2026-12-29: the Decoction patch (Ralf and Aleron Ives, newserv Decoction.s, with GMK's sixth entry) from the Widescreen disc, word for word, over the tool use effect dispatch of apply_use_effect"
+    },
+    {
+      "address": "0x803532B8",
+      "old": "0x80840068",
+      "new": "0x7CE83850",
+      "disc": "Native",
+      "why": "tovox, 2026-12-29: the Decoction patch (Ralf and Aleron Ives, newserv Decoction.s, with GMK's sixth entry) from the Widescreen disc, word for word, over the tool use effect dispatch of apply_use_effect"
+    },
+    {
+      "address": "0x803532BC",
+      "old": "0x91E10014",
+      "new": "0x7CFF2B2E",
+      "disc": "Native",
+      "why": "tovox, 2026-12-29: the Decoction patch (Ralf and Aleron Ives, newserv Decoction.s, with GMK's sixth entry) from the Widescreen disc, word for word, over the tool use effect dispatch of apply_use_effect"
+    },
+    {
+      "address": "0x803532C0",
+      "old": "0x92010018",
+      "new": "0x7C1F21AE",
+      "disc": "Native",
+      "why": "tovox, 2026-12-29: the Decoction patch (Ralf and Aleron Ives, newserv Decoction.s, with GMK's sixth entry) from the Widescreen disc, word for word, over the tool use effect dispatch of apply_use_effect"
+    },
+    {
+      "address": "0x803532C4",
+      "old": "0x9221001C",
+      "new": "0x38840001",
+      "disc": "Native",
+      "why": "tovox, 2026-12-29: the Decoction patch (Ralf and Aleron Ives, newserv Decoction.s, with GMK's sixth entry) from the Widescreen disc, word for word, over the tool use effect dispatch of apply_use_effect"
+    },
+    {
+      "address": "0x803532C8",
+      "old": "0x92410020",
+      "new": "0x4E800020",
+      "disc": "Native",
+      "why": "tovox, 2026-12-29: the Decoction patch (Ralf and Aleron Ives, newserv Decoction.s, with GMK's sixth entry) from the Widescreen disc, word for word, over the tool use effect dispatch of apply_use_effect"
+    }
+  ]
+}

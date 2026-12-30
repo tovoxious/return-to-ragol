@@ -1,0 +1,1737 @@
+{
+ "note": "Enemy types of Episodes 1 and 2 with their rare table index and enemy stat file slots, converted from newserv's src/EnemyType.cc (tag v2026-09-02) by tools/re/newserv_enemy_types.py. No game data: the names shown in the Sheet and the wiki come from the game's text, the stats from the image.",
+ "types": [
+  {
+   "type": "NON_ENEMY_NPC",
+   "episodes": [
+    1,
+    2,
+    4
+   ],
+   "rare": false,
+   "boss": false,
+   "rt_index": null,
+   "stats_slots": [],
+   "resist_slots": [],
+   "newserv_name": "__NPC__",
+   "newserv_ultimate_name": null
+  },
+  {
+   "type": "AL_RAPPY",
+   "episodes": [
+    1
+   ],
+   "rare": true,
+   "boss": false,
+   "rt_index": 6,
+   "stats_slots": [
+    25
+   ],
+   "resist_slots": [
+    25
+   ],
+   "newserv_name": "Al Rappy",
+   "newserv_ultimate_name": "Pal Rappy"
+  },
+  {
+   "type": "BARBA_RAY_JOINT",
+   "episodes": [
+    2
+   ],
+   "rare": false,
+   "boss": true,
+   "rt_index": 73,
+   "stats_slots": [
+    16
+   ],
+   "resist_slots": [
+    16
+   ],
+   "newserv_name": "Barba Ray (joint)",
+   "newserv_ultimate_name": null
+  },
+  {
+   "type": "BARBA_RAY",
+   "episodes": [
+    2
+   ],
+   "rare": false,
+   "boss": true,
+   "rt_index": 73,
+   "stats_slots": [
+    15
+   ],
+   "resist_slots": [
+    15
+   ],
+   "newserv_name": "Barba Ray",
+   "newserv_ultimate_name": null
+  },
+  {
+   "type": "BARBAROUS_WOLF",
+   "episodes": [
+    1,
+    2
+   ],
+   "rare": false,
+   "boss": false,
+   "rt_index": 8,
+   "stats_slots": [
+    3
+   ],
+   "resist_slots": [
+    3
+   ],
+   "newserv_name": "Barbarous Wolf",
+   "newserv_ultimate_name": "Gulgus-gue"
+  },
+  {
+   "type": "BEE_L",
+   "episodes": [
+    1,
+    2
+   ],
+   "rare": false,
+   "boss": false,
+   "rt_index": null,
+   "stats_slots": [
+    12
+   ],
+   "resist_slots": [
+    12
+   ],
+   "newserv_name": "Bee L",
+   "newserv_ultimate_name": "Gee L"
+  },
+  {
+   "type": "BEE_R",
+   "episodes": [
+    1,
+    2
+   ],
+   "rare": false,
+   "boss": false,
+   "rt_index": null,
+   "stats_slots": [
+    11
+   ],
+   "resist_slots": [
+    11
+   ],
+   "newserv_name": "Bee R",
+   "newserv_ultimate_name": "Gee R"
+  },
+  {
+   "type": "BOOMA",
+   "episodes": [
+    1
+   ],
+   "rare": false,
+   "boss": false,
+   "rt_index": 9,
+   "stats_slots": [
+    75
+   ],
+   "resist_slots": [
+    74
+   ],
+   "newserv_name": "Booma",
+   "newserv_ultimate_name": "Bartle"
+  },
+  {
+   "type": "BULCLAW",
+   "episodes": [
+    1
+   ],
+   "rare": false,
+   "boss": false,
+   "rt_index": 40,
+   "stats_slots": [
+    31
+   ],
+   "resist_slots": [
+    31
+   ],
+   "newserv_name": "Bulclaw",
+   "newserv_ultimate_name": null
+  },
+  {
+   "type": "BULK",
+   "episodes": [
+    1
+   ],
+   "rare": false,
+   "boss": false,
+   "rt_index": 39,
+   "stats_slots": [
+    31
+   ],
+   "resist_slots": [
+    31
+   ],
+   "newserv_name": "Bulk",
+   "newserv_ultimate_name": null
+  },
+  {
+   "type": "CANADINE_GROUP",
+   "episodes": [
+    1
+   ],
+   "rare": false,
+   "boss": false,
+   "rt_index": 28,
+   "stats_slots": [
+    8
+   ],
+   "resist_slots": [
+    8
+   ],
+   "newserv_name": "Canadine (group)",
+   "newserv_ultimate_name": "Canabin (group)"
+  },
+  {
+   "type": "CANADINE",
+   "episodes": [
+    1
+   ],
+   "rare": false,
+   "boss": false,
+   "rt_index": 28,
+   "stats_slots": [
+    7
+   ],
+   "resist_slots": [
+    7
+   ],
+   "newserv_name": "Canadine",
+   "newserv_ultimate_name": "Canabin"
+  },
+  {
+   "type": "CANANE",
+   "episodes": [
+    1
+   ],
+   "rare": false,
+   "boss": false,
+   "rt_index": 29,
+   "stats_slots": [
+    9
+   ],
+   "resist_slots": [
+    9
+   ],
+   "newserv_name": "Canane",
+   "newserv_ultimate_name": "Canune"
+  },
+  {
+   "type": "CHAOS_BRINGER",
+   "episodes": [
+    1
+   ],
+   "rare": false,
+   "boss": false,
+   "rt_index": 36,
+   "stats_slots": [
+    13
+   ],
+   "resist_slots": [
+    13
+   ],
+   "newserv_name": "Chaos Bringer",
+   "newserv_ultimate_name": "Dark Bringer"
+  },
+  {
+   "type": "CHAOS_SORCERER",
+   "episodes": [
+    1,
+    2
+   ],
+   "rare": false,
+   "boss": false,
+   "rt_index": 31,
+   "stats_slots": [
+    10
+   ],
+   "resist_slots": [
+    10
+   ],
+   "newserv_name": "Chaos Sorceror",
+   "newserv_ultimate_name": "Gran Sorceror"
+  },
+  {
+   "type": "CLAW",
+   "episodes": [
+    1
+   ],
+   "rare": false,
+   "boss": false,
+   "rt_index": 38,
+   "stats_slots": [
+    32
+   ],
+   "resist_slots": [
+    32
+   ],
+   "newserv_name": "Claw",
+   "newserv_ultimate_name": null
+  },
+  {
+   "type": "DARK_BELRA",
+   "episodes": [
+    1,
+    2
+   ],
+   "rare": false,
+   "boss": false,
+   "rt_index": 37,
+   "stats_slots": [
+    14
+   ],
+   "resist_slots": [
+    14
+   ],
+   "newserv_name": "Dark Belra",
+   "newserv_ultimate_name": "Indi Belra"
+  },
+  {
+   "type": "DARK_FALZ_1",
+   "episodes": [
+    1
+   ],
+   "rare": false,
+   "boss": true,
+   "rt_index": null,
+   "stats_slots": [
+    54
+   ],
+   "resist_slots": [
+    54
+   ],
+   "newserv_name": "Dark Falz (phase 1)",
+   "newserv_ultimate_name": null
+  },
+  {
+   "type": "DARK_FALZ_2",
+   "episodes": [
+    1
+   ],
+   "rare": false,
+   "boss": true,
+   "rt_index": 47,
+   "stats_slots": [
+    55
+   ],
+   "resist_slots": [
+    55
+   ],
+   "newserv_name": "Dark Falz (phase 2)",
+   "newserv_ultimate_name": null
+  },
+  {
+   "type": "DARK_FALZ_3",
+   "episodes": [
+    1
+   ],
+   "rare": false,
+   "boss": true,
+   "rt_index": 47,
+   "stats_slots": [
+    56
+   ],
+   "resist_slots": [
+    56
+   ],
+   "newserv_name": "Dark Falz (phase 3)",
+   "newserv_ultimate_name": null
+  },
+  {
+   "type": "DARK_GUNNER_CONTROL",
+   "episodes": [
+    1
+   ],
+   "rare": false,
+   "boss": false,
+   "rt_index": null,
+   "stats_slots": [],
+   "resist_slots": [],
+   "newserv_name": "Dark Gunner (control)",
+   "newserv_ultimate_name": null
+  },
+  {
+   "type": "DARK_GUNNER",
+   "episodes": [
+    1
+   ],
+   "rare": false,
+   "boss": false,
+   "rt_index": 34,
+   "stats_slots": [
+    30
+   ],
+   "resist_slots": [
+    30
+   ],
+   "newserv_name": "Dark Gunner",
+   "newserv_ultimate_name": null
+  },
+  {
+   "type": "DARVANT",
+   "episodes": [
+    1
+   ],
+   "rare": false,
+   "boss": false,
+   "rt_index": null,
+   "stats_slots": [
+    53
+   ],
+   "resist_slots": [
+    53
+   ],
+   "newserv_name": "Darvant",
+   "newserv_ultimate_name": null
+  },
+  {
+   "type": "DE_ROL_LE_BODY",
+   "episodes": [
+    1
+   ],
+   "rare": false,
+   "boss": true,
+   "rt_index": null,
+   "stats_slots": [
+    16
+   ],
+   "resist_slots": [
+    16
+   ],
+   "newserv_name": "De Rol Le (body)",
+   "newserv_ultimate_name": "Dal Ra Lie (body)"
+  },
+  {
+   "type": "DE_ROL_LE_MINE",
+   "episodes": [
+    1
+   ],
+   "rare": false,
+   "boss": true,
+   "rt_index": null,
+   "stats_slots": [
+    17
+   ],
+   "resist_slots": [
+    17
+   ],
+   "newserv_name": "De Rol Le (mine)",
+   "newserv_ultimate_name": "Dal Ra Lie (mine)"
+  },
+  {
+   "type": "DE_ROL_LE",
+   "episodes": [
+    1
+   ],
+   "rare": false,
+   "boss": true,
+   "rt_index": 45,
+   "stats_slots": [
+    15
+   ],
+   "resist_slots": [
+    15
+   ],
+   "newserv_name": "De Rol Le",
+   "newserv_ultimate_name": "Dal Ra Lie"
+  },
+  {
+   "type": "DEATH_GUNNER",
+   "episodes": [
+    1
+   ],
+   "rare": false,
+   "boss": false,
+   "rt_index": 35,
+   "stats_slots": [
+    30
+   ],
+   "resist_slots": [
+    30
+   ],
+   "newserv_name": "Death Gunner",
+   "newserv_ultimate_name": null
+  },
+  {
+   "type": "DEL_LILY",
+   "episodes": [
+    2
+   ],
+   "rare": false,
+   "boss": false,
+   "rt_index": 83,
+   "stats_slots": [
+    37
+   ],
+   "resist_slots": [
+    37
+   ],
+   "newserv_name": "Del Lily",
+   "newserv_ultimate_name": null
+  },
+  {
+   "type": "DELBITER",
+   "episodes": [
+    2
+   ],
+   "rare": false,
+   "boss": false,
+   "rt_index": 72,
+   "stats_slots": [
+    13
+   ],
+   "resist_slots": [
+    13
+   ],
+   "newserv_name": "Delbiter",
+   "newserv_ultimate_name": null
+  },
+  {
+   "type": "DELDEPTH",
+   "episodes": [
+    2
+   ],
+   "rare": false,
+   "boss": false,
+   "rt_index": 71,
+   "stats_slots": [
+    48
+   ],
+   "resist_slots": [
+    48
+   ],
+   "newserv_name": "Deldepth",
+   "newserv_ultimate_name": null
+  },
+  {
+   "type": "DELSABER",
+   "episodes": [
+    1,
+    2
+   ],
+   "rare": false,
+   "boss": false,
+   "rt_index": 30,
+   "stats_slots": [
+    82
+   ],
+   "resist_slots": [
+    81
+   ],
+   "newserv_name": "Delsaber",
+   "newserv_ultimate_name": null
+  },
+  {
+   "type": "DIMENIAN",
+   "episodes": [
+    1,
+    2
+   ],
+   "rare": false,
+   "boss": false,
+   "rt_index": 41,
+   "stats_slots": [
+    83
+   ],
+   "resist_slots": [
+    82
+   ],
+   "newserv_name": "Dimenian",
+   "newserv_ultimate_name": "Arlan"
+  },
+  {
+   "type": "DOLMDARL",
+   "episodes": [
+    2
+   ],
+   "rare": false,
+   "boss": false,
+   "rt_index": 65,
+   "stats_slots": [
+    80
+   ],
+   "resist_slots": [
+    79
+   ],
+   "newserv_name": "Dolmdarl",
+   "newserv_ultimate_name": null
+  },
+  {
+   "type": "DOLMOLM",
+   "episodes": [
+    2
+   ],
+   "rare": false,
+   "boss": false,
+   "rt_index": 64,
+   "stats_slots": [
+    79
+   ],
+   "resist_slots": [
+    78
+   ],
+   "newserv_name": "Dolmolm",
+   "newserv_ultimate_name": null
+  },
+  {
+   "type": "DRAGON",
+   "episodes": [
+    1
+   ],
+   "rare": false,
+   "boss": true,
+   "rt_index": 44,
+   "stats_slots": [
+    18
+   ],
+   "resist_slots": [
+    18
+   ],
+   "newserv_name": "Dragon",
+   "newserv_ultimate_name": "Sil Dragon"
+  },
+  {
+   "type": "DUBCHIC",
+   "episodes": [
+    1,
+    2
+   ],
+   "rare": false,
+   "boss": false,
+   "rt_index": 24,
+   "stats_slots": [
+    27
+   ],
+   "resist_slots": [
+    27
+   ],
+   "newserv_name": "Dubchic",
+   "newserv_ultimate_name": "Dubchich"
+  },
+  {
+   "type": "DUBWITCH",
+   "episodes": [
+    1,
+    2
+   ],
+   "rare": false,
+   "boss": false,
+   "rt_index": null,
+   "stats_slots": [],
+   "resist_slots": [],
+   "newserv_name": "Dubwitch",
+   "newserv_ultimate_name": "Duvuik"
+  },
+  {
+   "type": "EGG_RAPPY",
+   "episodes": [
+    2
+   ],
+   "rare": false,
+   "boss": false,
+   "rt_index": 81,
+   "stats_slots": [
+    25
+   ],
+   "resist_slots": [
+    25
+   ],
+   "newserv_name": "Egg Rappy",
+   "newserv_ultimate_name": null
+  },
+  {
+   "type": "EPSIGARD",
+   "episodes": [
+    2
+   ],
+   "rare": false,
+   "boss": false,
+   "rt_index": null,
+   "stats_slots": [
+    36
+   ],
+   "resist_slots": [
+    36
+   ],
+   "newserv_name": "Episgard",
+   "newserv_ultimate_name": null
+  },
+  {
+   "type": "EPSILON",
+   "episodes": [
+    2
+   ],
+   "rare": false,
+   "boss": false,
+   "rt_index": 84,
+   "stats_slots": [
+    35
+   ],
+   "resist_slots": [
+    35
+   ],
+   "newserv_name": "Epsilon",
+   "newserv_ultimate_name": null
+  },
+  {
+   "type": "EVIL_SHARK",
+   "episodes": [
+    1
+   ],
+   "rare": false,
+   "boss": false,
+   "rt_index": 16,
+   "stats_slots": [
+    79
+   ],
+   "resist_slots": [
+    78
+   ],
+   "newserv_name": "Evil Shark",
+   "newserv_ultimate_name": "Vulmer"
+  },
+  {
+   "type": "GAEL_OR_GIEL",
+   "episodes": [
+    2
+   ],
+   "rare": false,
+   "boss": false,
+   "rt_index": null,
+   "stats_slots": [
+    46
+   ],
+   "resist_slots": [
+    46
+   ],
+   "newserv_name": "Gael/Giel",
+   "newserv_ultimate_name": null
+  },
+  {
+   "type": "GAL_GRYPHON",
+   "episodes": [
+    2
+   ],
+   "rare": false,
+   "boss": true,
+   "rt_index": 77,
+   "stats_slots": [
+    30
+   ],
+   "resist_slots": [
+    30
+   ],
+   "newserv_name": "Gal Gryphon",
+   "newserv_ultimate_name": null
+  },
+  {
+   "type": "GARANZ",
+   "episodes": [
+    1,
+    2
+   ],
+   "rare": false,
+   "boss": false,
+   "rt_index": 25,
+   "stats_slots": [
+    29
+   ],
+   "resist_slots": [
+    29
+   ],
+   "newserv_name": "Garanz",
+   "newserv_ultimate_name": "Baranz"
+  },
+  {
+   "type": "GEE",
+   "episodes": [
+    2
+   ],
+   "rare": false,
+   "boss": false,
+   "rt_index": 54,
+   "stats_slots": [
+    7
+   ],
+   "resist_slots": [
+    7
+   ],
+   "newserv_name": "Gee",
+   "newserv_ultimate_name": null
+  },
+  {
+   "type": "GI_GUE",
+   "episodes": [
+    2
+   ],
+   "rare": false,
+   "boss": false,
+   "rt_index": 55,
+   "stats_slots": [
+    26
+   ],
+   "resist_slots": [
+    26
+   ],
+   "newserv_name": "Gi Gue",
+   "newserv_ultimate_name": null
+  },
+  {
+   "type": "GIBBLES",
+   "episodes": [
+    2
+   ],
+   "rare": false,
+   "boss": false,
+   "rt_index": 61,
+   "stats_slots": [
+    61
+   ],
+   "resist_slots": [
+    61
+   ],
+   "newserv_name": "Gibbles",
+   "newserv_ultimate_name": null
+  },
+  {
+   "type": "GIGOBOOMA",
+   "episodes": [
+    1
+   ],
+   "rare": false,
+   "boss": false,
+   "rt_index": 11,
+   "stats_slots": [
+    77
+   ],
+   "resist_slots": [
+    76
+   ],
+   "newserv_name": "Gigobooma",
+   "newserv_ultimate_name": "Tollaw"
+  },
+  {
+   "type": "GILLCHIC",
+   "episodes": [
+    1,
+    2
+   ],
+   "rare": false,
+   "boss": false,
+   "rt_index": 50,
+   "stats_slots": [
+    28
+   ],
+   "resist_slots": [
+    28
+   ],
+   "newserv_name": "Gillchic",
+   "newserv_ultimate_name": "Gillchich"
+  },
+  {
+   "type": "GOBOOMA",
+   "episodes": [
+    1
+   ],
+   "rare": false,
+   "boss": false,
+   "rt_index": 10,
+   "stats_slots": [
+    76
+   ],
+   "resist_slots": [
+    75
+   ],
+   "newserv_name": "Gobooma",
+   "newserv_ultimate_name": "Barble"
+  },
+  {
+   "type": "GOL_DRAGON",
+   "episodes": [
+    2
+   ],
+   "rare": false,
+   "boss": true,
+   "rt_index": 76,
+   "stats_slots": [
+    18
+   ],
+   "resist_slots": [
+    18
+   ],
+   "newserv_name": "Gol Dragon",
+   "newserv_ultimate_name": null
+  },
+  {
+   "type": "GRASS_ASSASSIN",
+   "episodes": [
+    1,
+    2
+   ],
+   "rare": false,
+   "boss": false,
+   "rt_index": 12,
+   "stats_slots": [
+    78
+   ],
+   "resist_slots": [
+    77
+   ],
+   "newserv_name": "Grass Assassin",
+   "newserv_ultimate_name": "Crimson Assassin"
+  },
+  {
+   "type": "GUIL_SHARK",
+   "episodes": [
+    1
+   ],
+   "rare": false,
+   "boss": false,
+   "rt_index": 18,
+   "stats_slots": [
+    81
+   ],
+   "resist_slots": [
+    80
+   ],
+   "newserv_name": "Guil Shark",
+   "newserv_ultimate_name": "Melqueek"
+  },
+  {
+   "type": "HALLO_RAPPY",
+   "episodes": [
+    2
+   ],
+   "rare": false,
+   "boss": false,
+   "rt_index": 80,
+   "stats_slots": [
+    25
+   ],
+   "resist_slots": [
+    25
+   ],
+   "newserv_name": "Hallo Rappy",
+   "newserv_ultimate_name": null
+  },
+  {
+   "type": "HIDOOM",
+   "episodes": [
+    1,
+    2
+   ],
+   "rare": false,
+   "boss": false,
+   "rt_index": 23,
+   "stats_slots": [
+    50
+   ],
+   "resist_slots": [
+    50
+   ],
+   "newserv_name": "Hidoom",
+   "newserv_ultimate_name": null
+  },
+  {
+   "type": "HILDEBEAR",
+   "episodes": [
+    1,
+    2
+   ],
+   "rare": false,
+   "boss": false,
+   "rt_index": 1,
+   "stats_slots": [
+    73
+   ],
+   "resist_slots": [
+    72
+   ],
+   "newserv_name": "Hildebear",
+   "newserv_ultimate_name": "Hildelt"
+  },
+  {
+   "type": "HILDEBLUE",
+   "episodes": [
+    1,
+    2
+   ],
+   "rare": true,
+   "boss": false,
+   "rt_index": 2,
+   "stats_slots": [
+    74
+   ],
+   "resist_slots": [
+    73
+   ],
+   "newserv_name": "Hildeblue",
+   "newserv_ultimate_name": "Hildetorr"
+  },
+  {
+   "type": "ILL_GILL",
+   "episodes": [
+    2
+   ],
+   "rare": false,
+   "boss": false,
+   "rt_index": 82,
+   "stats_slots": [
+    38
+   ],
+   "resist_slots": [
+    38
+   ],
+   "newserv_name": "Ill Gill",
+   "newserv_ultimate_name": null
+  },
+  {
+   "type": "LA_DIMENIAN",
+   "episodes": [
+    1,
+    2
+   ],
+   "rare": false,
+   "boss": false,
+   "rt_index": 42,
+   "stats_slots": [
+    84
+   ],
+   "resist_slots": [
+    83
+   ],
+   "newserv_name": "La Dimenian",
+   "newserv_ultimate_name": "Merlan"
+  },
+  {
+   "type": "LOVE_RAPPY",
+   "episodes": [
+    2
+   ],
+   "rare": false,
+   "boss": false,
+   "rt_index": 51,
+   "stats_slots": [
+    25
+   ],
+   "resist_slots": [
+    25
+   ],
+   "newserv_name": "Love Rappy",
+   "newserv_ultimate_name": null
+  },
+  {
+   "type": "MERICARAND",
+   "episodes": [
+    2
+   ],
+   "rare": false,
+   "boss": false,
+   "rt_index": 56,
+   "stats_slots": [
+    58
+   ],
+   "resist_slots": [
+    58
+   ],
+   "newserv_name": "Mericarand",
+   "newserv_ultimate_name": null
+  },
+  {
+   "type": "MERICAROL",
+   "episodes": [
+    2
+   ],
+   "rare": false,
+   "boss": false,
+   "rt_index": 56,
+   "stats_slots": [
+    58
+   ],
+   "resist_slots": [
+    58
+   ],
+   "newserv_name": "Mericarol",
+   "newserv_ultimate_name": null
+  },
+  {
+   "type": "MERICUS",
+   "episodes": [
+    2
+   ],
+   "rare": true,
+   "boss": false,
+   "rt_index": 58,
+   "stats_slots": [
+    70
+   ],
+   "resist_slots": [
+    70
+   ],
+   "newserv_name": "Mericus",
+   "newserv_ultimate_name": null
+  },
+  {
+   "type": "MERIKLE",
+   "episodes": [
+    2
+   ],
+   "rare": true,
+   "boss": false,
+   "rt_index": 57,
+   "stats_slots": [
+    69
+   ],
+   "resist_slots": [
+    69
+   ],
+   "newserv_name": "Merikle",
+   "newserv_ultimate_name": null
+  },
+  {
+   "type": "MERILLIA",
+   "episodes": [
+    2
+   ],
+   "rare": false,
+   "boss": false,
+   "rt_index": 52,
+   "stats_slots": [
+    75
+   ],
+   "resist_slots": [
+    74
+   ],
+   "newserv_name": "Merillia",
+   "newserv_ultimate_name": null
+  },
+  {
+   "type": "MERILTAS",
+   "episodes": [
+    2
+   ],
+   "rare": false,
+   "boss": false,
+   "rt_index": 53,
+   "stats_slots": [
+    76
+   ],
+   "resist_slots": [
+    75
+   ],
+   "newserv_name": "Meriltas",
+   "newserv_ultimate_name": null
+  },
+  {
+   "type": "MIGIUM",
+   "episodes": [
+    1,
+    2
+   ],
+   "rare": false,
+   "boss": false,
+   "rt_index": 22,
+   "stats_slots": [
+    51
+   ],
+   "resist_slots": [
+    51
+   ],
+   "newserv_name": "Migium",
+   "newserv_ultimate_name": null
+  },
+  {
+   "type": "MONEST",
+   "episodes": [
+    1,
+    2
+   ],
+   "rare": false,
+   "boss": false,
+   "rt_index": 4,
+   "stats_slots": [
+    1
+   ],
+   "resist_slots": [
+    1
+   ],
+   "newserv_name": "Monest",
+   "newserv_ultimate_name": "Mothvist"
+  },
+  {
+   "type": "MORFOS",
+   "episodes": [
+    2
+   ],
+   "rare": false,
+   "boss": false,
+   "rt_index": 66,
+   "stats_slots": [
+    64
+   ],
+   "resist_slots": [
+    64
+   ],
+   "newserv_name": "Morfos",
+   "newserv_ultimate_name": null
+  },
+  {
+   "type": "MOTHMANT",
+   "episodes": [
+    1,
+    2
+   ],
+   "rare": false,
+   "boss": false,
+   "rt_index": 3,
+   "stats_slots": [
+    0
+   ],
+   "resist_slots": [
+    0
+   ],
+   "newserv_name": "Mothmant",
+   "newserv_ultimate_name": "Mothvert"
+  },
+  {
+   "type": "NANO_DRAGON",
+   "episodes": [
+    1
+   ],
+   "rare": false,
+   "boss": false,
+   "rt_index": 15,
+   "stats_slots": [
+    26
+   ],
+   "resist_slots": [
+    26
+   ],
+   "newserv_name": "Nano Dragon",
+   "newserv_ultimate_name": null
+  },
+  {
+   "type": "NAR_LILY",
+   "episodes": [
+    1,
+    2
+   ],
+   "rare": true,
+   "boss": false,
+   "rt_index": 14,
+   "stats_slots": [
+    5
+   ],
+   "resist_slots": [
+    5
+   ],
+   "newserv_name": "Nar Lily",
+   "newserv_ultimate_name": "Mil Lily"
+  },
+  {
+   "type": "OLGA_FLOW_1",
+   "episodes": [
+    2
+   ],
+   "rare": false,
+   "boss": true,
+   "rt_index": null,
+   "stats_slots": [
+    43
+   ],
+   "resist_slots": [
+    43
+   ],
+   "newserv_name": "Olga Flow (phase 1)",
+   "newserv_ultimate_name": null
+  },
+  {
+   "type": "OLGA_FLOW_2",
+   "episodes": [
+    2
+   ],
+   "rare": false,
+   "boss": true,
+   "rt_index": 78,
+   "stats_slots": [
+    44
+   ],
+   "resist_slots": [
+    44
+   ],
+   "newserv_name": "Olga Flow (phase 2)",
+   "newserv_ultimate_name": null
+  },
+  {
+   "type": "PAL_SHARK",
+   "episodes": [
+    1
+   ],
+   "rare": false,
+   "boss": false,
+   "rt_index": 17,
+   "stats_slots": [
+    80
+   ],
+   "resist_slots": [
+    79
+   ],
+   "newserv_name": "Pal Shark",
+   "newserv_ultimate_name": "Govulmer"
+  },
+  {
+   "type": "PAN_ARMS",
+   "episodes": [
+    1,
+    2
+   ],
+   "rare": false,
+   "boss": false,
+   "rt_index": 21,
+   "stats_slots": [
+    49
+   ],
+   "resist_slots": [
+    49
+   ],
+   "newserv_name": "Pan Arms",
+   "newserv_ultimate_name": null
+  },
+  {
+   "type": "PIG_RAY",
+   "episodes": [
+    2
+   ],
+   "rare": false,
+   "boss": false,
+   "rt_index": 74,
+   "stats_slots": [
+    8
+   ],
+   "resist_slots": [
+    8
+   ],
+   "newserv_name": "Pig Ray",
+   "newserv_ultimate_name": null
+  },
+  {
+   "type": "POFUILLY_SLIME",
+   "episodes": [
+    1
+   ],
+   "rare": false,
+   "boss": false,
+   "rt_index": 19,
+   "stats_slots": [
+    48
+   ],
+   "resist_slots": [
+    48
+   ],
+   "newserv_name": "Pofuilly Slime",
+   "newserv_ultimate_name": null
+  },
+  {
+   "type": "POISON_LILY",
+   "episodes": [
+    1,
+    2
+   ],
+   "rare": false,
+   "boss": false,
+   "rt_index": 13,
+   "stats_slots": [
+    4
+   ],
+   "resist_slots": [
+    4
+   ],
+   "newserv_name": "Poison Lily",
+   "newserv_ultimate_name": "Ob Lily"
+  },
+  {
+   "type": "POUILLY_SLIME",
+   "episodes": [
+    1
+   ],
+   "rare": true,
+   "boss": false,
+   "rt_index": 20,
+   "stats_slots": [
+    52
+   ],
+   "resist_slots": [
+    52
+   ],
+   "newserv_name": "Pouilly Slime",
+   "newserv_ultimate_name": null
+  },
+  {
+   "type": "RAG_RAPPY",
+   "episodes": [
+    1,
+    2
+   ],
+   "rare": false,
+   "boss": false,
+   "rt_index": 5,
+   "stats_slots": [
+    24
+   ],
+   "resist_slots": [
+    24
+   ],
+   "newserv_name": "Rag Rappy",
+   "newserv_ultimate_name": "El Rappy"
+  },
+  {
+   "type": "RECOBOX",
+   "episodes": [
+    2
+   ],
+   "rare": false,
+   "boss": false,
+   "rt_index": 67,
+   "stats_slots": [
+    65
+   ],
+   "resist_slots": [
+    65
+   ],
+   "newserv_name": "Recobox",
+   "newserv_ultimate_name": null
+  },
+  {
+   "type": "RECON",
+   "episodes": [
+    2
+   ],
+   "rare": false,
+   "boss": false,
+   "rt_index": 68,
+   "stats_slots": [
+    66
+   ],
+   "resist_slots": [
+    66
+   ],
+   "newserv_name": "Recon",
+   "newserv_ultimate_name": null
+  },
+  {
+   "type": "SAINT_RAPPY",
+   "episodes": [
+    2
+   ],
+   "rare": false,
+   "boss": false,
+   "rt_index": 79,
+   "stats_slots": [
+    25
+   ],
+   "resist_slots": [
+    25
+   ],
+   "newserv_name": "Saint Rappy",
+   "newserv_ultimate_name": null
+  },
+  {
+   "type": "SAVAGE_WOLF",
+   "episodes": [
+    1,
+    2
+   ],
+   "rare": false,
+   "boss": false,
+   "rt_index": 7,
+   "stats_slots": [
+    2
+   ],
+   "resist_slots": [
+    2
+   ],
+   "newserv_name": "Savage Wolf",
+   "newserv_ultimate_name": "Gulgus"
+  },
+  {
+   "type": "SINOW_BEAT",
+   "episodes": [
+    1
+   ],
+   "rare": false,
+   "boss": false,
+   "rt_index": 26,
+   "stats_slots": [
+    6
+   ],
+   "resist_slots": [
+    6
+   ],
+   "newserv_name": "Sinow Beat",
+   "newserv_ultimate_name": "Sinow Blue"
+  },
+  {
+   "type": "SINOW_BERILL",
+   "episodes": [
+    2
+   ],
+   "rare": false,
+   "boss": false,
+   "rt_index": 62,
+   "stats_slots": [
+    6
+   ],
+   "resist_slots": [
+    6
+   ],
+   "newserv_name": "Sinow Berill",
+   "newserv_ultimate_name": null
+  },
+  {
+   "type": "SINOW_GOLD",
+   "episodes": [
+    1
+   ],
+   "rare": false,
+   "boss": false,
+   "rt_index": 27,
+   "stats_slots": [
+    19
+   ],
+   "resist_slots": [
+    19
+   ],
+   "newserv_name": "Sinow Gold",
+   "newserv_ultimate_name": "Sinow Red"
+  },
+  {
+   "type": "SINOW_SPIGELL",
+   "episodes": [
+    2
+   ],
+   "rare": false,
+   "boss": false,
+   "rt_index": 63,
+   "stats_slots": [
+    19
+   ],
+   "resist_slots": [
+    19
+   ],
+   "newserv_name": "Sinow Spigell",
+   "newserv_ultimate_name": null
+  },
+  {
+   "type": "SINOW_ZELE",
+   "episodes": [
+    2
+   ],
+   "rare": false,
+   "boss": false,
+   "rt_index": 70,
+   "stats_slots": [
+    68
+   ],
+   "resist_slots": [
+    68
+   ],
+   "newserv_name": "Sinow Zele",
+   "newserv_ultimate_name": null
+  },
+  {
+   "type": "SINOW_ZOA",
+   "episodes": [
+    2
+   ],
+   "rare": false,
+   "boss": false,
+   "rt_index": 69,
+   "stats_slots": [
+    67
+   ],
+   "resist_slots": [
+    67
+   ],
+   "newserv_name": "Sinow Zoa",
+   "newserv_ultimate_name": null
+  },
+  {
+   "type": "SO_DIMENIAN",
+   "episodes": [
+    1,
+    2
+   ],
+   "rare": false,
+   "boss": false,
+   "rt_index": 43,
+   "stats_slots": [
+    85
+   ],
+   "resist_slots": [
+    84
+   ],
+   "newserv_name": "So Dimenian",
+   "newserv_ultimate_name": "Del-D"
+  },
+  {
+   "type": "UL_GIBBON",
+   "episodes": [
+    2
+   ],
+   "rare": false,
+   "boss": false,
+   "rt_index": 59,
+   "stats_slots": [
+    59
+   ],
+   "resist_slots": [
+    59
+   ],
+   "newserv_name": "Ul Gibbon",
+   "newserv_ultimate_name": null
+  },
+  {
+   "type": "UL_RAY",
+   "episodes": [
+    2
+   ],
+   "rare": false,
+   "boss": false,
+   "rt_index": 75,
+   "stats_slots": [
+    9
+   ],
+   "resist_slots": [
+    9
+   ],
+   "newserv_name": "Ul Ray",
+   "newserv_ultimate_name": null
+  },
+  {
+   "type": "VOL_OPT_1",
+   "episodes": [
+    1
+   ],
+   "rare": false,
+   "boss": true,
+   "rt_index": null,
+   "stats_slots": [
+    33
+   ],
+   "resist_slots": [
+    33
+   ],
+   "newserv_name": "Vol Opt (phase 1)",
+   "newserv_ultimate_name": "Vol Opt ver.2 (phase 1)"
+  },
+  {
+   "type": "VOL_OPT_2",
+   "episodes": [
+    1
+   ],
+   "rare": false,
+   "boss": true,
+   "rt_index": 46,
+   "stats_slots": [
+    37
+   ],
+   "resist_slots": [
+    37
+   ],
+   "newserv_name": "Vol Opt (phase 2)",
+   "newserv_ultimate_name": "Vol Opt ver.2 (phase 2)"
+  },
+  {
+   "type": "VOL_OPT_AMP",
+   "episodes": [
+    1
+   ],
+   "rare": false,
+   "boss": true,
+   "rt_index": null,
+   "stats_slots": [
+    36
+   ],
+   "resist_slots": [
+    36
+   ],
+   "newserv_name": "Vol Opt (amp)",
+   "newserv_ultimate_name": "Vol Opt ver.2 (amp)"
+  },
+  {
+   "type": "VOL_OPT_CORE",
+   "episodes": [
+    1
+   ],
+   "rare": false,
+   "boss": true,
+   "rt_index": null,
+   "stats_slots": [
+    38
+   ],
+   "resist_slots": [
+    38
+   ],
+   "newserv_name": "Vol Opt (core)",
+   "newserv_ultimate_name": "Vol Opt ver.2 (core)"
+  },
+  {
+   "type": "VOL_OPT_MONITOR",
+   "episodes": [
+    1
+   ],
+   "rare": false,
+   "boss": true,
+   "rt_index": null,
+   "stats_slots": [
+    35
+   ],
+   "resist_slots": [
+    35
+   ],
+   "newserv_name": "Vol Opt (monitor)",
+   "newserv_ultimate_name": "Vol Opt ver.2 (monitor)"
+  },
+  {
+   "type": "VOL_OPT_PILLAR",
+   "episodes": [
+    1
+   ],
+   "rare": false,
+   "boss": true,
+   "rt_index": null,
+   "stats_slots": [
+    34
+   ],
+   "resist_slots": [
+    34
+   ],
+   "newserv_name": "Vol Opt (pillar)",
+   "newserv_ultimate_name": "Vol Opt ver.2 (pillar)"
+  },
+  {
+   "type": "ZOL_GIBBON",
+   "episodes": [
+    2
+   ],
+   "rare": false,
+   "boss": false,
+   "rt_index": 60,
+   "stats_slots": [
+    60
+   ],
+   "resist_slots": [
+    60
+   ],
+   "newserv_name": "Zol Gibbon",
+   "newserv_ultimate_name": null
+  }
+ ]
+}

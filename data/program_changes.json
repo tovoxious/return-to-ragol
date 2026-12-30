@@ -1,0 +1,741 @@
+{
+ "note": "Explanations for ragol.dolchanges. Each address is the first changed word of one named function or data item. groups: Native disc compared with the original. wide_groups: Widescreen disc compared with the Native disc. Release 1.3.4c8. Read from the code on 2026-12-25, 2026-12-26 and 2026-12-30, not tested in the game for this list.",
+ "groups": [
+  {
+   "title": "Freeze chance in Ultimate",
+   "what": "In Ultimate the game caps a player's chance to freeze an enemy at 20 percent. Return to Ragol caps it at 30 percent while the player's current technique is number 4 (Gibarta), and at 60 percent when the freeze comes from a weapon special.",
+   "pc": "port it",
+   "addresses": [
+    "80010408",
+    "804F3BB0"
+   ]
+  },
+  {
+   "title": "Gibarta",
+   "what": "After a cast the player stays in the cast pose for a time set by this row of the technique table. Return to Ragol halves Gibarta's from 40 to 20 frames at levels 1 to 5, about 1.3 to 0.7 seconds; 5 frames come off at levels 6, 11 and 16, as before. Cost and charge time do not change. The ice effect also starts 5 frames sooner: its start delay goes from 20 to 15.",
+   "pc": "port it",
+   "addresses": [
+    "804CC29C",
+    "80230850"
+   ]
+  },
+  {
+   "title": "Photon Blasts on the action palette",
+   "what": "Six entries (group 5, one for each Photon Blast) join the list of actions a player can put on the palette, for humans, newmans and androids. The androids' list moved to make room. In single player a full gauge no longer swaps the palette by itself, a Photon Blast counts as usable when its gauge level is reached, and the lock-on cursor gives it no priority. The six entries and the group number were matched by their count and by the functions that read them.",
+   "pc": "port it",
+   "addresses": [
+    "8013CC50",
+    "801B5B80",
+    "801CC238",
+    "801D8430",
+    "80277B70",
+    "8044F8B4",
+    "8044F8B8",
+    "804F3EE0",
+    "804F3F24",
+    "804F401C",
+    "804F4030",
+    "804F4050"
+   ]
+  },
+  {
+   "title": "Four palettes on the d-pad",
+   "what": "In single player each d-pad direction holds its own action palette, saved with the character. The directions load a palette; in the palette menu, holding two more buttons stores one. The palettes live in the seventh character record of the save file. The two menus that read the same buttons now read them directly.",
+   "pc": "port it, with its own place in the save",
+   "addresses": [
+    "801D7C78",
+    "801FCB58",
+    "80200490",
+    "802473F4",
+    "8024C598",
+    "80276D44",
+    "804F3F54",
+    "804F3F84",
+    "804F3FB4",
+    "804F3FC8",
+    "804F3FEC",
+    "804F4000",
+    "804F4078",
+    "804F4094",
+    "804F40B8"
+   ]
+  },
+  {
+   "title": "Common Bank",
+   "what": "In single player, holding R while the bank opens uses one bank shared by all characters. It lives in the seventh character record of the save file. Both hooks sit where newserv's CommonBank patch has them (docs/research/game-program.md).",
+   "pc": "port it, with its own place in the save",
+   "addresses": [
+    "802111BC",
+    "80211230",
+    "804F3BE0",
+    "804F3CF4",
+    "804F3D10",
+    "804F3D40"
+   ]
+  },
+  {
+   "title": "One extra save slot hidden",
+   "what": "The list of extra characters on a memory card shows two entries in place of three, and the slot table skips the third. That third entry is the record that now holds the Common Bank and the palettes.",
+   "pc": "not needed if the PC version keeps the bank and palettes elsewhere",
+   "addresses": [
+    "8030CE70",
+    "80471ACC"
+   ]
+  },
+  {
+   "title": "Rare item alerts",
+   "what": "A rare item on the floor gets a dot on the map, and a sound plays when it drops. Both check for item kind 4, the rare drop.",
+   "pc": "port it",
+   "addresses": [
+    "80102788",
+    "8011AEC4",
+    "804F3C10",
+    "804F3CC0"
+   ]
+  },
+  {
+   "title": "Mag feeding alert",
+   "what": "A sound plays when the mag can be fed again, except in the online lobby.",
+   "pc": "port it",
+   "addresses": [
+    "80110F30",
+    "804F3CDC"
+   ]
+  },
+  {
+   "title": "Shops and tekker without questions",
+   "what": "Buying armor, a shield, a unit or a weapon skips the messages that you cannot equip it and the offer to equip it. The tekker skips the offer too.",
+   "pc": "port it",
+   "addresses": [
+    "8021A490",
+    "8021AC2C",
+    "8021BA70",
+    "8021C244",
+    "80220DF8"
+   ]
+  },
+  {
+   "title": "Shop stock by level",
+   "what": "The level ranges that pick shop stock moved: tools step up at 51 and 101 (were 61 and 100), techniques at 51 and 101 (were 43 and 61). This goes with Return to Ragol's own shop tables.",
+   "pc": "port it with the shop data",
+   "addresses": [
+    "80223D08",
+    "80223D80"
+   ]
+  },
+  {
+   "title": "Section ID shop bonus",
+   "what": "Redria and Yellowboze had no favored weapon type for shop grinds. Now they have types 6 and 1, handguns and sabers.",
+   "pc": "port it",
+   "addresses": [
+    "804CA0D0"
+   ]
+  },
+  {
+   "title": "No meseta loss",
+   "what": "Two save steps no longer set the saved character's meseta to 0. Both run when a session starts or an online character is saved. It is part of the \"No item loss\" patch too.",
+   "pc": "port it",
+   "addresses": [
+    "801FFA44",
+    "80200FD0"
+   ]
+  },
+  {
+   "title": "No open session mark in the save",
+   "what": "The game marks a saved character while a session is open. Return to Ragol always writes 0, so a character is never marked. It is one more place of the \"No item loss\" patch.",
+   "pc": "port it, or leave the mark out",
+   "addresses": [
+    "80202B94"
+   ]
+  },
+  {
+   "title": "Saved copy of the pack",
+   "what": "After a crash online, the player keeps the pack as of the last checkpoint and not only what was equipped. GMK's reason: a crash should not cost players their items. Part of a public patch, newserv's ItemLossPrevention (\"No item loss\").",
+   "pc": "keep the rule that a crash costs nothing",
+   "addresses": [
+    "801D3A1C",
+    "802C402C",
+    "802D2AEC"
+   ]
+  },
+  {
+   "title": "Rain",
+   "what": "Rain also starts in a jungle area (floor 0x1A). Its density changes from 36 to 16 on floor 0x1E and from 9 to 10 elsewhere, and three numbers that shape the drops change. The Widescreen disc keeps the original rain.",
+   "pc": "port it",
+   "addresses": [
+    "80197D4C",
+    "80299CAC",
+    "805DBF30",
+    "805DBF34",
+    "805DBF38"
+   ]
+  },
+  {
+   "title": "Map and radar",
+   "what": "The map in the corner is a little larger, in a new place and more see through. It can zoom from 1000 to 5000 (was 1200 to 3500), starts at 2500 in place of 2000, changes one setting of the zoom buttons and shows markers from farther away. The full map's arrows and button hints moved to fit. The Widescreen disc does not have most of this group; see the last part of this report.",
+   "pc": "port the zoom and marker range; place it again for wide screens",
+   "addresses": [
+    "801FADCC",
+    "801FB0D0",
+    "801FB528",
+    "8044FF28",
+    "804779BC",
+    "804C874C",
+    "804C8784",
+    "804C87B4",
+    "804C880C",
+    "804C8824",
+    "804C883C",
+    "804D0FC4",
+    "805D35F4",
+    "805D35F8",
+    "805DC564",
+    "805DD4C0",
+    "805DD4D0",
+    "805DD4E4",
+    "805DD4EC"
+   ]
+  },
+  {
+   "title": "Things stay visible from farther away",
+   "what": "Items, weapons, players, characters in town, doors, fences, keys, boxes, warps, lasers, particles and small texts are drawn from farther away, mostly 400 to 600 or 800. The names of the functions that read each number say what it is for.",
+   "pc": "port it, or replace it with the PC version's own draw distance setting",
+   "addresses": [
+    "804DD288",
+    "805D94F0",
+    "805DA39C",
+    "805DA9C4",
+    "805DAA80",
+    "805DABD0",
+    "805DACA8",
+    "805DB1BC",
+    "805DB1C0",
+    "805DB2E0",
+    "805DB410",
+    "805DB430",
+    "805DB450",
+    "805DB5D0",
+    "805DB614",
+    "805DB624",
+    "805DB634",
+    "805DB644",
+    "805DB69C",
+    "805DB6F0",
+    "805DB710",
+    "805DB72C",
+    "805DB74C",
+    "805DB770",
+    "805DB794",
+    "805DB850",
+    "805DBAB8",
+    "805DBAD0",
+    "805DBC80",
+    "805DBCDC",
+    "805DBD00",
+    "805DBD08",
+    "805DBD3C",
+    "805DBD6C",
+    "805DBDB4",
+    "805DBDE0",
+    "805DBE00",
+    "805DBE5C",
+    "805DBE70",
+    "805DBE7C",
+    "805DBE90",
+    "805DBED0",
+    "805DBFA0",
+    "805DBFA8",
+    "805DBFD4",
+    "805DC00C",
+    "805DC040",
+    "805DC060",
+    "805DC2D0",
+    "805DDD30",
+    "805DEF20"
+   ]
+  },
+  {
+   "title": "ragol.org",
+   "what": "One server address is now ragol.org, and the game gives the server version number 0x3A in place of 0x36.",
+   "pc": "not needed, the PC version connects friends directly",
+   "addresses": [
+    "80139D80",
+    "8043EDA0"
+   ]
+  },
+  {
+   "title": "Decoction resets materials",
+   "what": "Using a Decoction takes back every stat material the character has used, with the stats they gave, so the materials can be used again. Until 1.3.3c8 only the Widescreen disc did this. The new code replaces the use effect of the whole item family, so Chocolate, Candy, Cake, the six badges and the Bouquet have no use effect any more.",
+   "pc": "port it",
+   "addresses": [
+    "80353220"
+   ]
+  },
+  {
+   "title": "Moving near enemies",
+   "what": "Two checks that stop the player's movement are skipped. The public patch with the same two places, \"Movement\", describes it as allowing backsteps and movement when enemies are nearby. Until 1.3.3c8 only the Widescreen disc had this.",
+   "pc": "port it; it is also a starting point for the dodge hop",
+   "addresses": [
+    "801CEDF0",
+    "801CFCE0"
+   ]
+  },
+  {
+   "title": "Faster quest talk",
+   "what": "Holding a button moves quest talk on without a new press each time. Until 1.3.3c8 only the Widescreen disc had this. One more word of it, 0x804F3D78, is counted with the data at 0x804F3D40.",
+   "pc": "port it",
+   "addresses": [
+    "801F58BC",
+    "804F3D7C"
+   ]
+  }
+ ],
+ "wide_groups": [
+  {
+   "title": "Technique aiming",
+   "what": "The aiming angle of Foie, Rafoie, Barta, Gibarta and Megid. The original converts these angles twice, so the lock-on cursor gets a meaningless one. Now they are plain degrees, 15 to 30 at level 1, and four of them widen in steps of 10 levels. They are not status effect values: the lock-on cursor reads them. The public patch \"Tech Auto Targeting\" fixes the same bug with other numbers. The code entry also holds the added code of the Bulclaw and Bringer changes.",
+   "pc": "take the fix, unless pre:burst already has it, with these numbers",
+   "addresses": [
+    "8022DD90",
+    "804CC1E4"
+   ]
+  },
+  {
+   "title": "Technique sounds",
+   "what": "Twelve functions play a technique's sound with a smaller change of pitch at higher levels. Sound only, no effect on play.",
+   "pc": "take the fix, unless pre:burst already has it",
+   "addresses": [
+    "8022B4C4",
+    "8022FC18",
+    "80230424",
+    "80231A28",
+    "80232798",
+    "8023308C",
+    "80235138",
+    "80237764",
+    "80237F3C",
+    "80238950",
+    "80239328",
+    "8023CC58"
+   ]
+  },
+  {
+   "title": "Weapon attributes on minibosses and Olga Flow",
+   "what": "An attack on an enemy looks at fewer bits of its type, so a weapon's attribute percentage also counts against minibosses and Olga Flow.",
+   "pc": "take the fix, unless pre:burst already has it",
+   "addresses": [
+    "800142B8",
+    "80015CE0",
+    "80166800"
+   ]
+  },
+  {
+   "title": "Enemies",
+   "what": "Olga Flow takes Barta as meant in place of hurting the player. The Morfos laser no longer hits a frozen player many times. A Bulclaw's claws get their HP when they split off. The Dark Bringer's rush skips players with a certain state mark, not traced further. Grass Assassins no longer shrink when they die outside the Caves. Delbiters in the Control Tower get their death sound. Gi Gue and Ill Gill no longer make one of their particle effects.",
+   "pc": "take the fix, unless pre:burst already has it; the Bringer and the two particle changes are not in the public patches, so look at them again first",
+   "addresses": [
+    "802BD474",
+    "80337570",
+    "80091954",
+    "80099348",
+    "800BCB88",
+    "8030398C",
+    "802CBB00",
+    "80366790"
+   ]
+  },
+  {
+   "title": "Items",
+   "what": "Shields can reach their highest DFP and EVP (two limits were swapped). An item number past the end of its table uses the last entry, and an unknown unit cannot be equipped. A unit wrapped as a present no longer counts wrongly. Moving a stack in or out of the bank sets the amount to 1 first (its code is counted with 0x804F4190). For deposits it wrote to a place that our longer list of 45 items had moved, which damaged the list's 31st item; release 1.3.4c8 corrects the place. A dropped item's search for the ground uses one more kind of floor.",
+   "pc": "take the fix, unless pre:burst already has it",
+   "addresses": [
+    "80118774",
+    "80118EA4",
+    "8011CC7C",
+    "8011CD38",
+    "8011CD88",
+    "80105208",
+    "8021E9D0",
+    "80221E90",
+    "80101DC8"
+   ]
+  },
+  {
+   "title": "VR Spaceship drops",
+   "what": "Enemies up to a height of 250 can drop items, 100 before. The public patch uses 220.",
+   "pc": "port it",
+   "addresses": [
+    "805DAAB4"
+   ]
+  },
+  {
+   "title": "Mag revival",
+   "what": "A mag can revive its owner in quests, revival goes before another mag action, and the player is not counted as dead while the mag revives them.",
+   "pc": "take the fix, unless pre:burst already has it",
+   "addresses": [
+    "80112800",
+    "80112E6C",
+    "801131B4",
+    "801CA818"
+   ]
+  },
+  {
+   "title": "Quests by episode",
+   "what": "The download quest counters list only the quests of the episode being played.",
+   "pc": "port it",
+   "addresses": [
+    "80219304"
+   ]
+  },
+  {
+   "title": "Log window",
+   "what": "Holding two buttons stops the log window from scrolling.",
+   "pc": "port it",
+   "addresses": [
+    "804F3B94"
+   ]
+  },
+  {
+   "title": "Chat windows and Word Select",
+   "what": "Chat bubbles and the log no longer change characters after a tab or line break. Word Select starts from its first list.",
+   "pc": "take the fix, unless pre:burst already has it",
+   "addresses": [
+    "80251C68",
+    "80269B5C",
+    "80346E4C"
+   ]
+  },
+  {
+   "title": "Weapon and attack settings",
+   "what": "The Twin Gun and Wind Cane types lose two or three setting bits, the S-Rank Knuckle uses the common equip step, and an attack's stage reads as 0 unless the player has a certain state mark. What players notice was not traced.",
+   "pc": "look again when weapons are ported",
+   "addresses": [
+    "8012A190",
+    "8012A3D8",
+    "804F27C4",
+    "800EC488"
+   ]
+  },
+  {
+   "title": "Looks and sounds",
+   "what": "Hell and Dark specials show their effect on success. Traps move, Christmas trees draw all their parts, boxes and laser fence switches no longer fade, and rain has other colors. The TP bar has its own color. The Ruins laser fence plays its sound at the right moment. Reverser's target stays in place, and the camera after the Gol Dragon is the normal one.",
+   "pc": "take the fix, unless pre:burst already has it",
+   "addresses": [
+    "80358440",
+    "803584CC",
+    "80171130",
+    "80184384",
+    "80189F54",
+    "801938D8",
+    "804B8990",
+    "8026F6FC",
+    "8026F810",
+    "804D0E44",
+    "8016689C",
+    "801C6490",
+    "802FDD2C"
+   ]
+  },
+  {
+   "title": "Music",
+   "what": "The lobby can play its own theme, four event songs are other files, and the ending uses its full songs in place of the looped ones.",
+   "pc": "port it",
+   "addresses": [
+    "8017E210",
+    "804B57B8",
+    "804F0D00",
+    "80472BC4",
+    "80472BD8"
+   ]
+  },
+  {
+   "title": "Keyboard and play time",
+   "what": "The keyboard types a US layout, and the play time shown for a character no longer stops at 9,999 hours.",
+   "pc": "not needed for the keyboard; port the play time",
+   "addresses": [
+    "8049DDAC",
+    "8049DE20",
+    "8033F7C8"
+   ]
+  },
+  {
+   "title": "Where the Widescreen disc keeps the original",
+   "what": "Return to Ragol changed these on the Native disc only: the rain, and the map in the corner and its zoom. The Widescreen disc holds the original values. A few more of the map's numbers are in the next group, because they also moved for the wide screen.",
+   "pc": "choose one map; the rest follows the disc we choose",
+   "addresses": [
+    "80197D4C",
+    "801FADCC",
+    "801FB0D0",
+    "801FB528",
+    "80299CAC",
+    "804C883C",
+    "805D35F4",
+    "805D35F8",
+    "805DBF30",
+    "805DBF34",
+    "805DBF38",
+    "805DD4C0",
+    "805DD4D0",
+    "805DD4E4",
+    "805DD4EC"
+   ]
+  },
+  {
+   "title": "Widescreen view",
+   "what": "Positions and sizes moved for a picture 848 wide in place of 640 (most shift by 104 or 208, or grow by 1.325), a few title and menu drawing steps, the character's place on the select screen, and a list of 12 built-in codes at 0x804FE020, all of which only widen the view.",
+   "pc": "not needed, the PC version has its own widescreen",
+   "addresses": [
+    "80291064",
+    "80307344",
+    "80320B7C",
+    "80320E68",
+    "8033A6D8",
+    "8034A5D0",
+    "8036D774",
+    "8036D94C",
+    "8036DA58",
+    "8036DB1C",
+    "803E20D8",
+    "80434118",
+    "8043481C",
+    "80434828",
+    "80438D40",
+    "80438D48",
+    "8043ED2C",
+    "8043ED60",
+    "80446958",
+    "8044A7D0",
+    "8044FE10",
+    "804504A0",
+    "80464E88",
+    "80464F18",
+    "80464F50",
+    "8046638C",
+    "80466394",
+    "804663A4",
+    "804663AC",
+    "804663B4",
+    "804663BC",
+    "804663CC",
+    "804663D4",
+    "804663E4",
+    "804663EC",
+    "80466454",
+    "804664AC",
+    "80466720",
+    "80466728",
+    "80466730",
+    "80466738",
+    "80466748",
+    "80466750",
+    "80466758",
+    "804719E8",
+    "80471A04",
+    "80471A30",
+    "80471A4C",
+    "80472538",
+    "80472548",
+    "80472550",
+    "80472570",
+    "804727E8",
+    "80472830",
+    "80472850",
+    "80472858",
+    "80472860",
+    "80472868",
+    "80472870",
+    "80472878",
+    "80472880",
+    "80472888",
+    "80472890",
+    "80472898",
+    "804728A0",
+    "804728A8",
+    "80474D70",
+    "80474DFC",
+    "80474E24",
+    "80474E44",
+    "80474EB4",
+    "80474ED4",
+    "8047535C",
+    "804755F0",
+    "804758B8",
+    "804758E8",
+    "80475908",
+    "80475910",
+    "804764C8",
+    "804764D8",
+    "804764E8",
+    "80476550",
+    "80476568",
+    "80476770",
+    "80477090",
+    "804770BC",
+    "80477178",
+    "80477188",
+    "80477198",
+    "804771D8",
+    "804771F0",
+    "80477200",
+    "80477210",
+    "80477220",
+    "80477278",
+    "804772C0",
+    "804772C8",
+    "804772E8",
+    "80477848",
+    "804778A0",
+    "80477C70",
+    "80477C78",
+    "80477CAC",
+    "80477D48",
+    "804783E0",
+    "804786C8",
+    "80478728",
+    "80478740",
+    "80478748",
+    "804787A8",
+    "804787D8",
+    "80478808",
+    "80478838",
+    "80478858",
+    "80478890",
+    "804788A0",
+    "804788A8",
+    "804788D8",
+    "804789E8",
+    "80480A28",
+    "8048DFA0",
+    "804C8748",
+    "804C8784",
+    "804C87B4",
+    "804C880C",
+    "804C8824",
+    "804D0FC0",
+    "804DB908",
+    "804DBC88",
+    "804DBCE8",
+    "804DBF68",
+    "804DBF88",
+    "804DC2E8",
+    "804EEAE4",
+    "804EF1E4",
+    "804EF224",
+    "804EF284",
+    "804EF2E4",
+    "804EF344",
+    "804EF3E0",
+    "804F19F8",
+    "804F4190",
+    "804FE020",
+    "804FE120",
+    "804FE138",
+    "804FE148",
+    "804FE168",
+    "804FE17C",
+    "804FE188",
+    "804FE194",
+    "804FE1B8",
+    "804FE1D0",
+    "804FE1DC",
+    "804FE1E8",
+    "804FE238",
+    "804FE250",
+    "804FE268",
+    "804FE2A4",
+    "804FE2B0",
+    "804FE2D8",
+    "804FE300",
+    "804FE30C",
+    "804FE31C",
+    "804FE328",
+    "804FE590",
+    "804FE5D8",
+    "804FE8E8",
+    "804FE990",
+    "804FE9C8",
+    "804FE9E4",
+    "804FE9E8",
+    "804FEA30",
+    "804FEA80",
+    "804FEE40",
+    "804FEE68",
+    "804FEE74",
+    "804FEE80",
+    "804FEE88",
+    "804FEE98",
+    "804FEEA0",
+    "804FEEAC",
+    "804FEEC0",
+    "804FEED0",
+    "804FEEE8",
+    "805D7D14",
+    "805D7E2C",
+    "805D7E30",
+    "805D7E98",
+    "805D91D4",
+    "805D936C",
+    "805D9584",
+    "805D958C",
+    "805D95A4",
+    "805D95AC",
+    "805D95D8",
+    "805D95DC",
+    "805D95EC",
+    "805D95F0",
+    "805D95F4",
+    "805DA8EC",
+    "805DA934",
+    "805DAA8C",
+    "805DBDDC",
+    "805DC09C",
+    "805DCA4C",
+    "805DCAD8",
+    "805DCC1C",
+    "805DD4B0",
+    "805DD4BC",
+    "805DD4E0",
+    "805DD718",
+    "805DD8AC",
+    "805DD970",
+    "805DDA48",
+    "805DDABC",
+    "805DDAD8",
+    "805DDADC",
+    "805DDBA0",
+    "805DDC60",
+    "805DDCFC",
+    "805DDDD0",
+    "805DDDD8",
+    "805DDFB4",
+    "805DDFBC",
+    "805DDFD8",
+    "805DE280",
+    "805DE5B8",
+    "805DE5C0",
+    "805DE5F0",
+    "805DE8B0",
+    "805DE8FC",
+    "805DE990",
+    "805DF4E8",
+    "805DF4F0",
+    "805DF500",
+    "805DF50C",
+    "805DF6A0",
+    "805DF6A8",
+    "805DF700",
+    "805DF790",
+    "805DF8C8",
+    "805DF8D0",
+    "805DF8E4",
+    "805DFAF0",
+    "805DFD0C",
+    "805DFEF4",
+    "805DFEFC",
+    "805DFF14",
+    "805DFF1C",
+    "805E0398"
+   ]
+  }
+ ]
+}

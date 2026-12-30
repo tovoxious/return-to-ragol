@@ -1,0 +1,11 @@
+{
+  "iso": "C:/path/to/Return To Ragol v1.1.0BETA (Widescreen).iso",
+  "iso_native": "C:/path/to/Return To Ragol v1.1.0BETA (Native).iso",
+  "newserv": "tools/newserv/newserv-windows.exe",
+  "dolphin_exe": "C:/path/to/Dolphin-x64/Dolphin.exe",
+  "dolphin_user": "C:/path/to/a/separate/dolphin-user",
+  "test_user": "build/dolphin-user",
+  "test_card": "build/dolphin-user/GC/USA/Card A",
+  "build": "build",
+  "releases": "releases"
+}

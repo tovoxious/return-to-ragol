@@ -1,0 +1,337 @@
+{
+  "release": "1.3.3c8",
+  "base": "1.3.2c8",
+  "note": "GMK and tovox, 2026-12-22 and 23: the final S-Rank balance for the public RtR ver.2. Built by python -m ragol.release from the 1.3.2c8 images. One line of stats per S-Rank type (GMK's list), single weapons, photon colors and ranged specials from the ItemPMT tovox finished in the editor, eight drop rates (every section ID now has 0, 1, 2 and 3 boosted drops per episode on Normal, Hard, Very Hard and Ultimate, ID cards not counted), and descriptions that no longer matched.",
+  "drops": [
+    {
+      "episode": 2,
+      "difficulty": "Ultimate",
+      "enemy": "GILLCHIC",
+      "item": "010132",
+      "item_name": "ELECTRO FRAME",
+      "section_ids": ["Viridia", "Skyly", "Bluefull", "Purplenum", "Pinkal", "Redria", "Oran", "Yellowboze"],
+      "old_rate": "13/8192",
+      "new_rate": "1/512"
+    },
+    {
+      "episode": 2,
+      "difficulty": "Ultimate",
+      "enemy": "SINOW_ZOA",
+      "item": "031102",
+      "item_name": "Book of KATANA3",
+      "section_ids": ["Greenill", "Skyly", "Bluefull", "Purplenum", "Pinkal", "Oran", "Yellowboze", "Whitill"],
+      "old_rate": "13/4096",
+      "new_rate": "1/256"
+    },
+    {
+      "episode": 2,
+      "difficulty": "Ultimate",
+      "enemy": "SINOW_ZOA",
+      "item": "031102",
+      "item_name": "Book of KATANA3",
+      "section_ids": ["Redria"],
+      "old_rate": "1/128",
+      "new_rate": "1/256"
+    },
+    {
+      "episode": 1,
+      "difficulty": "VeryHard",
+      "enemy": "BOOMA",
+      "item": "000E00",
+      "item_name": "DOUBLE SABER",
+      "section_ids": ["Viridia"],
+      "old_rate": "1/64",
+      "new_rate": "1/128"
+    },
+    {
+      "episode": 1,
+      "difficulty": "VeryHard",
+      "enemy": "BOOMA",
+      "item": "000E00",
+      "item_name": "DOUBLE SABER",
+      "section_ids": ["Redria"],
+      "old_rate": "1/128",
+      "new_rate": "1/64"
+    },
+    {
+      "episode": 1,
+      "difficulty": "Normal",
+      "enemy": "RAG_RAPPY",
+      "item": "030D13",
+      "item_name": "Rappy's Wing",
+      "section_ids": ["Yellowboze"],
+      "old_rate": "7/512",
+      "new_rate": "5/512"
+    },
+    {
+      "episode": 1,
+      "difficulty": "Ultimate",
+      "enemy": "DRAGON",
+      "item": "002E00",
+      "item_name": "TWIN FREEZE",
+      "section_ids": ["Pinkal"],
+      "old_rate": "1/8",
+      "new_rate": "1/16"
+    },
+    {
+      "episode": 2,
+      "difficulty": "Ultimate",
+      "enemy": "GILLCHIC",
+      "item": "010132",
+      "item_name": "ELECTRO FRAME",
+      "section_ids": ["Whitill"],
+      "old_rate": "1/256",
+      "new_rate": "1/512"
+    }
+  ],
+  "s_rank_balance": {
+    "base_rows_sha256": "c6c84dd2a4dbc1e189ca197eebb8e378f408a59ec8dba4134f19ae2c33b7ce68",
+    "types": {
+      "DAGGER": {"requirement": ["ATP", 500], "atp": [10, 20], "ata": 55, "grind": 200, "stat": ["EVP", 50], "tech": 0, "targets": 2},
+      "CANE": {"requirement": ["MST", 500], "atp": [10, 20], "ata": 60, "grind": 120, "stat": null, "tech": 17, "targets": 2, "mst": 50, "range_like": 10},
+      "CLAW": {"requirement": ["ATP", 500], "atp": [180, 200], "ata": 70, "grind": 250, "stat": ["EVP", 50], "tech": 0, "targets": 3},
+      "GUN": {"requirement": ["ATA", 150], "atp": [10, 20], "ata": 60, "grind": 200, "stat": null, "tech": 0, "targets": 1},
+      "MECHGUN": {"requirement": ["ATA", 150], "atp": [10, 20], "ata": 40, "grind": 9, "stat": null, "tech": 0, "targets": 1},
+      "PARTISAN": {"requirement": ["ATP", 500], "atp": [10, 20], "ata": 60, "grind": 200, "stat": ["LCK", 15], "tech": 0, "targets": 10},
+      "AUTO-RIFLE": {"requirement": ["ATA", 150], "atp": [10, 20], "ata": 75, "grind": 220, "stat": ["LCK", 15], "tech": 0, "targets": 1},
+      "ROD": {"requirement": ["MST", 500], "atp": [10, 20], "ata": 70, "grind": 180, "stat": null, "tech": 19, "targets": 3, "mst": 50},
+      "SABER": {"requirement": ["ATP", 500], "atp": [150, 170], "ata": 70, "grind": 250, "stat": null, "tech": 16, "targets": 2},
+      "SHOT": {"requirement": ["ATA", 150], "atp": [10, 20], "ata": 60, "grind": 125, "stat": ["DFP", 50], "tech": 0, "targets": 5},
+      "SLICER": {"requirement": ["ATP", 500], "atp": [10, 20], "ata": 55, "grind": 140, "stat": null, "tech": 0, "targets": 3},
+      "SWORD": {"requirement": ["ATP", 500], "atp": [200, 220], "ata": 55, "grind": 250, "stat": ["DFP", 50], "tech": 0, "targets": 10},
+      "TWIN": {"requirement": ["ATP", 500], "atp": [50, 70], "ata": 55, "grind": 250, "stat": null, "tech": 0, "targets": 2},
+      "WAND": {"requirement": ["MST", 500], "atp": [10, 20], "ata": 60, "grind": 180, "stat": null, "tech": 18, "targets": 3, "mst": 50},
+      "KATANA": {"requirement": ["ATP", 500], "atp": [170, 190], "ata": 70, "grind": 250, "stat": ["MST", 50], "tech": 0, "targets": 5},
+      "KNUCKLE": {"requirement": ["ATP", 500], "atp": [250, 270], "ata": 80, "grind": 250, "stat": ["EVP", 50], "tech": 17, "targets": 3},
+      "LAUNCHER": {"requirement": ["ATA", 150], "atp": [180, 200], "ata": 60, "grind": 180, "stat": ["LCK", 15], "tech": 0, "targets": 1},
+      "NEEDLE": {"requirement": ["ATA", 150], "atp": [10, 20], "ata": 55, "grind": 70, "stat": null, "tech": 0, "targets": 5},
+      "SCYTHE": {"requirement": ["ATP", 500], "atp": [10, 20], "ata": 60, "grind": 180, "stat": null, "tech": 0, "targets": 10},
+      "SWORDS": {"requirement": ["ATP", 500], "atp": [180, 200], "ata": 60, "grind": 250, "stat": null, "tech": 0, "targets": 2}
+    },
+    "weapons": {
+      "007208": {"name": "RED DAGGER", "atp": [125, 200]},
+      "007403": {"name": "SLICER OF ASSASSIN", "special": 33},
+      "007102": {"name": "ZANBA", "stat": ["LCK", 15], "why": "class-exclusive"},
+      "007202": {"name": "S-RED'S BLADE", "stat": ["LCK", 15], "why": "class-exclusive"},
+      "007503": {"name": "RUBY BULLET", "grind": 190, "stat": ["LCK", 15], "why": "class-exclusive; 400 ATP at most with grinds (tovox, 2026-12-23): 20 + 190 x 2"},
+      "007803": {"name": "BARANZ LAUNCHER", "stat": ["LCK", 15], "why": "class-exclusive"},
+      "007904": {"name": "SUMMIT MOON", "stat": ["LCK", 15], "why": "class-exclusive"},
+      "007A03": {"name": "SORCERER'S CANE", "stat": ["LCK", 15], "why": "class-exclusive"},
+      "007B04": {"name": "MAGICAL PIECE", "stat": ["LCK", 15], "why": "class-exclusive"},
+      "007C03": {"name": "DEMOLITION COMET", "stat": ["LCK", 15], "why": "class-exclusive"},
+      "007C04": {"name": "DOUBLE SABER", "stat": ["LCK", 15], "why": "class-exclusive"},
+      "007D04": {"name": "HEART OF POUMN", "stat": ["LCK", 15], "why": "class-exclusive"},
+      "007F03": {"name": "SPREAD NEEDLE", "stat": ["LCK", 15], "why": "class-exclusive"},
+      "00A602": {
+        "name": "GUILTY LIGHT",
+        "stat": ["LCK", 15],
+        "why": "class-exclusive; the special field cleared (tovox, 2026-12-23): the game sets Zalure from the code, like the other nine Jellen and Zalure S-Ranks",
+        "special": 0
+      },
+      "008003": {"name": "MADAM'S UMBRELLA", "tech": 30, "why": "keeps Shifta and Deband"},
+      "008004": {"name": "MADAM'S PARASOL", "tech": 29, "why": "keeps Resta and Anti"}
+    },
+    "photons": {
+      "0": [["00750E", "SUPPRESSED GUN", 17], ["00780E", "CRUSH BULLET", 17], ["007D03", "PHOTON CLAW", 17]],
+      "1": [["007502", "VARISTA", 5], ["007608", "VISK-235W", 17]],
+      "2": [
+        ["007609", "WALS-MK2", 17],
+        ["00770F", "H&S25 JUSTICE", 17],
+        ["007A03", "SORCERER'S CANE", 17],
+        ["007D0D", "NEI'S REPCA", 17],
+        ["00A508", "G-ASSASSIN'S SABERS", 17]
+      ],
+      "3": [
+        ["007108", "RED SWORD", 17],
+        ["007208", "RED DAGGER", 17],
+        ["00720B", "BLOODY ART", 17],
+        ["007408", "RED SLICER", 17],
+        ["007503", "RUBY BULLET", 17],
+        ["007508", "RED HANDGUN", 17],
+        ["007710", "RED MECHGUN", 17],
+        ["00780A", "METEOR SMASH", 17],
+        ["007C01", "STAG CUTLERY", 17],
+        ["008008", "RED PARTISAN", 6]
+      ],
+      "4": [
+        ["007204", "CROSS SCAR", 17],
+        ["007708", "L&K14 COMBAT", 17],
+        ["007810", "FINAL IMPACT", 17],
+        ["007B0B", "THE SIGH OF A GOD", 17],
+        ["00800C", "GAE BOLG", 6]
+      ],
+      "5": [["008003", "MADAM'S UMBRELLA", 6], ["008004", "MADAM'S PARASOL", 6]],
+      "6": [["007409", "DISKA OF LIBERATOR", 17], ["00750C", "CUSTOM RAY ver.OO", 17], ["007904", "SUMMIT MOON", 17]],
+      "8": [["00A808", "BRAVE KNUCKLE", 17], ["00A80A", "GOD HAND", 17], ["00A80B", "SONIC KNUCKLE", 17], ["00A80C", "ANGRY FIST", 17]],
+      "13": [
+        ["007104", "DRAGON SLAYER", 17],
+        ["00720A", "S-BEAT'S BLADE", 17],
+        ["007403", "SLICER OF ASSASSIN", 17],
+        ["00760A", "EGG BLASTER", 17],
+        ["00760D", "JUSTY-23ST", 17],
+        ["007903", "KALI'S FURY", 17],
+        ["007C03", "DEMOLITION COMET", 17],
+        ["007D0A", "SILENCE CLAW", 17]
+      ],
+      "16": [["00740C", "DISKA OF BRAVEMAN", 17], ["007803", "BARANZ LAUNCHER", 17]],
+      "19": [["00700E", "VICTOR AXE", 0]],
+      "20": [["007010", "DURANDAL", 7], ["007C0F", "CADUCEUS", 17], ["00A60C", "RED SCORPIO", 17]],
+      "21": [["008009", "CHAMELEON SCYTHE", 6]],
+      "22": [["007C0E", "DOUBLE SABER", 17], ["00A507", "MUSASHI", 17]],
+      "23": [
+        ["00720D", "TWIN CHAKRAM", 17],
+        ["00740D", "FLIGHT CUTTER", 17],
+        ["007A10", "RABBIT WAND", 17],
+        ["007B04", "MAGICAL PIECE", 17],
+        ["007D04", "HEART OF POUMN", 17],
+        ["00800D", "IMPERIAL PICK", 6],
+        ["00800E", "BRIONAC", 6],
+        ["00A602", "GUILTY LIGHT", 17]
+      ]
+    },
+    "ranged_specials": {
+      "remove": [["007503", "RUBY BULLET", 2], ["007B0B", "THE SIGH OF A GOD", 3], ["007C0F", "CADUCEUS", 5], ["008702", "OROTIAGITO", 0], ["00A510", "ASUKA", 2]],
+      "add": [{"code": "00A602", "name": "GUILTY LIGHT", "range": 2}]
+    },
+    "changed": 340
+  },
+  "text_entries": {
+    "stars": [708, 712],
+    "entries": [
+      {
+        "code": "007403",
+        "name": "SLICER OF ASSASSIN",
+        "text_id": 855,
+        "description": ["A legendary", "throwing blade", "used by elite", "assassins. Its", "special attack can", "kill instantly."],
+        "why": "its special is Dark now; the regular weapon keeps the text it shared"
+      },
+      {
+        "code": "007B03",
+        "name": "MARINA'S BAG",
+        "text_id": 856,
+        "description": ["This medical bag", "boosts low level", "attack techniques", "and gradually", "restores HP."],
+        "why": "its boost is Foie, Zonde and Barta now, not Resta and Anti"
+      },
+      {
+        "code": "007C0F",
+        "name": "CADUCEUS",
+        "text_id": 857,
+        "description": ["A special weapon", "made from a", "legendary cane. Its", "special attack", "steals enemy TP."],
+        "why": "it no longer boosts Grants"
+      }
+    ]
+  },
+  "texts": [
+    {
+      "code": "01033C",
+      "name": "Wizard/Technique",
+      "set": {
+        "TextJapanese": [
+          "\u0096h\u008b\u00ef\u0082\u00c9\u0091}\u0082\u00b7\u0095\u00e2\u008b\u00ad\u0083\u0086\u0083j\u0083b\u0083g\n\u0091}\u0082\u00b5\u0082\u00c4\u0082\u00a2\u0082\u00e9\u008a\u00d4\u0081A\u0088\u00ea\u008e\u009e\u0093I\u0082\u00c9\n\u0091\u0095\u0094\u00f5\u008e\u00d2\u0082\u00cc\u0091S\u0082\u00c4\u0082\u00cc\u0083e\u0083N\u0083j\u0083b\n\u0083N\u0082k\u0082u\u0082\u00f0\u0082P\u008f\u00e3\u0082\u00b0\u0082\u00e9\u0081B",
+          "\u0096h\u008b\u00ef\u0082\u00c9\u0091}\u0082\u00b7\u0095\u00e2\u008b\u00ad\u0083\u0086\u0083j\u0083b\u0083g\n\u0091}\u0082\u00b5\u0082\u00c4\u0082\u00a2\u0082\u00e9\u008a\u00d4\u0081A\u0088\u00ea\u008e\u009e\u0093I\u0082\u00c9\n\u0091\u0095\u0094\u00f5\u008e\u00d2\u0082\u00cc\u0091S\u0082\u00c4\u0082\u00cc\u0083e\u0083N\u0083j\u0083b\n\u0083N\u0082k\u0082u\u0082\u00f0\u0082R\u008f\u00e3\u0082\u00b0\u0082\u00e9\u0081B"
+        ],
+        "TextEnglish": [
+          "A reinforcing unit\nfor protective\ngear. Raises all\ntechniques by\n1 level when\nequipped.",
+          "A reinforcing unit\nfor protective\ngear. Raises all\ntechniques by\n3 levels when\nequipped."
+        ],
+        "TextGerman": [
+          "Verst\u00e4rkungsein-\nheit f\u00fcr Schutz-\nausr\u00fcstung. Alle\nKampfmethoden \nwerden um eine \nStufe angehoben.",
+          "Verst\u00e4rkungsein-\nheit f\u00fcr Schutz-\nausr\u00fcstung. Alle\nKampfmethoden \nwerden um 3 \nStufen angehoben."
+        ],
+        "TextFrench": [
+          "Unit\u00e9 de\nrenforcement.\nAugmente toutes\nles techniques\nd'1 niveau.",
+          "Unit\u00e9 de\nrenforcement.\nAugmente toutes\nles techniques\nde 3 niveaux."
+        ],
+        "TextSpanish": [
+          "Unidad de refuerzo\npara equipos de\nprotecci\u00f3n.\nAumenta en 1 nivel\ntodas las\nt\u00e9cnicas.",
+          "Unidad de refuerzo\npara equipos de\nprotecci\u00f3n.\nAumenta en 3 niveles\ntodas las\nt\u00e9cnicas."
+        ]
+      },
+      "why": "tovox, 2026-12-23: the text said 1 level, the game gives 3"
+    },
+    {
+      "code": "01033D",
+      "name": "Devil/Technique",
+      "set": {
+        "TextJapanese": [
+          "\u0096h\u008b\u00ef\u0082\u00c9\u0091}\u0082\u00b7\u0095\u00e2\u008b\u00ad\u0083\u0086\u0083j\u0083b\u0083g\n\u0091}\u0082\u00b5\u0082\u00c4\u0082\u00a2\u0082\u00e9\u008a\u00d4\u0081A\u0088\u00ea\u008e\u009e\u0093I\u0082\u00c9\n\u0091\u0095\u0094\u00f5\u008e\u00d2\u0082\u00cc\u0091S\u0082\u00c4\u0082\u00cc\u0083e\u0083N\u0083j\u0083b\n\u0083N\u0082k\u0082u\u0082\u00f0\u0082Q\u008f\u00e3\u0082\u00b0\u0082\u00e9\u0081B",
+          "\u0096h\u008b\u00ef\u0082\u00c9\u0091}\u0082\u00b7\u0095\u00e2\u008b\u00ad\u0083\u0086\u0083j\u0083b\u0083g\n\u0091}\u0082\u00b5\u0082\u00c4\u0082\u00a2\u0082\u00e9\u008a\u00d4\u0081A\u0088\u00ea\u008e\u009e\u0093I\u0082\u00c9\n\u0091\u0095\u0094\u00f5\u008e\u00d2\u0082\u00cc\u0091S\u0082\u00c4\u0082\u00cc\u0083e\u0083N\u0083j\u0083b\n\u0083N\u0082k\u0082u\u0082\u00f0\u0082S\u008f\u00e3\u0082\u00b0\u0082\u00e9\u0081B"
+        ],
+        "TextEnglish": [
+          "A reinforcing unit\nfor protective\ngear. Raises all\ntechniques by\n2 levels when\nequipped.",
+          "A reinforcing unit\nfor protective\ngear. Raises all\ntechniques by\n4 levels when\nequipped."
+        ],
+        "TextGerman": [
+          "Verst\u00e4rkungsein-\nheit f\u00fcr Schutz-\nausr\u00fcstung. Alle\nKampfmethoden \nwerden um 2 \nStufen angehoben.",
+          "Verst\u00e4rkungsein-\nheit f\u00fcr Schutz-\nausr\u00fcstung. Alle\nKampfmethoden \nwerden um 4 \nStufen angehoben."
+        ],
+        "TextFrench": [
+          "Unit\u00e9 de\nrenforcement.\nAugmente toutes\nles techniques\nd'2 niveau.",
+          "Unit\u00e9 de\nrenforcement.\nAugmente toutes\nles techniques\nde 4 niveaux."
+        ],
+        "TextSpanish": [
+          "Unidad de refuerzo\npara equipos de\nprotecci\u00f3n.\nAumenta en 2 nivel\ntodas las\nt\u00e9cnicas.",
+          "Unidad de refuerzo\npara equipos de\nprotecci\u00f3n.\nAumenta en 4 niveles\ntodas las\nt\u00e9cnicas."
+        ]
+      },
+      "why": "the text said 2 levels, the game gives 4"
+    },
+    {
+      "code": "01033E",
+      "name": "God/Technique",
+      "set": {
+        "TextJapanese": [
+          "\u0096h\u008b\u00ef\u0082\u00c9\u0091}\u0082\u00b7\u0095\u00e2\u008b\u00ad\u0083\u0086\u0083j\u0083b\u0083g\n\u0091}\u0082\u00b5\u0082\u00c4\u0082\u00a2\u0082\u00e9\u008a\u00d4\u0081A\u0088\u00ea\u008e\u009e\u0093I\u0082\u00c9\n\u0091\u0095\u0094\u00f5\u008e\u00d2\u0082\u00cc\u0091S\u0082\u00c4\u0082\u00cc\u0083e\u0083N\u0083j\u0083b\n\u0083N\u0082k\u0082u\u0082\u00f0\u0082R\u008f\u00e3\u0082\u00b0\u0082\u00e9\u0081B",
+          "\u0096h\u008b\u00ef\u0082\u00c9\u0091}\u0082\u00b7\u0095\u00e2\u008b\u00ad\u0083\u0086\u0083j\u0083b\u0083g\n\u0091}\u0082\u00b5\u0082\u00c4\u0082\u00a2\u0082\u00e9\u008a\u00d4\u0081A\u0088\u00ea\u008e\u009e\u0093I\u0082\u00c9\n\u0091\u0095\u0094\u00f5\u008e\u00d2\u0082\u00cc\u0091S\u0082\u00c4\u0082\u00cc\u0083e\u0083N\u0083j\u0083b\n\u0083N\u0082k\u0082u\u0082\u00f0\u0082T\u008f\u00e3\u0082\u00b0\u0082\u00e9\u0081B"
+        ],
+        "TextEnglish": [
+          "A reinforcing unit\nfor protective\ngear. Raises all\ntechniques by\n3 levels when\nequipped.",
+          "A reinforcing unit\nfor protective\ngear. Raises all\ntechniques by\n5 levels when\nequipped."
+        ],
+        "TextGerman": [
+          "Verst\u00e4rkungsein-\nheit f\u00fcr Schutz-\nausr\u00fcstung. Alle\nKampfmethoden \nwerden um 3 \nStufen angehoben.",
+          "Verst\u00e4rkungsein-\nheit f\u00fcr Schutz-\nausr\u00fcstung. Alle\nKampfmethoden \nwerden um 5 \nStufen angehoben."
+        ],
+        "TextFrench": [
+          "Unit\u00e9 de\nrenforcement.\nAugmente toutes\nles techniques\nd'3 niveau.",
+          "Unit\u00e9 de\nrenforcement.\nAugmente toutes\nles techniques\nde 5 niveaux."
+        ],
+        "TextSpanish": [
+          "Unidad de refuerzo\npara equipos de\nprotecci\u00f3n.\nAumenta en 3 nivel\ntodas las\nt\u00e9cnicas.",
+          "Unidad de refuerzo\npara equipos de\nprotecci\u00f3n.\nAumenta en 5 niveles\ntodas las\nt\u00e9cnicas."
+        ]
+      },
+      "why": "the text said 3 levels, the game gives 5"
+    },
+    {
+      "code": "007B04",
+      "name": "MAGICAL PIECE",
+      "set": {
+        "TextEnglish": [
+          "Magical Heart-Key\ncane. Boosts mid\nlevel attack\ntechniques. Its\nspecial attack uses\nTP for power.",
+          "Magical Heart-Key\ncane. Boosts low\nlevel attack\ntechniques. Its\nspecial attack uses\nTP for power."
+        ]
+      },
+      "why": "its boost is Foie, Zonde and Barta now"
+    },
+    {
+      "code": "007B0B",
+      "name": "THE SIGH OF A GOD",
+      "set": {
+        "TextEnglish": [
+          "A magical lightning\ncharged cane. Boosts\nZonde techniques.\nIts special attack\nuses TP for power.",
+          "A magical lightning\ncharged cane. Boosts\nlow level attack\ntechniques. Its\nspecial attack uses\nTP for power."
+        ]
+      },
+      "why": "its boost is Foie, Zonde and Barta now"
+    }
+  ],
+  "dol_patches": [
+    {
+      "why": "star lookup 0x8011C914 answers IDs up to 857 (was 854), for the three new text IDs",
+      "address": "8011C91C",
+      "old": "2C030357",
+      "new": "2C03035A"
+    }
+  ]
+}

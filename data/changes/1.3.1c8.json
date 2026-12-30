@@ -1,0 +1,294 @@
+{
+  "release": "1.3.1c8",
+  "base": "1.3.0c8",
+  "note": "tovox, 2026-12-06, after GMK found that S-Rank needles could be equipped by every class in 1.3.0c8. Built by python -m ragol.release from the 1.3.0c8 images; only who can equip some event box S-Ranks changes (ItemPMT UsabilityFlags, bits in srank.CLASS_MASKS). Rules: an S-Rank follows the classes its type has in the original game (srank.ORIGINAL_TYPE_CLASSES) unless GMK's list names a class; MUSASHI, YAMATO and ASUKA stay open to everyone as in 1.2.3c7; RED SWORD is for HUcast and HUcaseal only; ELYSION, AKIKO'S WOK, H&S25 JUSTICE, CADUCEUS, GOBOOMA'S CLAW and MADAM'S PARASOL get the classes of their regular weapon (the first two and GOBOOMA'S CLAW were already everyone, so they are not listed). Each entry names the item and the flags the base must hold.",
+  "classes": [
+    {
+      "code": "007004",
+      "name": "ELYSION",
+      "old": "FF",
+      "new": "EF",
+      "why": "tovox, 2026-12-06: the classes of the regular ELYSION (002C00): HUmar, HUnewearl, RAmar, RAmarl, FOmar, FOmarl, FOnewm, FOnewearl"
+    },
+    {
+      "code": "007104",
+      "name": "DRAGON SLAYER",
+      "old": "FF",
+      "new": "F9",
+      "why": "tovox, 2026-12-06: S-Rank SWORD is hunters only in the original game"
+    },
+    {
+      "code": "007108",
+      "name": "RED SWORD",
+      "old": "D3",
+      "new": "D1",
+      "why": "tovox, 2026-12-06: RED SWORD for HUcast and HUcaseal only (GMK's list said Casts; a sword is for hunters)"
+    },
+    {
+      "code": "00710B",
+      "name": "CRAZY TUNE",
+      "old": "FF",
+      "new": "F9",
+      "why": "tovox, 2026-12-06: S-Rank SWORD is hunters only in the original game"
+    },
+    {
+      "code": "00710C",
+      "name": "CRAZY TUNE",
+      "old": "FF",
+      "new": "F9",
+      "why": "tovox, 2026-12-06: S-Rank SWORD is hunters only in the original game"
+    },
+    {
+      "code": "00710E",
+      "name": "LAST SURVIVOR",
+      "old": "FF",
+      "new": "F9",
+      "why": "tovox, 2026-12-06: S-Rank SWORD is hunters only in the original game"
+    },
+    {
+      "code": "007201",
+      "name": "P-ARMS'S BLADE",
+      "old": "FF",
+      "new": "F9",
+      "why": "tovox, 2026-12-06: S-Rank DAGGER is hunters only in the original game"
+    },
+    {
+      "code": "007203",
+      "name": "BLADE DANCE",
+      "old": "FF",
+      "new": "F9",
+      "why": "tovox, 2026-12-06: S-Rank DAGGER is hunters only in the original game"
+    },
+    {
+      "code": "007204",
+      "name": "CROSS SCAR",
+      "old": "FF",
+      "new": "F9",
+      "why": "tovox, 2026-12-06: S-Rank DAGGER is hunters only in the original game"
+    },
+    {
+      "code": "007208",
+      "name": "RED DAGGER",
+      "old": "FF",
+      "new": "F9",
+      "why": "tovox, 2026-12-06: S-Rank DAGGER is hunters only in the original game"
+    },
+    {
+      "code": "007209",
+      "name": "WOK OF AKIKO'S SHOP",
+      "old": "FF",
+      "new": "F9",
+      "why": "tovox, 2026-12-06: S-Rank DAGGER is hunters only in the original game"
+    },
+    {
+      "code": "00720A",
+      "name": "S-BEAT'S BLADE",
+      "old": "FF",
+      "new": "F9",
+      "why": "tovox, 2026-12-06: S-Rank DAGGER is hunters only in the original game"
+    },
+    {
+      "code": "00720B",
+      "name": "BLOODY ART",
+      "old": "FF",
+      "new": "F9",
+      "why": "tovox, 2026-12-06: S-Rank DAGGER is hunters only in the original game"
+    },
+    {
+      "code": "00720D",
+      "name": "TWIN CHAKRAM",
+      "old": "FF",
+      "new": "F9",
+      "why": "tovox, 2026-12-06: S-Rank DAGGER is hunters only in the original game"
+    },
+    {
+      "code": "00720E",
+      "name": "S-BERILL'S HANDS #0",
+      "old": "FF",
+      "new": "F9",
+      "why": "tovox, 2026-12-06: S-Rank DAGGER is hunters only in the original game"
+    },
+    {
+      "code": "00720F",
+      "name": "PANTHER'S CLAW",
+      "old": "FF",
+      "new": "F9",
+      "why": "tovox, 2026-12-06: S-Rank DAGGER is hunters only in the original game"
+    },
+    {
+      "code": "007608",
+      "name": "VISK-235W",
+      "old": "FF",
+      "new": "FA",
+      "why": "tovox, 2026-12-06: S-Rank AUTO-RIFLE is rangers only in the original game"
+    },
+    {
+      "code": "007609",
+      "name": "WALS-MK2",
+      "old": "FF",
+      "new": "FA",
+      "why": "tovox, 2026-12-06: S-Rank AUTO-RIFLE is rangers only in the original game"
+    },
+    {
+      "code": "00760A",
+      "name": "EGG BLASTER",
+      "old": "FF",
+      "new": "FA",
+      "why": "tovox, 2026-12-06: S-Rank AUTO-RIFLE is rangers only in the original game"
+    },
+    {
+      "code": "00760D",
+      "name": "JUSTY-23ST",
+      "old": "FF",
+      "new": "FA",
+      "why": "tovox, 2026-12-06: S-Rank AUTO-RIFLE is rangers only in the original game"
+    },
+    {
+      "code": "00780A",
+      "name": "METEOR SMASH",
+      "old": "FF",
+      "new": "FA",
+      "why": "tovox, 2026-12-06: S-Rank SHOT is rangers only in the original game"
+    },
+    {
+      "code": "00780E",
+      "name": "CRUSH BULLET",
+      "old": "FF",
+      "new": "FA",
+      "why": "tovox, 2026-12-06: S-Rank SHOT is rangers only in the original game"
+    },
+    {
+      "code": "007810",
+      "name": "FINAL IMPACT",
+      "old": "FF",
+      "new": "FA",
+      "why": "tovox, 2026-12-06: S-Rank SHOT is rangers only in the original game"
+    },
+    {
+      "code": "007903",
+      "name": "KALI'S FURY",
+      "old": "FF",
+      "new": "FC",
+      "why": "tovox, 2026-12-06: S-Rank CANE is forces only in the original game"
+    },
+    {
+      "code": "007A01",
+      "name": "BROOM",
+      "old": "FF",
+      "new": "FC",
+      "why": "tovox, 2026-12-06: S-Rank ROD is forces only in the original game"
+    },
+    {
+      "code": "007A04",
+      "name": "PLANTAIN LEAF",
+      "old": "FF",
+      "new": "FC",
+      "why": "tovox, 2026-12-06: S-Rank ROD is forces only in the original game"
+    },
+    {
+      "code": "007A10",
+      "name": "RABBIT WAND",
+      "old": "FF",
+      "new": "FC",
+      "why": "tovox, 2026-12-06: S-Rank ROD is forces only in the original game"
+    },
+    {
+      "code": "007B03",
+      "name": "MARINA'S BAG",
+      "old": "FF",
+      "new": "FC",
+      "why": "tovox, 2026-12-06: S-Rank WAND is forces only in the original game"
+    },
+    {
+      "code": "007B08",
+      "name": "GAME MAGAZINE",
+      "old": "FF",
+      "new": "FC",
+      "why": "tovox, 2026-12-06: S-Rank WAND is forces only in the original game"
+    },
+    {
+      "code": "007B0B",
+      "name": "THE SIGH OF A GOD",
+      "old": "FF",
+      "new": "FC",
+      "why": "tovox, 2026-12-06: S-Rank WAND is forces only in the original game"
+    },
+    {
+      "code": "007C0F",
+      "name": "CADUCEUS",
+      "old": "FF",
+      "new": "FD",
+      "why": "tovox, 2026-12-06: the classes of the regular CADUCEUS (002200): HUmar, HUnewearl, HUcast, HUcaseal, FOmar, FOmarl, FOnewm, FOnewearl"
+    },
+    {
+      "code": "007F02",
+      "name": "HOLY RAY",
+      "old": "FF",
+      "new": "FA",
+      "why": "tovox, 2026-12-06: S-Rank NEEDLE is rangers only in the original game"
+    },
+    {
+      "code": "007F0A",
+      "name": "YASMINKOV 7000V",
+      "old": "FF",
+      "new": "FA",
+      "why": "tovox, 2026-12-06: S-Rank NEEDLE is rangers only in the original game"
+    },
+    {
+      "code": "007F0D",
+      "name": "BRINGER'S RIFLE",
+      "old": "FF",
+      "new": "FA",
+      "why": "tovox, 2026-12-06: S-Rank NEEDLE is rangers only in the original game"
+    },
+    {
+      "code": "007F10",
+      "name": "ANO RIFLE",
+      "old": "FF",
+      "new": "FA",
+      "why": "tovox, 2026-12-06: S-Rank NEEDLE is rangers only in the original game"
+    },
+    {
+      "code": "008004",
+      "name": "MADAM'S PARASOL",
+      "old": "FF",
+      "new": "BF",
+      "why": "tovox, 2026-12-06: the classes of the regular MADAM'S PARASOL (003A00): HUnewearl, HUcaseal, RAmarl, RAcaseal, FOmarl, FOnewearl"
+    },
+    {
+      "code": "008702",
+      "name": "OROTIAGITO",
+      "old": "FF",
+      "new": "F9",
+      "why": "tovox, 2026-12-06: S-Rank KATANA is hunters only in the original game"
+    },
+    {
+      "code": "008707",
+      "name": "SPIRIT KATANA",
+      "old": "FF",
+      "new": "F9",
+      "why": "tovox, 2026-12-06: S-Rank KATANA is hunters only in the original game"
+    },
+    {
+      "code": "00870A",
+      "name": "AGITO",
+      "old": "FF",
+      "new": "F9",
+      "why": "tovox, 2026-12-06: S-Rank KATANA is hunters only in the original game"
+    },
+    {
+      "code": "00A508",
+      "name": "G-ASSASSIN'S SABERS",
+      "old": "FF",
+      "new": "F9",
+      "why": "tovox, 2026-12-06: S-Rank SWORDS is hunters only in the original game"
+    },
+    {
+      "code": "00A60C",
+      "name": "RED SCORPIO",
+      "old": "FF",
+      "new": "FA",
+      "why": "tovox, 2026-12-06: S-Rank LAUNCHER is rangers only in the original game"
+    }
+  ]
+}

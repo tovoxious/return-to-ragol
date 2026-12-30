@@ -1,0 +1,390 @@
+{
+ "note": "Release 1.1.9c4: the English description of 35 weapons whose special no longer matches the text. Only the English text archive changes. For each row, old_sha256 is the SHA-256 (UTF-8) of the whole description as it is in the v1.1.4c2 disc: the build refuses to touch a description that is not exactly that text. The new description is the first keep_lines lines of the old one followed by new_lines (the game's own text is not copied here beyond the lines that change). code is the normal item row that uses the text (used for test builds); name is the in-game name in 1.1.9c4.",
+ "descriptions": [
+  {
+   "text_id": 170,
+   "code": "000306",
+   "name": "BLOODY ART",
+   "old_sha256": "1b0d4d2e609408462a1b8c7f42b22bf311026f8cfedc81bce68bab5c6046a611",
+   "keep_lines": 4,
+   "new_lines": [
+    "special attack adds",
+    "fire damage."
+   ]
+  },
+  {
+   "text_id": 177,
+   "code": "000405",
+   "name": "BRIONAC",
+   "old_sha256": "90726b010124a43a0b56166bb6d766e01a671c5d50afa0f8e70aa632bb6c683f",
+   "keep_lines": 5,
+   "new_lines": [
+    "steals enemy HP."
+   ]
+  },
+  {
+   "text_id": 179,
+   "code": "000407",
+   "name": "GAE BOLG",
+   "old_sha256": "b9d96ac4b10e06bc69556e2459237d80d8cc5e6f6892072c6a303be6fb092e26",
+   "keep_lines": 5,
+   "new_lines": [
+    "uses TP for power."
+   ]
+  },
+  {
+   "text_id": 185,
+   "code": "000505",
+   "name": "SLICER OF ASSASSIN",
+   "old_sha256": "cb2132614ea87a56d53ea8048e479e940b15e41a40efc7fa51635b5fa324756e",
+   "keep_lines": 4,
+   "new_lines": [
+    "special attack uses",
+    "HP for power."
+   ]
+  },
+  {
+   "text_id": 187,
+   "code": "000507",
+   "name": "DISKA OF BRAVEMAN",
+   "old_sha256": "7e43407f3a0ec61ee21389198addfff81a50c792ba80d6d9016e90eaf45f2e1b",
+   "keep_lines": 3,
+   "new_lines": [
+    "Its special attack",
+    "costs Meseta for",
+    "power."
+   ]
+  },
+  {
+   "text_id": 219,
+   "code": "000707",
+   "name": "JUSTY-23ST",
+   "old_sha256": "9eb1d83de23dbf917672dc11b2d50df85870df6594259524cbabc155fb840904",
+   "keep_lines": 5,
+   "new_lines": [
+    "steals enemy HP."
+   ]
+  },
+  {
+   "text_id": 202,
+   "code": "000806",
+   "name": "H&S25 JUSTICE",
+   "old_sha256": "7fc9020fee08758d2ab0ccbe01884191054f6db2d729db0559e0f57f7cc1c36b",
+   "keep_lines": 4,
+   "new_lines": [
+    "steals enemy TP."
+   ]
+  },
+  {
+   "text_id": 203,
+   "code": "000807",
+   "name": "L&K14 COMBAT",
+   "old_sha256": "a246a9d32e66d9870ddc82f154b3265cd88849fa73403200729076069c6dbef5",
+   "keep_lines": 4,
+   "new_lines": [
+    "costs Meseta for",
+    "power."
+   ]
+  },
+  {
+   "text_id": 210,
+   "code": "000906",
+   "name": "METEOR SMASH",
+   "old_sha256": "26d2ee23df614fe5817623640aad735c7b017fbc03b30f31c506d54937bf13b9",
+   "keep_lines": 5,
+   "new_lines": [
+    "adds fire damage."
+   ]
+  },
+  {
+   "text_id": 224,
+   "code": "000A04",
+   "name": "CLUB OF LACONIUM",
+   "old_sha256": "f58108046bbbf73e601af1dbf6bb6e903c23faef733c59941cb799e6d0728779",
+   "keep_lines": 4,
+   "new_lines": [
+    "uses TP for power."
+   ]
+  },
+  {
+   "text_id": 225,
+   "code": "000A05",
+   "name": "MACE OF ADAMAN",
+   "old_sha256": "b0c26f6d54d8ec42220a9f3e6e04092302ce64643cec1113057b8f474471a653",
+   "keep_lines": 0,
+   "new_lines": [
+    "Legendary cane of",
+    "Adaman, when",
+    "equipped, boosts",
+    "Barta. Its special",
+    "attack uses TP for",
+    "power."
+   ]
+  },
+  {
+   "text_id": 226,
+   "code": "000A06",
+   "name": "CLUB OF ZUMIURAN",
+   "old_sha256": "24ce6d518d3d17d5bbb220514489cea293c888d14180637b9c3840da90c4c5c3",
+   "keep_lines": 0,
+   "new_lines": [
+    "Legendary cane of",
+    "Zumiuran, when",
+    "equipped, boosts",
+    "Zonde. Its special",
+    "attack uses TP for",
+    "power."
+   ]
+  },
+  {
+   "text_id": 231,
+   "code": "000B04",
+   "name": "BATTLE VERGE",
+   "old_sha256": "13ee24997a714a14dd9313b798f7b88dc1ccd953c2380efcfcaa14df479a3c53",
+   "keep_lines": 4,
+   "new_lines": [
+    "fight. Steals",
+    "enemy TP."
+   ]
+  },
+  {
+   "text_id": 232,
+   "code": "000B05",
+   "name": "BRAVE HAMMER",
+   "old_sha256": "2a3a02c30ee538c74d96ebad066943e26b6d9eb996653df832b3154ada93499e",
+   "keep_lines": 4,
+   "new_lines": [
+    "steals enemy TP."
+   ]
+  },
+  {
+   "text_id": 233,
+   "code": "000B06",
+   "name": "ALIVE AQHU",
+   "old_sha256": "85acdefcd2842bbf463160b171008c5d430e3d215261d41b5f3410124562d32f",
+   "keep_lines": 3,
+   "new_lines": [
+    "fights. Its",
+    "special attack",
+    "steals enemy TP."
+   ]
+  },
+  {
+   "text_id": 238,
+   "code": "000C04",
+   "name": "FIRE SCEPTER:AGNI",
+   "old_sha256": "0005a663a4f5c364ee924d4b423a85511ad315ad4236e1fab65923b7e520355c",
+   "keep_lines": 4,
+   "new_lines": [
+    "steals enemy TP."
+   ]
+  },
+  {
+   "text_id": 239,
+   "code": "000C05",
+   "name": "ICE STAFF:DAGON",
+   "old_sha256": "97d506a4888fec95dd31040a87362d9931071070f9481125caa28476c8493295",
+   "keep_lines": 4,
+   "new_lines": [
+    "steals enemy TP."
+   ]
+  },
+  {
+   "text_id": 240,
+   "code": "000C06",
+   "name": "STORM WAND:INDRA",
+   "old_sha256": "9916339619ca610d049aa9599599b56c33ab58e4ec73d9e76a28b45164b38e5c",
+   "keep_lines": 3,
+   "new_lines": [
+    "lightning. Its",
+    "special attack",
+    "steals enemy TP."
+   ]
+  },
+  {
+   "text_id": 244,
+   "code": "000E00",
+   "name": "DOUBLE SABER",
+   "old_sha256": "34967ce98209a88efa139602033b75ac16a9447ffec4e8df8317b8b7f88adfb0",
+   "keep_lines": 3,
+   "new_lines": [
+    "steals enemy HP."
+   ]
+  },
+  {
+   "text_id": 246,
+   "code": "000E02",
+   "name": "TWIN BRAND",
+   "old_sha256": "9efa60379a55f119d39be2dfb0279e19bf9fe9962f3fe16f7e50dc696794556f",
+   "keep_lines": 5,
+   "new_lines": [
+    "steals enemy TP."
+   ]
+  },
+  {
+   "text_id": 249,
+   "code": "000F02",
+   "name": "GOD HAND",
+   "old_sha256": "173cd4f73a061996369a321f31944a7b74be8c63f70478400add3a67ce858029",
+   "keep_lines": 4,
+   "new_lines": [
+    "steals enemy TP."
+   ]
+  },
+  {
+   "text_id": 266,
+   "code": "001500",
+   "name": "FLAME VISIT",
+   "old_sha256": "5fb498722af6ca2b02bcd4677a6f4fb7c47dbb4eec5bf1dea4b8904dfe4c109d",
+   "keep_lines": 5,
+   "new_lines": [
+    "uses TP for power."
+   ]
+  },
+  {
+   "text_id": 273,
+   "code": "001C00",
+   "name": "EGG BLASTER",
+   "old_sha256": "0221722c05f367b7793b537733ff503fbdcc2d3b7966f6089d27a09d79b47e63",
+   "keep_lines": 5,
+   "new_lines": [
+    "Can kill instantly."
+   ]
+  },
+  {
+   "text_id": 277,
+   "code": "002300",
+   "name": "KALI'S FURY",
+   "old_sha256": "1b57b8a309f00b43e97877bf2b5a4aa0bc94f7b60e6f2491ada3932d326243fd",
+   "keep_lines": 4,
+   "new_lines": [
+    "sacrifices HP for",
+    "power."
+   ]
+  },
+  {
+   "text_id": 284,
+   "code": "002700",
+   "name": "ANCIENT SABER",
+   "old_sha256": "e0e65b49e6e2e371e4c9058c1e37f82a4806af8c5819e4bbc76aca9ffb7d21f0",
+   "keep_lines": 3,
+   "new_lines": [
+    "Its special attack",
+    "uses TP for power."
+   ]
+  },
+  {
+   "text_id": 285,
+   "code": "002800",
+   "name": "HARISEN BATTLE FAN",
+   "old_sha256": "d5909f47813644f7b3d1c90906b7301d2dde8b9caa674f81efe2b24550799ade",
+   "keep_lines": 5,
+   "new_lines": [
+    "confuses enemies."
+   ]
+  },
+  {
+   "text_id": 286,
+   "code": "002900",
+   "name": "YAMIGARASU",
+   "old_sha256": "ae6e8a6c7afe43662796379309ea901db4ef0a44b4a651b948ddcd46edefa2e2",
+   "keep_lines": 4,
+   "new_lines": [
+    "attack cuts enemy",
+    "HP to 1/4."
+   ]
+  },
+  {
+   "text_id": 292,
+   "code": "002F00",
+   "name": "MONKEY KING BAR",
+   "old_sha256": "c70dfbea6439219f895640c7e8f015de1f2239cc5e88d60f5465ba2c93c77d87",
+   "keep_lines": 3,
+   "new_lines": [
+    "attack steals",
+    "experience points."
+   ]
+  },
+  {
+   "text_id": 305,
+   "code": "003C00",
+   "name": "IMPERIAL PICK",
+   "old_sha256": "c8ae51ce37ca202491cc7ab9832538339fb8f138f5f00fa257c0757728bc9950",
+   "keep_lines": 3,
+   "new_lines": [
+    "attack sacrifices HP",
+    "for power."
+   ]
+  },
+  {
+   "text_id": 311,
+   "code": "004200",
+   "name": "HANDGUN:GULD",
+   "old_sha256": "b1cd6f1aed174118906300e451d639561732cb39b54a0ba4debff977f9b23d71",
+   "keep_lines": 3,
+   "new_lines": [
+    "barrel. Its",
+    "special attack",
+    "steals enemy HP."
+   ]
+  },
+  {
+   "text_id": 312,
+   "code": "004300",
+   "name": "HANDGUN:MILLA",
+   "old_sha256": "4487656b33eb3b62a0028fecb1bd3672bc0af599217e3023493eacc0e09d9d87",
+   "keep_lines": 3,
+   "new_lines": [
+    "barrel. Its",
+    "special attack",
+    "steals enemy TP."
+   ]
+  },
+  {
+   "text_id": 323,
+   "code": "004E00",
+   "name": "PANZER FAUST",
+   "old_sha256": "f2db5696a35e6f0f8efb97a080d753855768eaf13b6394affd4c86778b51b17e",
+   "keep_lines": 2,
+   "new_lines": [
+    "bomb. Its special",
+    "attack costs Meseta",
+    "for power."
+   ]
+  },
+  {
+   "text_id": 324,
+   "code": "004F00",
+   "name": "SUMMIT MOON",
+   "old_sha256": "24205c3eec348df707e1fe79461b4d0010470d9b02c50e064dd9f58a98d2964a",
+   "keep_lines": 5,
+   "new_lines": [
+    "steals enemy TP."
+   ]
+  },
+  {
+   "text_id": 337,
+   "code": "005C00",
+   "name": "TWINKLE STAR",
+   "old_sha256": "cd5656dc275c008dc676ccf65396f39486113ffa6813b5d7f02fdba6be7decc5",
+   "keep_lines": 1,
+   "new_lines": [
+    "Boosts 3 types",
+    "of low level attack",
+    "techniques. Its",
+    "special attack",
+    "steals enemy TP."
+   ]
+  },
+  {
+   "text_id": 392,
+   "code": "008C01",
+   "name": "MAHU",
+   "old_sha256": "8bfda25384cfe13596064529e9b7e66d34fbc821f0e58fbc3c465453c5e27b67",
+   "keep_lines": 4,
+   "new_lines": [
+    "steals enemy HP."
+   ]
+  }
+ ]
+}

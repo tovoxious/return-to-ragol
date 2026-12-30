@@ -1,0 +1,28 @@
+{
+  "note": "Every technique-series weapon and the instruction of PsoV3.dol that gives the level of each technique it casts, in the order of GMK's Technique Series chart (2026-11-20). ragol.gamedata reads the level from these words in the release image, so the Sheet and the wiki show what the game does, whether or not a release changed the word (the changes are data/tech_levels.json). address: the word that puts the level (shown level minus 1) in the factory's register: an li (fixed level), an mr rD,r3 or addi rD,r3,K (the level rolled after every cast, 0 to N-1 where the roll range is the li r4,N at range_address, plus K). factory: the tech factory the next bl calls. MASER BEAM and POWER MASER share item class 0x6D and its casting state 0x80127BE0: the cast word is mr r6,r29 and r29 is one of the three li at level_sources, chosen by a halfword of the attacker (+0x7CC, then +0) that is 0, 1 or 2 (0: the second li, 1: the first, anything else: the third); what that value means was not traced (it may be the kind of attack). Evidence: docs/research/game-program.md, Technique-series weapons.",
+  "weapons": [
+    {"weapon": "ELYSION", "casts": [{"tech": "Foie", "address": "80127ABC", "register": 6, "factory": "802300EC"}]},
+    {"weapon": "S-RED'S BLADE", "casts": [
+      {"tech": "Shifta", "address": "8012EAF0", "register": 5, "factory": "8023AE3C"},
+      {"tech": "Deband", "address": "8012EADC", "register": 5, "factory": "8022F690"}]},
+    {"weapon": "SOUL BANISH", "casts": [{"tech": "Megid", "address": "8012D31C", "register": 6, "factory": "80235638"}]},
+    {"weapon": "HILDEBEAR'S CANE", "casts": [{"tech": "Foie", "address": "801219CC", "register": 6, "factory": "802300EC", "range_address": "80121C2C"}]},
+    {"weapon": "HILDEBLUE'S CANE", "casts": [{"tech": "Gibarta", "address": "80122648", "register": 6, "factory": "80230AF0", "range_address": "801228A8"}]},
+    {"weapon": "TWIN BLAZE", "casts": [{"tech": "Gifoie", "address": "80125C38", "register": 5, "factory": "802314FC", "range_address": "80125E08"}]},
+    {"weapon": "CADUCEUS", "casts": [{"tech": "Foie", "address": "80122BB8", "register": 6, "factory": "802300EC"}]},
+    {"weapon": "DRAGON'S CLAW", "casts": [{"tech": "Foie", "address": "80125208", "register": 6, "factory": "802300EC", "range_address": "80125360"}]},
+    {"weapon": "KAMUI", "casts": [
+      {"tech": "Jellen", "address": "80127928", "register": 6, "factory": "80233694"},
+      {"tech": "Zalure", "address": "80127940", "register": 6, "factory": "8023C15C"}]},
+    {"weapon": "MASER BEAM", "casts": [{"tech": "Gizonde", "address": "80127C80", "register": 6, "factory": "802324E8", "level_sources": ["80127C18", "80127C20", "80127C28"]}]},
+    {"weapon": "POWER MASER", "casts": [{"tech": "Gizonde", "address": "80127C80", "register": 6, "factory": "802324E8", "level_sources": ["80127C18", "80127C20", "80127C28"]}]},
+    {"weapon": "TECHNICAL CROZIER", "casts": [{"tech": "Barta", "address": "8012F528", "register": 6, "factory": "8022B89C"}]},
+    {"weapon": "EVIL CURST", "casts": [{"tech": "Megid", "address": "80124338", "register": 6, "factory": "80235638", "range_address": "801246D4"}]},
+    {"weapon": "PSYCHO WAND", "casts": [
+      {"tech": "Foie", "address": "8012B980", "register": 6, "factory": "802300EC"},
+      {"tech": "Zonde", "address": "8012B968", "register": 6, "factory": "8023C65C"},
+      {"tech": "Barta", "address": "8012B998", "register": 6, "factory": "8022B89C"}]},
+    {"weapon": "THE SIGH OF A GOD", "casts": [{"tech": "Gizonde", "address": "8012F980", "register": 6, "factory": "802324E8", "range_address": "8012FA90"}]},
+    {"weapon": "MAGICAL PIECE", "casts": [{"tech": "Zonde", "address": "80127778", "register": 6, "factory": "8023C65C"}]}
+  ]
+}

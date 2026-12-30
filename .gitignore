@@ -1,0 +1,31 @@
+# Game files and anything derived from them: never commit
+*.iso
+*.gcm
+*.rvz
+*.ciso
+*.wbfs
+*.dol
+*.prs
+*.pr2
+*.pr3
+*.gsl
+*.rel
+*.gci
+*.raw
+
+# Build output, backups, third-party tools, per-machine paths
+build/
+releases/
+isos/
+backups/
+tools/newserv/
+local.json
+decoded/
+*.decoded.json
+
+# Python
+.venv/
+__pycache__/
+.pytest_cache/
+*.pyc
+

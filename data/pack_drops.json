@@ -1,0 +1,5 @@
+{"rules": [
+  {"pack": "mono", "episode": 1, "difficulty": "Ultimate", "enemy": "BOOMA",        "old_item": "Weapons Silver Badge", "rate": "1/512", "section_rates": {"Whitill": "1/256"}},
+  {"pack": "di",   "episode": 1, "difficulty": "Ultimate", "enemy": "DELSABER",     "old_item": "DELSABER'S BUSTER",    "rate": "1/512"},
+  {"pack": "tri",  "episode": 2, "difficulty": "Ultimate", "enemy": "SINOW_BERILL", "old_item": "METEOR CUDGEL",        "rate": "1/512", "section_rates": {"Oran": "1/256"}}
+]}

@@ -1,0 +1,13 @@
+{
+  "host_class": "0x11",
+  "first_subtype": 3,
+  "type": 0, "skin": 0, "amount": 0, "tech": 0, "item_flags": "0xBB",
+  "packs": [
+    {"key": "mono", "tier": 1, "name": "Rico's Blessing", "id": "0x33F", "cost": 16000,
+     "description": ["Bestows additional", "space to the item", "pack. Can only be", "used once per", "character."]},
+    {"key": "di", "tier": 2, "name": "Elly's Grace", "id": "0x340", "cost": 32000,
+     "description": ["Further enhances", "your item pack.", "Receive Rico's", "Blessing first.", "Once per character."]},
+    {"key": "tri", "tier": 3, "name": "Soul of Heathcliff", "id": "0x341", "cost": 48000,
+     "description": ["Maximizes the void.", "Accept Elly's Grace", "first. Once per", "character."]}
+  ]
+}

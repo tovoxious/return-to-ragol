@@ -1,0 +1,2443 @@
+# Hook list (plan Tasks 4, 13, 14, 15, 16, 18). Every hook replaces one instruction word with a branch to its stub.
+# `original` is the word the DOL must hold there; the patcher refuses to patch when it does not.
+# groups: use (the use rules, M2), capacity, export_cap, import, persist (Tasks 14 to 18), ui (menu limits found at gate G2); debug and debugfill are test builds only.
+
+[[hook]]
+name = "h1_send_use_item"
+address = 0x801B7F4C
+original = 0x9421FFE0
+file = "h1_send_use_item.s"
+returns = "back"
+group = "use"
+
+[[hook]]
+name = "h2_itemobject_use"
+address = 0x8011626C
+original = 0x9421FFF0
+file = "h2_itemobject_use.s"
+returns = "back"
+group = "use"
+
+[[hook]]
+name = "cap_801B9188"
+address = 0x801B9188
+original = 0x2C00001E
+file = "cap_801B9188.s"
+returns = "back"
+group = "capacity"
+
+[[hook]]
+name = "cap_801B9248"
+address = 0x801B9248
+original = 0x2C00001E
+file = "cap_801B9248.s"
+returns = "back"
+group = "capacity"
+
+[[hook]]
+name = "cap_8006ED00"
+address = 0x8006ED00
+original = 0x2C00001E
+file = "cap_8006ED00.s"
+returns = "back"
+group = "capacity"
+
+[[hook]]
+name = "cap_801D43A8"
+address = 0x801D43A8
+original = 0x2C00001E
+file = "cap_801D43A8.s"
+returns = "back"
+group = "capacity"
+
+[[hook]]
+name = "cap_801B92BC"
+address = 0x801b92bc
+original = 0x3880001e
+file = "cap_801B92BC.s"
+returns = "back"
+group = "capacity"
+
+[[hook]]
+name = "ui_item_list_max"
+address = 0x8027ae1c
+original = 0x38c0001e
+file = "ui_item_list_max.s"
+returns = "back"
+group = "ui"
+
+[[hook]]
+name = "h4a_export_entry"
+address = 0x801d48c4
+original = 0x9421fff0
+file = "h4a_export_entry.s"
+returns = "back"
+group = "export_cap"
+
+[[hook]]
+name = "h4b_export_write"
+address = 0x801d5258
+original = 0x808db800
+file = "h4b_export_write.s"
+returns = "back"
+group = "export_cap"
+
+[[hook]]
+name = "h4c_export_return"
+address = 0x801d48e8
+original = 0x806db7f4
+file = "h4c_export_return.s"
+returns = "back"
+group = "export_cap"
+
+[[hook]]
+name = "h5_import"
+address = 0x801b8240
+original = 0x2c030000
+file = "h5_import.s"
+returns = "back"
+group = "import"
+
+[[hook]]
+name = "h5_import_dbgfill"
+address = 0x801b8240
+original = 0x2c030000
+file = "h5_import_dbgfill.s"
+returns = "back"
+group = "debugfill"
+replaces = "h5_import"
+
+[[hook]]
+name = "p_save"
+address = 0x80200af0
+original = 0x38610008
+file = "p_save.s"
+returns = "back"
+group = "persist"
+
+[[hook]]
+name = "p_load_a"
+address = 0x80200328
+original = 0x806db958
+file = "p_load_a.s"
+returns = "back"
+group = "persist"
+
+[[hook]]
+name = "p_load_b"
+address = 0x80200450
+original = 0x806db95c
+file = "p_load_b.s"
+returns = "back"
+group = "persist"
+
+[[hook]]
+name = "dbg_list_801D4CB8"
+address = 0x801d4cb8
+original = 0x9421fff0
+file = "dbg_list_801D4CB8.s"
+returns = "back"
+group = "debug"
+
+[[hook]]
+name = "dbg_list_801D4CEC"
+address = 0x801d4cec
+original = 0x9421fff0
+file = "dbg_list_801D4CEC.s"
+returns = "back"
+group = "debug"
+
+[[hook]]
+name = "dbg_list_801D4D20"
+address = 0x801d4d20
+original = 0x9421fff0
+file = "dbg_list_801D4D20.s"
+returns = "back"
+group = "debug"
+
+[[hook]]
+name = "dbg_list_801D4D48"
+address = 0x801d4d48
+original = 0x9421fff0
+file = "dbg_list_801D4D48.s"
+returns = "back"
+group = "debug"
+
+[[hook]]
+name = "dbg_list_801D4C84"
+address = 0x801d4c84
+original = 0x9421fff0
+file = "dbg_list_801D4C84.s"
+returns = "back"
+group = "debug"
+
+[[hook]]
+name = "dbg_walker_this"
+address = 0x8022a9ac
+original = 0x801d0014
+file = "dbg_walker_this.s"
+returns = "back"
+group = "debug"
+
+[[hook]]
+name = "dbgf_set_diff"
+address = 0x801f469c
+original = 0x2c040000
+file = "dbgf_set_diff.s"
+returns = "back"
+group = "dbgflags"
+
+[[hook]]
+name = "dbgf_set_cur"
+address = 0x801f4790
+original = 0x2c030000
+file = "dbgf_set_cur.s"
+returns = "back"
+group = "dbgflags"
+
+[[hook]]
+name = "dbgf_clear_array"
+address = 0x801f498c
+original = 0x9421fff0
+file = "dbgf_clear_array.s"
+returns = "back"
+group = "dbgflags"
+
+[[hook]]
+name = "dbgf_create_char"
+address = 0x80201354
+original = 0x9421ffe0
+file = "dbgf_create_char.s"
+returns = "back"
+group = "dbgflags"
+
+[[hook]]
+name = "dbgf_copy_slot"
+address = 0x801f494c
+original = 0x9421fff0
+file = "dbgf_copy_slot.s"
+returns = "back"
+group = "dbgflags"
+
+[[hook]]
+name = "dbgf_write_back"
+address = 0x801f43b4
+original = 0x9421fff0
+file = "dbgf_write_back.s"
+returns = "back"
+group = "dbgflags"
+
+[[hook]]
+name = "dbgf_create_after_clear"
+address = 0x80201424
+original = 0x3be00000
+file = "dbgf_create_after_clear.s"
+returns = "back"
+group = "dbgflags"
+
+[[hook]]
+name = "dbgf_create_end"
+address = 0x80201468
+original = 0xbba10014
+file = "dbgf_create_end.s"
+returns = "back"
+group = "dbgflags"
+
+[[hook]]
+name = "dbgf_create_returned"
+address = 0x802a1280
+original = 0x38600005
+file = "dbgf_create_returned.s"
+returns = "back"
+group = "dbgflags"
+
+[[hook]]
+name = "dbgf_memcpy"
+address = 0x8000e41c
+original = 0x7c041840
+file = "dbgf_memcpy.s"
+returns = "back"
+group = "dbgflags"
+
+[[hook]]
+name = "dbgf_memset"
+address = 0x8000e334
+original = 0x9421fff0
+file = "dbgf_memset.s"
+returns = "back"
+group = "dbgflags"
+
+# Plain constant changes. Group "ui": the user interface limits found at gate G2 (game-program.md).
+# Eleven menu functions list the inventory into a stack buffer of 30 to 33 slots (the lister 0x801D4890 or its
+# relatives) and keep their saved registers right behind it, so the 34th item damages the caller's registers (the 36th
+# breaks the object tree walker). Generated by tools/re/framegrow.py (GROW 0x60: the buffer gets 24 more slots, 54 at
+# least): frame size, saved register block, LR slot and the final stack restore move up by 0x60.
+# function 802788A8: frame 0xa0 -> 0x100, saved registers at 0x88 -> 0xe8
+[[patch]]
+name = "ui_802788a8"
+address = 0x802788a8
+original = 0x9421ff60
+new = 0x9421ff00
+group = "ui"  # frame size
+
+[[patch]]
+name = "ui_802788b0"
+address = 0x802788b0
+original = 0x900100a4
+new = 0x90010104
+group = "ui"  # r1 + 0xa4 -> 0x104
+
+[[patch]]
+name = "ui_802788b4"
+address = 0x802788b4
+original = 0xbf410088
+new = 0xbf4100e8
+group = "ui"  # r1 + 0x88 -> 0xe8
+
+[[patch]]
+name = "ui_80278950"
+address = 0x80278950
+original = 0xbb410088
+new = 0xbb4100e8
+group = "ui"  # r1 + 0x88 -> 0xe8
+
+[[patch]]
+name = "ui_80278954"
+address = 0x80278954
+original = 0x800100a4
+new = 0x80010104
+group = "ui"  # r1 + 0xa4 -> 0x104
+
+[[patch]]
+name = "ui_8027895c"
+address = 0x8027895c
+original = 0x382100a0
+new = 0x38210100
+group = "ui"  # restore sp
+
+# function 802789E0: frame 0xa0 -> 0x100, saved registers at 0x88 -> 0xe8
+[[patch]]
+name = "ui_802789e0"
+address = 0x802789e0
+original = 0x9421ff60
+new = 0x9421ff00
+group = "ui"  # frame size
+
+[[patch]]
+name = "ui_802789e8"
+address = 0x802789e8
+original = 0x900100a4
+new = 0x90010104
+group = "ui"  # r1 + 0xa4 -> 0x104
+
+[[patch]]
+name = "ui_802789ec"
+address = 0x802789ec
+original = 0xbf410088
+new = 0xbf4100e8
+group = "ui"  # r1 + 0x88 -> 0xe8
+
+[[patch]]
+name = "ui_80278aa0"
+address = 0x80278aa0
+original = 0xbb410088
+new = 0xbb4100e8
+group = "ui"  # r1 + 0x88 -> 0xe8
+
+[[patch]]
+name = "ui_80278aa4"
+address = 0x80278aa4
+original = 0x800100a4
+new = 0x80010104
+group = "ui"  # r1 + 0xa4 -> 0x104
+
+[[patch]]
+name = "ui_80278aac"
+address = 0x80278aac
+original = 0x382100a0
+new = 0x38210100
+group = "ui"  # restore sp
+
+# function 80278AB4: frame 0xb0 -> 0x110, saved registers at 0x94 -> 0xf4
+[[patch]]
+name = "ui_80278ab4"
+address = 0x80278ab4
+original = 0x9421ff50
+new = 0x9421fef0
+group = "ui"  # frame size
+
+[[patch]]
+name = "ui_80278abc"
+address = 0x80278abc
+original = 0x900100b4
+new = 0x90010114
+group = "ui"  # r1 + 0xb4 -> 0x114
+
+[[patch]]
+name = "ui_80278ac0"
+address = 0x80278ac0
+original = 0xbf210094
+new = 0xbf2100f4
+group = "ui"  # r1 + 0x94 -> 0xf4
+
+[[patch]]
+name = "ui_80278bc4"
+address = 0x80278bc4
+original = 0xbb210094
+new = 0xbb2100f4
+group = "ui"  # r1 + 0x94 -> 0xf4
+
+[[patch]]
+name = "ui_80278bc8"
+address = 0x80278bc8
+original = 0x800100b4
+new = 0x80010114
+group = "ui"  # r1 + 0xb4 -> 0x114
+
+[[patch]]
+name = "ui_80278bd0"
+address = 0x80278bd0
+original = 0x382100b0
+new = 0x38210110
+group = "ui"  # restore sp
+
+# function 80278BD8: frame 0xa0 -> 0x100, saved registers at 0x80 -> 0xe0
+[[patch]]
+name = "ui_80278bd8"
+address = 0x80278bd8
+original = 0x9421ff60
+new = 0x9421ff00
+group = "ui"  # frame size
+
+[[patch]]
+name = "ui_80278be0"
+address = 0x80278be0
+original = 0x900100a4
+new = 0x90010104
+group = "ui"  # r1 + 0xa4 -> 0x104
+
+[[patch]]
+name = "ui_80278be4"
+address = 0x80278be4
+original = 0xbf010080
+new = 0xbf0100e0
+group = "ui"  # r1 + 0x80 -> 0xe0
+
+[[patch]]
+name = "ui_80278cb8"
+address = 0x80278cb8
+original = 0xbb010080
+new = 0xbb0100e0
+group = "ui"  # r1 + 0x80 -> 0xe0
+
+[[patch]]
+name = "ui_80278cbc"
+address = 0x80278cbc
+original = 0x800100a4
+new = 0x80010104
+group = "ui"  # r1 + 0xa4 -> 0x104
+
+[[patch]]
+name = "ui_80278cc4"
+address = 0x80278cc4
+original = 0x382100a0
+new = 0x38210100
+group = "ui"  # restore sp
+
+# function 80278CCC: frame 0xa0 -> 0x100, saved registers at 0x84 -> 0xe4
+[[patch]]
+name = "ui_80278ccc"
+address = 0x80278ccc
+original = 0x9421ff60
+new = 0x9421ff00
+group = "ui"  # frame size
+
+[[patch]]
+name = "ui_80278cd4"
+address = 0x80278cd4
+original = 0x900100a4
+new = 0x90010104
+group = "ui"  # r1 + 0xa4 -> 0x104
+
+[[patch]]
+name = "ui_80278cd8"
+address = 0x80278cd8
+original = 0xbf210084
+new = 0xbf2100e4
+group = "ui"  # r1 + 0x84 -> 0xe4
+
+[[patch]]
+name = "ui_80278d90"
+address = 0x80278d90
+original = 0xbb210084
+new = 0xbb2100e4
+group = "ui"  # r1 + 0x84 -> 0xe4
+
+[[patch]]
+name = "ui_80278d94"
+address = 0x80278d94
+original = 0x800100a4
+new = 0x80010104
+group = "ui"  # r1 + 0xa4 -> 0x104
+
+[[patch]]
+name = "ui_80278d9c"
+address = 0x80278d9c
+original = 0x382100a0
+new = 0x38210100
+group = "ui"  # restore sp
+
+# function 80278DA4: frame 0xa0 -> 0x100, saved registers at 0x8c -> 0xec
+[[patch]]
+name = "ui_80278da4"
+address = 0x80278da4
+original = 0x9421ff60
+new = 0x9421ff00
+group = "ui"  # frame size
+
+[[patch]]
+name = "ui_80278dac"
+address = 0x80278dac
+original = 0x900100a4
+new = 0x90010104
+group = "ui"  # r1 + 0xa4 -> 0x104
+
+[[patch]]
+name = "ui_80278db0"
+address = 0x80278db0
+original = 0xbf61008c
+new = 0xbf6100ec
+group = "ui"  # r1 + 0x8c -> 0xec
+
+[[patch]]
+name = "ui_80278e34"
+address = 0x80278e34
+original = 0xbb61008c
+new = 0xbb6100ec
+group = "ui"  # r1 + 0x8c -> 0xec
+
+[[patch]]
+name = "ui_80278e38"
+address = 0x80278e38
+original = 0x800100a4
+new = 0x80010104
+group = "ui"  # r1 + 0xa4 -> 0x104
+
+[[patch]]
+name = "ui_80278e40"
+address = 0x80278e40
+original = 0x382100a0
+new = 0x38210100
+group = "ui"  # restore sp
+
+# function 8027ABFC: frame 0xa0 -> 0x100, saved registers at 0x8c -> 0xec
+[[patch]]
+name = "ui_8027abfc"
+address = 0x8027abfc
+original = 0x9421ff60
+new = 0x9421ff00
+group = "ui"  # frame size
+
+[[patch]]
+name = "ui_8027ac04"
+address = 0x8027ac04
+original = 0x900100a4
+new = 0x90010104
+group = "ui"  # r1 + 0xa4 -> 0x104
+
+[[patch]]
+name = "ui_8027ac08"
+address = 0x8027ac08
+original = 0xbf61008c
+new = 0xbf6100ec
+group = "ui"  # r1 + 0x8c -> 0xec
+
+[[patch]]
+name = "ui_8027ace4"
+address = 0x8027ace4
+original = 0xbb61008c
+new = 0xbb6100ec
+group = "ui"  # r1 + 0x8c -> 0xec
+
+[[patch]]
+name = "ui_8027ace8"
+address = 0x8027ace8
+original = 0x800100a4
+new = 0x80010104
+group = "ui"  # r1 + 0xa4 -> 0x104
+
+[[patch]]
+name = "ui_8027acf0"
+address = 0x8027acf0
+original = 0x382100a0
+new = 0x38210100
+group = "ui"  # restore sp
+
+# function 802D1F30: frame 0xa0 -> 0x100, saved registers at 0x80 -> 0xe0
+[[patch]]
+name = "ui_802d1f30"
+address = 0x802d1f30
+original = 0x9421ff60
+new = 0x9421ff00
+group = "ui"  # frame size
+
+[[patch]]
+name = "ui_802d1f38"
+address = 0x802d1f38
+original = 0x900100a4
+new = 0x90010104
+group = "ui"  # r1 + 0xa4 -> 0x104
+
+[[patch]]
+name = "ui_802d1f3c"
+address = 0x802d1f3c
+original = 0xbf010080
+new = 0xbf0100e0
+group = "ui"  # r1 + 0x80 -> 0xe0
+
+[[patch]]
+name = "ui_802d200c"
+address = 0x802d200c
+original = 0xbb010080
+new = 0xbb0100e0
+group = "ui"  # r1 + 0x80 -> 0xe0
+
+[[patch]]
+name = "ui_802d2010"
+address = 0x802d2010
+original = 0x800100a4
+new = 0x80010104
+group = "ui"  # r1 + 0xa4 -> 0x104
+
+[[patch]]
+name = "ui_802d2018"
+address = 0x802d2018
+original = 0x382100a0
+new = 0x38210100
+group = "ui"  # restore sp
+
+# function 8021CF04: frame 0xa0 -> 0x100, saved registers at 0x88 -> 0xe8
+[[patch]]
+name = "ui_8021cf04"
+address = 0x8021cf04
+original = 0x9421ff60
+new = 0x9421ff00
+group = "ui"  # frame size
+
+[[patch]]
+name = "ui_8021cf0c"
+address = 0x8021cf0c
+original = 0x900100a4
+new = 0x90010104
+group = "ui"  # r1 + 0xa4 -> 0x104
+
+[[patch]]
+name = "ui_8021cf14"
+address = 0x8021cf14
+original = 0xbf410088
+new = 0xbf4100e8
+group = "ui"  # r1 + 0x88 -> 0xe8
+
+[[patch]]
+name = "ui_8021d2b8"
+address = 0x8021d2b8
+original = 0xbb410088
+new = 0xbb4100e8
+group = "ui"  # r1 + 0x88 -> 0xe8
+
+[[patch]]
+name = "ui_8021d2bc"
+address = 0x8021d2bc
+original = 0x800100a4
+new = 0x80010104
+group = "ui"  # r1 + 0xa4 -> 0x104
+
+[[patch]]
+name = "ui_8021d2c4"
+address = 0x8021d2c4
+original = 0x382100a0
+new = 0x38210100
+group = "ui"  # restore sp
+
+# function 80221440: frame 0xa0 -> 0x100, saved registers at 0x8c -> 0xec
+[[patch]]
+name = "ui_80221440"
+address = 0x80221440
+original = 0x9421ff60
+new = 0x9421ff00
+group = "ui"  # frame size
+
+[[patch]]
+name = "ui_80221450"
+address = 0x80221450
+original = 0x900100a4
+new = 0x90010104
+group = "ui"  # r1 + 0xa4 -> 0x104
+
+[[patch]]
+name = "ui_80221454"
+address = 0x80221454
+original = 0xbf61008c
+new = 0xbf6100ec
+group = "ui"  # r1 + 0x8c -> 0xec
+
+[[patch]]
+name = "ui_802215e4"
+address = 0x802215e4
+original = 0xbb61008c
+new = 0xbb6100ec
+group = "ui"  # r1 + 0x8c -> 0xec
+
+[[patch]]
+name = "ui_802215e8"
+address = 0x802215e8
+original = 0x800100a4
+new = 0x80010104
+group = "ui"  # r1 + 0xa4 -> 0x104
+
+[[patch]]
+name = "ui_802215f0"
+address = 0x802215f0
+original = 0x382100a0
+new = 0x38210100
+group = "ui"  # restore sp
+
+# function 80221F08: frame 0xa0 -> 0x100, saved registers at 0x8c -> 0xec
+[[patch]]
+name = "ui_80221f08"
+address = 0x80221f08
+original = 0x9421ff60
+new = 0x9421ff00
+group = "ui"  # frame size
+
+[[patch]]
+name = "ui_80221f10"
+address = 0x80221f10
+original = 0x900100a4
+new = 0x90010104
+group = "ui"  # r1 + 0xa4 -> 0x104
+
+[[patch]]
+name = "ui_80221f1c"
+address = 0x80221f1c
+original = 0xbf61008c
+new = 0xbf6100ec
+group = "ui"  # r1 + 0x8c -> 0xec
+
+[[patch]]
+name = "ui_80222190"
+address = 0x80222190
+original = 0xbb61008c
+new = 0xbb6100ec
+group = "ui"  # r1 + 0x8c -> 0xec
+
+[[patch]]
+name = "ui_80222194"
+address = 0x80222194
+original = 0x800100a4
+new = 0x80010104
+group = "ui"  # r1 + 0xa4 -> 0x104
+
+[[patch]]
+name = "ui_8022219c"
+address = 0x8022219c
+original = 0x382100a0
+new = 0x38210100
+group = "ui"  # restore sp
+
+
+# Shop sell/buy menu objects (ctor 0x8021D478, size 0x3AC) and the bank deposit menu (ctor 0x802222D4, size 0x39C) keep
+# 30 entries of 0x1C bytes at +0x28 and their other fields right behind them (+0x370 on); entry 31 overwrites the item
+# count. The array gets room for 45 entries (+0x1A4 bytes): every field behind it moves up by 0x1A4 (233 displacements
+# found in the 25 methods of the two classes, generated by tools/re/fieldshift.py), the object sizes and the clearing
+# of the array grow to match.
+[[patch]]
+name = "ui_8021b44c"
+address = 0x8021b44c
+original = 0x386003ac
+new = 0x38600550
+group = "ui"  # object size 0x3AC -> 0x550 (sell, 3 creators)
+
+[[patch]]
+name = "ui_8021d6ec"
+address = 0x8021d6ec
+original = 0x386003ac
+new = 0x38600550
+group = "ui"  # object size 0x3AC -> 0x550
+
+[[patch]]
+name = "ui_80220044"
+address = 0x80220044
+original = 0x386003ac
+new = 0x38600550
+group = "ui"  # object size 0x3AC -> 0x550
+
+[[patch]]
+name = "ui_8020f93c"
+address = 0x8020f93c
+original = 0x3860039c
+new = 0x38600540
+group = "ui"  # bank object size 0x39C -> 0x540
+
+[[patch]]
+name = "ui_8021d4b8"
+address = 0x8021d4b8
+original = 0x38a00348
+new = 0x38a004ec
+group = "ui"  # clear 45 entries (0x4EC) instead of 30 (0x348)
+
+[[patch]]
+name = "ui_80222310"
+address = 0x80222310
+original = 0x38a00348
+new = 0x38a004ec
+group = "ui"  # clear 45 entries (0x4EC) instead of 30 (0x348)
+
+[[patch]]
+name = "ui_8021b480"
+address = 0x8021b480
+original = 0x900503a4
+new = 0x90050548
+group = "ui"  # field 0x3a4 -> 0x548 in 8021B438
+
+[[patch]]
+name = "ui_8021b488"
+address = 0x8021b488
+original = 0x900503a8
+new = 0x9005054c
+group = "ui"  # field 0x3a8 -> 0x54c in 8021B438
+
+[[patch]]
+name = "ui_8021c87c"
+address = 0x8021c87c
+original = 0x80630388
+new = 0x8063052c
+group = "ui"  # field 0x388 -> 0x52c in 8021C870
+
+[[patch]]
+name = "ui_8021c8b4"
+address = 0x8021c8b4
+original = 0x80630388
+new = 0x8063052c
+group = "ui"  # field 0x388 -> 0x52c in 8021C8A8
+
+[[patch]]
+name = "ui_8021c97c"
+address = 0x8021c97c
+original = 0x80630390
+new = 0x80630534
+group = "ui"  # field 0x390 -> 0x534 in 8021C968
+
+[[patch]]
+name = "ui_8021c994"
+address = 0x8021c994
+original = 0x807c0390
+new = 0x807c0534
+group = "ui"  # field 0x390 -> 0x534 in 8021C968
+
+[[patch]]
+name = "ui_8021c9a4"
+address = 0x8021c9a4
+original = 0x807c038c
+new = 0x807c0530
+group = "ui"  # field 0x38c -> 0x530 in 8021C968
+
+[[patch]]
+name = "ui_8021c9b0"
+address = 0x8021c9b0
+original = 0x83dc037c
+new = 0x83dc0520
+group = "ui"  # field 0x37c -> 0x520 in 8021C968
+
+[[patch]]
+name = "ui_8021c9e8"
+address = 0x8021c9e8
+original = 0x807c0390
+new = 0x807c0534
+group = "ui"  # field 0x390 -> 0x534 in 8021C968
+
+[[patch]]
+name = "ui_8021c9f8"
+address = 0x8021c9f8
+original = 0x901c0390
+new = 0x901c0534
+group = "ui"  # field 0x390 -> 0x534 in 8021C968
+
+[[patch]]
+name = "ui_8021ca00"
+address = 0x8021ca00
+original = 0x93fc0380
+new = 0x93fc0524
+group = "ui"  # field 0x380 -> 0x524 in 8021C968
+
+[[patch]]
+name = "ui_8021ca28"
+address = 0x8021ca28
+original = 0x807c0390
+new = 0x807c0534
+group = "ui"  # field 0x390 -> 0x534 in 8021C968
+
+[[patch]]
+name = "ui_8021ca38"
+address = 0x8021ca38
+original = 0x901c0390
+new = 0x901c0534
+group = "ui"  # field 0x390 -> 0x534 in 8021C968
+
+[[patch]]
+name = "ui_8021ca50"
+address = 0x8021ca50
+original = 0x807c0390
+new = 0x807c0534
+group = "ui"  # field 0x390 -> 0x534 in 8021C968
+
+[[patch]]
+name = "ui_8021ca60"
+address = 0x8021ca60
+original = 0x901c0390
+new = 0x901c0534
+group = "ui"  # field 0x390 -> 0x534 in 8021C968
+
+[[patch]]
+name = "ui_8021ca70"
+address = 0x8021ca70
+original = 0x807c0390
+new = 0x807c0534
+group = "ui"  # field 0x390 -> 0x534 in 8021C968
+
+[[patch]]
+name = "ui_8021ca88"
+address = 0x8021ca88
+original = 0x807c0390
+new = 0x807c0534
+group = "ui"  # field 0x390 -> 0x534 in 8021C968
+
+[[patch]]
+name = "ui_8021ca98"
+address = 0x8021ca98
+original = 0x901c0390
+new = 0x901c0534
+group = "ui"  # field 0x390 -> 0x534 in 8021C968
+
+[[patch]]
+name = "ui_8021cad0"
+address = 0x8021cad0
+original = 0x80630394
+new = 0x80630538
+group = "ui"  # field 0x394 -> 0x538 in 8021CAB8
+
+[[patch]]
+name = "ui_8021cae8"
+address = 0x8021cae8
+original = 0x801e0390
+new = 0x801e0534
+group = "ui"  # field 0x390 -> 0x534 in 8021CAB8
+
+[[patch]]
+name = "ui_8021cb14"
+address = 0x8021cb14
+original = 0x907e0390
+new = 0x907e0534
+group = "ui"  # field 0x390 -> 0x534 in 8021CAB8
+
+[[patch]]
+name = "ui_8021cb24"
+address = 0x8021cb24
+original = 0x807e0390
+new = 0x807e0534
+group = "ui"  # field 0x390 -> 0x534 in 8021CAB8
+
+[[patch]]
+name = "ui_8021cb40"
+address = 0x8021cb40
+original = 0x807e0390
+new = 0x807e0534
+group = "ui"  # field 0x390 -> 0x534 in 8021CAB8
+
+[[patch]]
+name = "ui_8021cb50"
+address = 0x8021cb50
+original = 0x807e0390
+new = 0x807e0534
+group = "ui"  # field 0x390 -> 0x534 in 8021CAB8
+
+[[patch]]
+name = "ui_8021cb58"
+address = 0x8021cb58
+original = 0x807e0390
+new = 0x807e0534
+group = "ui"  # field 0x390 -> 0x534 in 8021CAB8
+
+[[patch]]
+name = "ui_8021cb60"
+address = 0x8021cb60
+original = 0x807e0390
+new = 0x807e0534
+group = "ui"  # field 0x390 -> 0x534 in 8021CAB8
+
+[[patch]]
+name = "ui_8021cb80"
+address = 0x8021cb80
+original = 0x807e0390
+new = 0x807e0534
+group = "ui"  # field 0x390 -> 0x534 in 8021CAB8
+
+[[patch]]
+name = "ui_8021cb88"
+address = 0x8021cb88
+original = 0x807e0394
+new = 0x807e0538
+group = "ui"  # field 0x394 -> 0x538 in 8021CAB8
+
+[[patch]]
+name = "ui_8021cb90"
+address = 0x8021cb90
+original = 0x907e037c
+new = 0x907e0520
+group = "ui"  # field 0x37c -> 0x520 in 8021CAB8
+
+[[patch]]
+name = "ui_8021cb94"
+address = 0x8021cb94
+original = 0x807e0394
+new = 0x807e0538
+group = "ui"  # field 0x394 -> 0x538 in 8021CAB8
+
+[[patch]]
+name = "ui_8021cba4"
+address = 0x8021cba4
+original = 0x901e0394
+new = 0x901e0538
+group = "ui"  # field 0x394 -> 0x538 in 8021CAB8
+
+[[patch]]
+name = "ui_8021cbb4"
+address = 0x8021cbb4
+original = 0x807e0394
+new = 0x807e0538
+group = "ui"  # field 0x394 -> 0x538 in 8021CAB8
+
+[[patch]]
+name = "ui_8021cbcc"
+address = 0x8021cbcc
+original = 0x807e0394
+new = 0x807e0538
+group = "ui"  # field 0x394 -> 0x538 in 8021CAB8
+
+[[patch]]
+name = "ui_8021cbdc"
+address = 0x8021cbdc
+original = 0x901e0394
+new = 0x901e0538
+group = "ui"  # field 0x394 -> 0x538 in 8021CAB8
+
+[[patch]]
+name = "ui_8021cc14"
+address = 0x8021cc14
+original = 0x8063038c
+new = 0x80630530
+group = "ui"  # field 0x38c -> 0x530 in 8021CC00
+
+[[patch]]
+name = "ui_8021cc60"
+address = 0x8021cc60
+original = 0x8063038c
+new = 0x80630530
+group = "ui"  # field 0x38c -> 0x530 in 8021CC44
+
+[[patch]]
+name = "ui_8021cc70"
+address = 0x8021cc70
+original = 0x809f039c
+new = 0x809f0540
+group = "ui"  # field 0x39c -> 0x540 in 8021CC44
+
+[[patch]]
+name = "ui_8021cc80"
+address = 0x8021cc80
+original = 0x801f0384
+new = 0x801f0528
+group = "ui"  # field 0x384 -> 0x528 in 8021CC44
+
+[[patch]]
+name = "ui_8021cca0"
+address = 0x8021cca0
+original = 0x801f0398
+new = 0x801f053c
+group = "ui"  # field 0x398 -> 0x53c in 8021CC44
+
+[[patch]]
+name = "ui_8021ccac"
+address = 0x8021ccac
+original = 0x801f0384
+new = 0x801f0528
+group = "ui"  # field 0x384 -> 0x528 in 8021CC44
+
+[[patch]]
+name = "ui_8021cce0"
+address = 0x8021cce0
+original = 0x807f0398
+new = 0x807f053c
+group = "ui"  # field 0x398 -> 0x53c in 8021CC44
+
+[[patch]]
+name = "ui_8021ccec"
+address = 0x8021ccec
+original = 0x807f0398
+new = 0x807f053c
+group = "ui"  # field 0x398 -> 0x53c in 8021CC44
+
+[[patch]]
+name = "ui_8021ccf8"
+address = 0x8021ccf8
+original = 0x807f03a0
+new = 0x807f0544
+group = "ui"  # field 0x3a0 -> 0x544 in 8021CC44
+
+[[patch]]
+name = "ui_8021cd04"
+address = 0x8021cd04
+original = 0x801f0384
+new = 0x801f0528
+group = "ui"  # field 0x384 -> 0x528 in 8021CC44
+
+[[patch]]
+name = "ui_8021cd28"
+address = 0x8021cd28
+original = 0x93df0384
+new = 0x93df0528
+group = "ui"  # field 0x384 -> 0x528 in 8021CC44
+
+[[patch]]
+name = "ui_8021cd78"
+address = 0x8021cd78
+original = 0x901f037c
+new = 0x901f0520
+group = "ui"  # field 0x37c -> 0x520 in 8021CC44
+
+[[patch]]
+name = "ui_8021cd7c"
+address = 0x8021cd7c
+original = 0x807f038c
+new = 0x807f0530
+group = "ui"  # field 0x38c -> 0x530 in 8021CC44
+
+[[patch]]
+name = "ui_8021cdb0"
+address = 0x8021cdb0
+original = 0x801f0394
+new = 0x801f0538
+group = "ui"  # field 0x394 -> 0x538 in 8021CC44
+
+[[patch]]
+name = "ui_8021ce00"
+address = 0x8021ce00
+original = 0x93bf0394
+new = 0x93bf0538
+group = "ui"  # field 0x394 -> 0x538 in 8021CC44
+
+[[patch]]
+name = "ui_8021ce04"
+address = 0x8021ce04
+original = 0x801f0394
+new = 0x801f0538
+group = "ui"  # field 0x394 -> 0x538 in 8021CC44
+
+[[patch]]
+name = "ui_8021ce20"
+address = 0x8021ce20
+original = 0x807f0394
+new = 0x807f0538
+group = "ui"  # field 0x394 -> 0x538 in 8021CC44
+
+[[patch]]
+name = "ui_8021ce3c"
+address = 0x8021ce3c
+original = 0x801f0390
+new = 0x801f0534
+group = "ui"  # field 0x390 -> 0x534 in 8021CC44
+
+[[patch]]
+name = "ui_8021ce68"
+address = 0x8021ce68
+original = 0x907f0390
+new = 0x907f0534
+group = "ui"  # field 0x390 -> 0x534 in 8021CC44
+
+[[patch]]
+name = "ui_8021ce78"
+address = 0x8021ce78
+original = 0x807f0390
+new = 0x807f0534
+group = "ui"  # field 0x390 -> 0x534 in 8021CC44
+
+[[patch]]
+name = "ui_8021ce94"
+address = 0x8021ce94
+original = 0x807f0390
+new = 0x807f0534
+group = "ui"  # field 0x390 -> 0x534 in 8021CC44
+
+[[patch]]
+name = "ui_8021cea4"
+address = 0x8021cea4
+original = 0x807f0390
+new = 0x807f0534
+group = "ui"  # field 0x390 -> 0x534 in 8021CC44
+
+[[patch]]
+name = "ui_8021ceac"
+address = 0x8021ceac
+original = 0x807f0390
+new = 0x807f0534
+group = "ui"  # field 0x390 -> 0x534 in 8021CC44
+
+[[patch]]
+name = "ui_8021ceb4"
+address = 0x8021ceb4
+original = 0x807f0390
+new = 0x807f0534
+group = "ui"  # field 0x390 -> 0x534 in 8021CC44
+
+[[patch]]
+name = "ui_8021ced4"
+address = 0x8021ced4
+original = 0x807f0390
+new = 0x807f0534
+group = "ui"  # field 0x390 -> 0x534 in 8021CC44
+
+[[patch]]
+name = "ui_8021cf30"
+address = 0x8021cf30
+original = 0x93df0374
+new = 0x93df0518
+group = "ui"  # field 0x374 -> 0x518 in 8021CF04
+
+[[patch]]
+name = "ui_8021cf58"
+address = 0x8021cf58
+original = 0x801f0374
+new = 0x801f0518
+group = "ui"  # field 0x374 -> 0x518 in 8021CF04
+
+[[patch]]
+name = "ui_8021cf78"
+address = 0x8021cf78
+original = 0x807f0374
+new = 0x807f0518
+group = "ui"  # field 0x374 -> 0x518 in 8021CF04
+
+[[patch]]
+name = "ui_8021cf94"
+address = 0x8021cf94
+original = 0x801f0374
+new = 0x801f0518
+group = "ui"  # field 0x374 -> 0x518 in 8021CF04
+
+[[patch]]
+name = "ui_8021cfa4"
+address = 0x8021cfa4
+original = 0x801f0374
+new = 0x801f0518
+group = "ui"  # field 0x374 -> 0x518 in 8021CF04
+
+[[patch]]
+name = "ui_8021cfb4"
+address = 0x8021cfb4
+original = 0x807f0374
+new = 0x807f0518
+group = "ui"  # field 0x374 -> 0x518 in 8021CF04
+
+[[patch]]
+name = "ui_8021cfbc"
+address = 0x8021cfbc
+original = 0x901f0374
+new = 0x901f0518
+group = "ui"  # field 0x374 -> 0x518 in 8021CF04
+
+[[patch]]
+name = "ui_8021cfd0"
+address = 0x8021cfd0
+original = 0x801f0374
+new = 0x801f0518
+group = "ui"  # field 0x374 -> 0x518 in 8021CF04
+
+[[patch]]
+name = "ui_8021cfe8"
+address = 0x8021cfe8
+original = 0x807f038c
+new = 0x807f0530
+group = "ui"  # field 0x38c -> 0x530 in 8021CF04
+
+[[patch]]
+name = "ui_8021d024"
+address = 0x8021d024
+original = 0x807f038c
+new = 0x807f0530
+group = "ui"  # field 0x38c -> 0x530 in 8021CF04
+
+[[patch]]
+name = "ui_8021d03c"
+address = 0x8021d03c
+original = 0x807f0378
+new = 0x807f051c
+group = "ui"  # field 0x378 -> 0x51c in 8021CF04
+
+[[patch]]
+name = "ui_8021d044"
+address = 0x8021d044
+original = 0x809f0374
+new = 0x809f0518
+group = "ui"  # field 0x374 -> 0x518 in 8021CF04
+
+[[patch]]
+name = "ui_8021d050"
+address = 0x8021d050
+original = 0x907f038c
+new = 0x907f0530
+group = "ui"  # field 0x38c -> 0x530 in 8021CF04
+
+[[patch]]
+name = "ui_8021d064"
+address = 0x8021d064
+original = 0x807f038c
+new = 0x807f0530
+group = "ui"  # field 0x38c -> 0x530 in 8021CF04
+
+[[patch]]
+name = "ui_8021d080"
+address = 0x8021d080
+original = 0x801f0374
+new = 0x801f0518
+group = "ui"  # field 0x374 -> 0x518 in 8021CF04
+
+[[patch]]
+name = "ui_8021d08c"
+address = 0x8021d08c
+original = 0x807f038c
+new = 0x807f0530
+group = "ui"  # field 0x38c -> 0x530 in 8021CF04
+
+[[patch]]
+name = "ui_8021d0ac"
+address = 0x8021d0ac
+original = 0x807f038c
+new = 0x807f0530
+group = "ui"  # field 0x38c -> 0x530 in 8021CF04
+
+[[patch]]
+name = "ui_8021d0c8"
+address = 0x8021d0c8
+original = 0x807f0374
+new = 0x807f0518
+group = "ui"  # field 0x374 -> 0x518 in 8021CF04
+
+[[patch]]
+name = "ui_8021d0d4"
+address = 0x8021d0d4
+original = 0x801f0380
+new = 0x801f0524
+group = "ui"  # field 0x380 -> 0x524 in 8021CF04
+
+[[patch]]
+name = "ui_8021d0e4"
+address = 0x8021d0e4
+original = 0x907f0380
+new = 0x907f0524
+group = "ui"  # field 0x380 -> 0x524 in 8021CF04
+
+[[patch]]
+name = "ui_8021d0e8"
+address = 0x8021d0e8
+original = 0x807f038c
+new = 0x807f0530
+group = "ui"  # field 0x38c -> 0x530 in 8021CF04
+
+[[patch]]
+name = "ui_8021d0f0"
+address = 0x8021d0f0
+original = 0x801f0380
+new = 0x801f0524
+group = "ui"  # field 0x380 -> 0x524 in 8021CF04
+
+[[patch]]
+name = "ui_8021d0f4"
+address = 0x8021d0f4
+original = 0x807f038c
+new = 0x807f0530
+group = "ui"  # field 0x38c -> 0x530 in 8021CF04
+
+[[patch]]
+name = "ui_8021d100"
+address = 0x8021d100
+original = 0x807f038c
+new = 0x807f0530
+group = "ui"  # field 0x38c -> 0x530 in 8021CF04
+
+[[patch]]
+name = "ui_8021d108"
+address = 0x8021d108
+original = 0x801f039c
+new = 0x801f0540
+group = "ui"  # field 0x39c -> 0x540 in 8021CF04
+
+[[patch]]
+name = "ui_8021d14c"
+address = 0x8021d14c
+original = 0x935f039c
+new = 0x935f0540
+group = "ui"  # field 0x39c -> 0x540 in 8021CF04
+
+[[patch]]
+name = "ui_8021d150"
+address = 0x8021d150
+original = 0x801f039c
+new = 0x801f0540
+group = "ui"  # field 0x39c -> 0x540 in 8021CF04
+
+[[patch]]
+name = "ui_8021d16c"
+address = 0x8021d16c
+original = 0x807f039c
+new = 0x807f0540
+group = "ui"  # field 0x39c -> 0x540 in 8021CF04
+
+[[patch]]
+name = "ui_8021d178"
+address = 0x8021d178
+original = 0x807f039c
+new = 0x807f0540
+group = "ui"  # field 0x39c -> 0x540 in 8021CF04
+
+[[patch]]
+name = "ui_8021d188"
+address = 0x8021d188
+original = 0x807f038c
+new = 0x807f0530
+group = "ui"  # field 0x38c -> 0x530 in 8021CF04
+
+[[patch]]
+name = "ui_8021d19c"
+address = 0x8021d19c
+original = 0x807f039c
+new = 0x807f0540
+group = "ui"  # field 0x39c -> 0x540 in 8021CF04
+
+[[patch]]
+name = "ui_8021d1b0"
+address = 0x8021d1b0
+original = 0x801f0398
+new = 0x801f053c
+group = "ui"  # field 0x398 -> 0x53c in 8021CF04
+
+[[patch]]
+name = "ui_8021d1cc"
+address = 0x8021d1cc
+original = 0x907f0398
+new = 0x907f053c
+group = "ui"  # field 0x398 -> 0x53c in 8021CF04
+
+[[patch]]
+name = "ui_8021d1f0"
+address = 0x8021d1f0
+original = 0x807f0398
+new = 0x807f053c
+group = "ui"  # field 0x398 -> 0x53c in 8021CF04
+
+[[patch]]
+name = "ui_8021d1fc"
+address = 0x8021d1fc
+original = 0x807f0398
+new = 0x807f053c
+group = "ui"  # field 0x398 -> 0x53c in 8021CF04
+
+[[patch]]
+name = "ui_8021d20c"
+address = 0x8021d20c
+original = 0x807f038c
+new = 0x807f0530
+group = "ui"  # field 0x38c -> 0x530 in 8021CF04
+
+[[patch]]
+name = "ui_8021d244"
+address = 0x8021d244
+original = 0x807f0398
+new = 0x807f053c
+group = "ui"  # field 0x398 -> 0x53c in 8021CF04
+
+[[patch]]
+name = "ui_8021d250"
+address = 0x8021d250
+original = 0x807f0398
+new = 0x807f053c
+group = "ui"  # field 0x398 -> 0x53c in 8021CF04
+
+[[patch]]
+name = "ui_8021d25c"
+address = 0x8021d25c
+original = 0x807f03a0
+new = 0x807f0544
+group = "ui"  # field 0x3a0 -> 0x544 in 8021CF04
+
+[[patch]]
+name = "ui_8021d278"
+address = 0x8021d278
+original = 0x907f03a0
+new = 0x907f0544
+group = "ui"  # field 0x3a0 -> 0x544 in 8021CF04
+
+[[patch]]
+name = "ui_8021d27c"
+address = 0x8021d27c
+original = 0x807f03a0
+new = 0x807f0544
+group = "ui"  # field 0x3a0 -> 0x544 in 8021CF04
+
+[[patch]]
+name = "ui_8021d29c"
+address = 0x8021d29c
+original = 0x801f0380
+new = 0x801f0524
+group = "ui"  # field 0x380 -> 0x524 in 8021CF04
+
+[[patch]]
+name = "ui_8021d334"
+address = 0x8021d334
+original = 0x819f03a4
+new = 0x819f0548
+group = "ui"  # field 0x3a4 -> 0x548 in 8021D2CC
+
+[[patch]]
+name = "ui_8021d340"
+address = 0x8021d340
+original = 0x807f0388
+new = 0x807f052c
+group = "ui"  # field 0x388 -> 0x52c in 8021D2CC
+
+[[patch]]
+name = "ui_8021d358"
+address = 0x8021d358
+original = 0x819f03a8
+new = 0x819f054c
+group = "ui"  # field 0x3a8 -> 0x54c in 8021D2CC
+
+[[patch]]
+name = "ui_8021d364"
+address = 0x8021d364
+original = 0x807f0388
+new = 0x807f052c
+group = "ui"  # field 0x388 -> 0x52c in 8021D2CC
+
+[[patch]]
+name = "ui_8021d3b4"
+address = 0x8021d3b4
+original = 0x807e038c
+new = 0x807e0530
+group = "ui"  # field 0x38c -> 0x530 in 8021D38C
+
+[[patch]]
+name = "ui_8021d3c8"
+address = 0x8021d3c8
+original = 0x901e038c
+new = 0x901e0530
+group = "ui"  # field 0x38c -> 0x530 in 8021D38C
+
+[[patch]]
+name = "ui_8021d3cc"
+address = 0x8021d3cc
+original = 0x807e0390
+new = 0x807e0534
+group = "ui"  # field 0x390 -> 0x534 in 8021D38C
+
+[[patch]]
+name = "ui_8021d3e0"
+address = 0x8021d3e0
+original = 0x901e0390
+new = 0x901e0534
+group = "ui"  # field 0x390 -> 0x534 in 8021D38C
+
+[[patch]]
+name = "ui_8021d3e4"
+address = 0x8021d3e4
+original = 0x807e0394
+new = 0x807e0538
+group = "ui"  # field 0x394 -> 0x538 in 8021D38C
+
+[[patch]]
+name = "ui_8021d3f8"
+address = 0x8021d3f8
+original = 0x901e0394
+new = 0x901e0538
+group = "ui"  # field 0x394 -> 0x538 in 8021D38C
+
+[[patch]]
+name = "ui_8021d3fc"
+address = 0x8021d3fc
+original = 0x807e039c
+new = 0x807e0540
+group = "ui"  # field 0x39c -> 0x540 in 8021D38C
+
+[[patch]]
+name = "ui_8021d410"
+address = 0x8021d410
+original = 0x901e039c
+new = 0x901e0540
+group = "ui"  # field 0x39c -> 0x540 in 8021D38C
+
+[[patch]]
+name = "ui_8021d414"
+address = 0x8021d414
+original = 0x807e0398
+new = 0x807e053c
+group = "ui"  # field 0x398 -> 0x53c in 8021D38C
+
+[[patch]]
+name = "ui_8021d428"
+address = 0x8021d428
+original = 0x901e0398
+new = 0x901e053c
+group = "ui"  # field 0x398 -> 0x53c in 8021D38C
+
+[[patch]]
+name = "ui_8021d42c"
+address = 0x8021d42c
+original = 0x807e03a0
+new = 0x807e0544
+group = "ui"  # field 0x3a0 -> 0x544 in 8021D38C
+
+[[patch]]
+name = "ui_8021d440"
+address = 0x8021d440
+original = 0x901e03a0
+new = 0x901e0544
+group = "ui"  # field 0x3a0 -> 0x544 in 8021D38C
+
+[[patch]]
+name = "ui_8021d4c4"
+address = 0x8021d4c4
+original = 0x90dc0370
+new = 0x90dc0514
+group = "ui"  # field 0x370 -> 0x514 in 8021D478
+
+[[patch]]
+name = "ui_8021d4c8"
+address = 0x8021d4c8
+original = 0x90dc0374
+new = 0x90dc0518
+group = "ui"  # field 0x374 -> 0x518 in 8021D478
+
+[[patch]]
+name = "ui_8021d4cc"
+address = 0x8021d4cc
+original = 0x93fc0378
+new = 0x93fc051c
+group = "ui"  # field 0x378 -> 0x51c in 8021D478
+
+[[patch]]
+name = "ui_8021d4d4"
+address = 0x8021d4d4
+original = 0x901c037c
+new = 0x901c0520
+group = "ui"  # field 0x37c -> 0x520 in 8021D478
+
+[[patch]]
+name = "ui_8021d4d8"
+address = 0x8021d4d8
+original = 0x90dc0380
+new = 0x90dc0524
+group = "ui"  # field 0x380 -> 0x524 in 8021D478
+
+[[patch]]
+name = "ui_8021d4dc"
+address = 0x8021d4dc
+original = 0x90dc0384
+new = 0x90dc0528
+group = "ui"  # field 0x384 -> 0x528 in 8021D478
+
+[[patch]]
+name = "ui_8021d4e0"
+address = 0x8021d4e0
+original = 0x93bc0388
+new = 0x93bc052c
+group = "ui"  # field 0x388 -> 0x52c in 8021D478
+
+[[patch]]
+name = "ui_8021d4e4"
+address = 0x8021d4e4
+original = 0x90dc038c
+new = 0x90dc0530
+group = "ui"  # field 0x38c -> 0x530 in 8021D478
+
+[[patch]]
+name = "ui_8021d4e8"
+address = 0x8021d4e8
+original = 0x90dc0390
+new = 0x90dc0534
+group = "ui"  # field 0x390 -> 0x534 in 8021D478
+
+[[patch]]
+name = "ui_8021d4ec"
+address = 0x8021d4ec
+original = 0x90dc0394
+new = 0x90dc0538
+group = "ui"  # field 0x394 -> 0x538 in 8021D478
+
+[[patch]]
+name = "ui_8021d4f0"
+address = 0x8021d4f0
+original = 0x90dc039c
+new = 0x90dc0540
+group = "ui"  # field 0x39c -> 0x540 in 8021D478
+
+[[patch]]
+name = "ui_8021d4f4"
+address = 0x8021d4f4
+original = 0x90dc0398
+new = 0x90dc053c
+group = "ui"  # field 0x398 -> 0x53c in 8021D478
+
+[[patch]]
+name = "ui_8021d4f8"
+address = 0x8021d4f8
+original = 0x90dc03a0
+new = 0x90dc0544
+group = "ui"  # field 0x3a0 -> 0x544 in 8021D478
+
+[[patch]]
+name = "ui_8021d500"
+address = 0x8021d500
+original = 0x90dc03a4
+new = 0x90dc0548
+group = "ui"  # field 0x3a4 -> 0x548 in 8021D478
+
+[[patch]]
+name = "ui_8021d504"
+address = 0x8021d504
+original = 0x90dc03a8
+new = 0x90dc054c
+group = "ui"  # field 0x3a8 -> 0x54c in 8021D478
+
+[[patch]]
+name = "ui_8021d720"
+address = 0x8021d720
+original = 0x900503a4
+new = 0x90050548
+group = "ui"  # field 0x3a4 -> 0x548 in 8021D6D8
+
+[[patch]]
+name = "ui_8021d728"
+address = 0x8021d728
+original = 0x900503a8
+new = 0x9005054c
+group = "ui"  # field 0x3a8 -> 0x54c in 8021D6D8
+
+[[patch]]
+name = "ui_80220078"
+address = 0x80220078
+original = 0x900503a4
+new = 0x90050548
+group = "ui"  # field 0x3a4 -> 0x548 in 80220030
+
+[[patch]]
+name = "ui_80220080"
+address = 0x80220080
+original = 0x900503a8
+new = 0x9005054c
+group = "ui"  # field 0x3a8 -> 0x54c in 80220030
+
+[[patch]]
+name = "ui_8020f968"
+address = 0x8020f968
+original = 0x90a30394
+new = 0x90a30538
+group = "ui"  # field 0x394 -> 0x538 in 8020F8C0
+
+[[patch]]
+name = "ui_8020f970"
+address = 0x8020f970
+original = 0x90030398
+new = 0x9003053c
+group = "ui"  # field 0x398 -> 0x53c in 8020F8C0
+
+[[patch]]
+name = "ui_80221850"
+address = 0x80221850
+original = 0x80630380
+new = 0x80630524
+group = "ui"  # field 0x380 -> 0x524 in 80221844
+
+[[patch]]
+name = "ui_80221888"
+address = 0x80221888
+original = 0x80630380
+new = 0x80630524
+group = "ui"  # field 0x380 -> 0x524 in 8022187C
+
+[[patch]]
+name = "ui_802218c8"
+address = 0x802218c8
+original = 0x81830398
+new = 0x8183053c
+group = "ui"  # field 0x398 -> 0x53c in 802218B4
+
+[[patch]]
+name = "ui_802218d4"
+address = 0x802218d4
+original = 0x807f0380
+new = 0x807f0524
+group = "ui"  # field 0x380 -> 0x524 in 802218B4
+
+[[patch]]
+name = "ui_8022191c"
+address = 0x8022191c
+original = 0x81830394
+new = 0x81830538
+group = "ui"  # field 0x394 -> 0x538 in 80221908
+
+[[patch]]
+name = "ui_80221928"
+address = 0x80221928
+original = 0x807f0380
+new = 0x807f0524
+group = "ui"  # field 0x380 -> 0x524 in 80221908
+
+[[patch]]
+name = "ui_80221970"
+address = 0x80221970
+original = 0x80630384
+new = 0x80630528
+group = "ui"  # field 0x384 -> 0x528 in 8022195C
+
+[[patch]]
+name = "ui_802219b4"
+address = 0x802219b4
+original = 0x80630388
+new = 0x8063052c
+group = "ui"  # field 0x388 -> 0x52c in 802219A0
+
+[[patch]]
+name = "ui_802219d8"
+address = 0x802219d8
+original = 0x807d0388
+new = 0x807d052c
+group = "ui"  # field 0x388 -> 0x52c in 802219A0
+
+[[patch]]
+name = "ui_802219ec"
+address = 0x802219ec
+original = 0x807d0384
+new = 0x807d0528
+group = "ui"  # field 0x384 -> 0x528 in 802219A0
+
+[[patch]]
+name = "ui_802219f8"
+address = 0x802219f8
+original = 0x809d0378
+new = 0x809d051c
+group = "ui"  # field 0x378 -> 0x51c in 802219A0
+
+[[patch]]
+name = "ui_80221a28"
+address = 0x80221a28
+original = 0x80bd0378
+new = 0x80bd051c
+group = "ui"  # field 0x378 -> 0x51c in 802219A0
+
+[[patch]]
+name = "ui_80221a50"
+address = 0x80221a50
+original = 0x807d0388
+new = 0x807d052c
+group = "ui"  # field 0x388 -> 0x52c in 802219A0
+
+[[patch]]
+name = "ui_80221a60"
+address = 0x80221a60
+original = 0x901d0388
+new = 0x901d052c
+group = "ui"  # field 0x388 -> 0x52c in 802219A0
+
+[[patch]]
+name = "ui_80221aa4"
+address = 0x80221aa4
+original = 0x807d0388
+new = 0x807d052c
+group = "ui"  # field 0x388 -> 0x52c in 802219A0
+
+[[patch]]
+name = "ui_80221ab4"
+address = 0x80221ab4
+original = 0x901d0388
+new = 0x901d052c
+group = "ui"  # field 0x388 -> 0x52c in 802219A0
+
+[[patch]]
+name = "ui_80221acc"
+address = 0x80221acc
+original = 0x807d0388
+new = 0x807d052c
+group = "ui"  # field 0x388 -> 0x52c in 802219A0
+
+[[patch]]
+name = "ui_80221adc"
+address = 0x80221adc
+original = 0x901d0388
+new = 0x901d052c
+group = "ui"  # field 0x388 -> 0x52c in 802219A0
+
+[[patch]]
+name = "ui_80221aec"
+address = 0x80221aec
+original = 0x807d0388
+new = 0x807d052c
+group = "ui"  # field 0x388 -> 0x52c in 802219A0
+
+[[patch]]
+name = "ui_80221b04"
+address = 0x80221b04
+original = 0x807d0388
+new = 0x807d052c
+group = "ui"  # field 0x388 -> 0x52c in 802219A0
+
+[[patch]]
+name = "ui_80221b14"
+address = 0x80221b14
+original = 0x901d0388
+new = 0x901d052c
+group = "ui"  # field 0x388 -> 0x52c in 802219A0
+
+[[patch]]
+name = "ui_80221b4c"
+address = 0x80221b4c
+original = 0x8063038c
+new = 0x80630530
+group = "ui"  # field 0x38c -> 0x530 in 80221B34
+
+[[patch]]
+name = "ui_80221b64"
+address = 0x80221b64
+original = 0x801e0388
+new = 0x801e052c
+group = "ui"  # field 0x388 -> 0x52c in 80221B34
+
+[[patch]]
+name = "ui_80221b94"
+address = 0x80221b94
+original = 0x907e0388
+new = 0x907e052c
+group = "ui"  # field 0x388 -> 0x52c in 80221B34
+
+[[patch]]
+name = "ui_80221b98"
+address = 0x80221b98
+original = 0x807e0388
+new = 0x807e052c
+group = "ui"  # field 0x388 -> 0x52c in 80221B34
+
+[[patch]]
+name = "ui_80221bb8"
+address = 0x80221bb8
+original = 0x807e0388
+new = 0x807e052c
+group = "ui"  # field 0x388 -> 0x52c in 80221B34
+
+[[patch]]
+name = "ui_80221bc0"
+address = 0x80221bc0
+original = 0x807e038c
+new = 0x807e0530
+group = "ui"  # field 0x38c -> 0x530 in 80221B34
+
+[[patch]]
+name = "ui_80221bc8"
+address = 0x80221bc8
+original = 0x907e0378
+new = 0x907e051c
+group = "ui"  # field 0x378 -> 0x51c in 80221B34
+
+[[patch]]
+name = "ui_80221bcc"
+address = 0x80221bcc
+original = 0x807e038c
+new = 0x807e0530
+group = "ui"  # field 0x38c -> 0x530 in 80221B34
+
+[[patch]]
+name = "ui_80221bdc"
+address = 0x80221bdc
+original = 0x901e038c
+new = 0x901e0530
+group = "ui"  # field 0x38c -> 0x530 in 80221B34
+
+[[patch]]
+name = "ui_80221bec"
+address = 0x80221bec
+original = 0x807e038c
+new = 0x807e0530
+group = "ui"  # field 0x38c -> 0x530 in 80221B34
+
+[[patch]]
+name = "ui_80221c04"
+address = 0x80221c04
+original = 0x807e038c
+new = 0x807e0530
+group = "ui"  # field 0x38c -> 0x530 in 80221B34
+
+[[patch]]
+name = "ui_80221c14"
+address = 0x80221c14
+original = 0x901e038c
+new = 0x901e0530
+group = "ui"  # field 0x38c -> 0x530 in 80221B34
+
+[[patch]]
+name = "ui_80221c58"
+address = 0x80221c58
+original = 0x801f0384
+new = 0x801f0528
+group = "ui"  # field 0x384 -> 0x528 in 80221C38
+
+[[patch]]
+name = "ui_80221c70"
+address = 0x80221c70
+original = 0x801f0390
+new = 0x801f0534
+group = "ui"  # field 0x390 -> 0x534 in 80221C38
+
+[[patch]]
+name = "ui_80221c80"
+address = 0x80221c80
+original = 0x801f037c
+new = 0x801f0520
+group = "ui"  # field 0x37c -> 0x520 in 80221C38
+
+[[patch]]
+name = "ui_80221ca0"
+address = 0x80221ca0
+original = 0x807f0390
+new = 0x807f0534
+group = "ui"  # field 0x390 -> 0x534 in 80221C38
+
+[[patch]]
+name = "ui_80221ca8"
+address = 0x80221ca8
+original = 0x93df037c
+new = 0x93df0520
+group = "ui"  # field 0x37c -> 0x520 in 80221C38
+
+[[patch]]
+name = "ui_80221cf4"
+address = 0x80221cf4
+original = 0x807f0384
+new = 0x807f0528
+group = "ui"  # field 0x384 -> 0x528 in 80221C38
+
+[[patch]]
+name = "ui_80221df8"
+address = 0x80221df8
+original = 0x801f038c
+new = 0x801f0530
+group = "ui"  # field 0x38c -> 0x530 in 80221C38
+
+[[patch]]
+name = "ui_80221e48"
+address = 0x80221e48
+original = 0x93bf038c
+new = 0x93bf0530
+group = "ui"  # field 0x38c -> 0x530 in 80221C38
+
+[[patch]]
+name = "ui_80221e4c"
+address = 0x80221e4c
+original = 0x801f038c
+new = 0x801f0530
+group = "ui"  # field 0x38c -> 0x530 in 80221C38
+
+[[patch]]
+name = "ui_80221e68"
+address = 0x80221e68
+original = 0x807f038c
+new = 0x807f0530
+group = "ui"  # field 0x38c -> 0x530 in 80221C38
+
+[[patch]]
+name = "ui_80221e84"
+address = 0x80221e84
+original = 0x801f0388
+new = 0x801f052c
+group = "ui"  # field 0x388 -> 0x52c in 80221C38
+
+[[patch]]
+name = "ui_80221eb4"
+address = 0x80221eb4
+original = 0x907f0388
+new = 0x907f052c
+group = "ui"  # field 0x388 -> 0x52c in 80221C38
+
+[[patch]]
+name = "ui_80221eb8"
+address = 0x80221eb8
+original = 0x807f0388
+new = 0x807f052c
+group = "ui"  # field 0x388 -> 0x52c in 80221C38
+
+[[patch]]
+name = "ui_80221ed8"
+address = 0x80221ed8
+original = 0x807f0388
+new = 0x807f052c
+group = "ui"  # field 0x388 -> 0x52c in 80221C38
+
+[[patch]]
+name = "ui_80221f24"
+address = 0x80221f24
+original = 0x90030378
+new = 0x9003051c
+group = "ui"  # field 0x378 -> 0x51c in 80221F08
+
+[[patch]]
+name = "ui_80221f3c"
+address = 0x80221f3c
+original = 0x93df0374
+new = 0x93df0518
+group = "ui"  # field 0x374 -> 0x518 in 80221F08
+
+[[patch]]
+name = "ui_80221f58"
+address = 0x80221f58
+original = 0x801f0374
+new = 0x801f0518
+group = "ui"  # field 0x374 -> 0x518 in 80221F08
+
+[[patch]]
+name = "ui_80221f74"
+address = 0x80221f74
+original = 0x801f0374
+new = 0x801f0518
+group = "ui"  # field 0x374 -> 0x518 in 80221F08
+
+[[patch]]
+name = "ui_80221f88"
+address = 0x80221f88
+original = 0x801f0374
+new = 0x801f0518
+group = "ui"  # field 0x374 -> 0x518 in 80221F08
+
+[[patch]]
+name = "ui_80221f98"
+address = 0x80221f98
+original = 0x807f0374
+new = 0x807f0518
+group = "ui"  # field 0x374 -> 0x518 in 80221F08
+
+[[patch]]
+name = "ui_80221fa0"
+address = 0x80221fa0
+original = 0x901f0374
+new = 0x901f0518
+group = "ui"  # field 0x374 -> 0x518 in 80221F08
+
+[[patch]]
+name = "ui_80221fb4"
+address = 0x80221fb4
+original = 0x801f0374
+new = 0x801f0518
+group = "ui"  # field 0x374 -> 0x518 in 80221F08
+
+[[patch]]
+name = "ui_80221ffc"
+address = 0x80221ffc
+original = 0x807f0384
+new = 0x807f0528
+group = "ui"  # field 0x384 -> 0x528 in 80221F08
+
+[[patch]]
+name = "ui_80222028"
+address = 0x80222028
+original = 0x907f0384
+new = 0x907f0528
+group = "ui"  # field 0x384 -> 0x528 in 80221F08
+
+[[patch]]
+name = "ui_8022203c"
+address = 0x8022203c
+original = 0x807f0384
+new = 0x807f0528
+group = "ui"  # field 0x384 -> 0x528 in 80221F08
+
+[[patch]]
+name = "ui_80222054"
+address = 0x80222054
+original = 0x801f0374
+new = 0x801f0518
+group = "ui"  # field 0x374 -> 0x518 in 80221F08
+
+[[patch]]
+name = "ui_80222060"
+address = 0x80222060
+original = 0x807f0384
+new = 0x807f0528
+group = "ui"  # field 0x384 -> 0x528 in 80221F08
+
+[[patch]]
+name = "ui_80222068"
+address = 0x80222068
+original = 0x807f0384
+new = 0x807f0528
+group = "ui"  # field 0x384 -> 0x528 in 80221F08
+
+[[patch]]
+name = "ui_8022207c"
+address = 0x8022207c
+original = 0x807f0384
+new = 0x807f0528
+group = "ui"  # field 0x384 -> 0x528 in 80221F08
+
+[[patch]]
+name = "ui_80222094"
+address = 0x80222094
+original = 0x807f0384
+new = 0x807f0528
+group = "ui"  # field 0x384 -> 0x528 in 80221F08
+
+[[patch]]
+name = "ui_802220ac"
+address = 0x802220ac
+original = 0x801f0374
+new = 0x801f0518
+group = "ui"  # field 0x374 -> 0x518 in 80221F08
+
+[[patch]]
+name = "ui_802220b8"
+address = 0x802220b8
+original = 0x807f0384
+new = 0x807f0528
+group = "ui"  # field 0x384 -> 0x528 in 80221F08
+
+[[patch]]
+name = "ui_802220c0"
+address = 0x802220c0
+original = 0x807f0384
+new = 0x807f0528
+group = "ui"  # field 0x384 -> 0x528 in 80221F08
+
+[[patch]]
+name = "ui_802220c8"
+address = 0x802220c8
+original = 0x807f0384
+new = 0x807f0528
+group = "ui"  # field 0x384 -> 0x528 in 80221F08
+
+[[patch]]
+name = "ui_802220d0"
+address = 0x802220d0
+original = 0x807f0384
+new = 0x807f0528
+group = "ui"  # field 0x384 -> 0x528 in 80221F08
+
+[[patch]]
+name = "ui_802220dc"
+address = 0x802220dc
+original = 0x801f0390
+new = 0x801f0534
+group = "ui"  # field 0x390 -> 0x534 in 80221F08
+
+[[patch]]
+name = "ui_80222120"
+address = 0x80222120
+original = 0x93bf0390
+new = 0x93bf0534
+group = "ui"  # field 0x390 -> 0x534 in 80221F08
+
+[[patch]]
+name = "ui_80222124"
+address = 0x80222124
+original = 0x801f0390
+new = 0x801f0534
+group = "ui"  # field 0x390 -> 0x534 in 80221F08
+
+[[patch]]
+name = "ui_80222140"
+address = 0x80222140
+original = 0x807f0390
+new = 0x807f0534
+group = "ui"  # field 0x390 -> 0x534 in 80221F08
+
+[[patch]]
+name = "ui_80222160"
+address = 0x80222160
+original = 0x807f0390
+new = 0x807f0534
+group = "ui"  # field 0x390 -> 0x534 in 80221F08
+
+[[patch]]
+name = "ui_80222168"
+address = 0x80222168
+original = 0x937f037c
+new = 0x937f0520
+group = "ui"  # field 0x37c -> 0x520 in 80221F08
+
+[[patch]]
+name = "ui_80222184"
+address = 0x80222184
+original = 0x807f0390
+new = 0x807f0534
+group = "ui"  # field 0x390 -> 0x534 in 80221F08
+
+[[patch]]
+name = "ui_8022218c"
+address = 0x8022218c
+original = 0x937f037c
+new = 0x937f0520
+group = "ui"  # field 0x37c -> 0x520 in 80221F08
+
+[[patch]]
+name = "ui_80222240"
+address = 0x80222240
+original = 0x807e0384
+new = 0x807e0528
+group = "ui"  # field 0x384 -> 0x528 in 80222218
+
+[[patch]]
+name = "ui_80222254"
+address = 0x80222254
+original = 0x901e0384
+new = 0x901e0528
+group = "ui"  # field 0x384 -> 0x528 in 80222218
+
+[[patch]]
+name = "ui_80222258"
+address = 0x80222258
+original = 0x807e0388
+new = 0x807e052c
+group = "ui"  # field 0x388 -> 0x52c in 80222218
+
+[[patch]]
+name = "ui_8022226c"
+address = 0x8022226c
+original = 0x901e0388
+new = 0x901e052c
+group = "ui"  # field 0x388 -> 0x52c in 80222218
+
+[[patch]]
+name = "ui_80222270"
+address = 0x80222270
+original = 0x807e038c
+new = 0x807e0530
+group = "ui"  # field 0x38c -> 0x530 in 80222218
+
+[[patch]]
+name = "ui_80222284"
+address = 0x80222284
+original = 0x901e038c
+new = 0x901e0530
+group = "ui"  # field 0x38c -> 0x530 in 80222218
+
+[[patch]]
+name = "ui_80222288"
+address = 0x80222288
+original = 0x807e0390
+new = 0x807e0534
+group = "ui"  # field 0x390 -> 0x534 in 80222218
+
+[[patch]]
+name = "ui_8022229c"
+address = 0x8022229c
+original = 0x901e0390
+new = 0x901e0534
+group = "ui"  # field 0x390 -> 0x534 in 80222218
+
+[[patch]]
+name = "ui_8022231c"
+address = 0x8022231c
+original = 0x90dd0370
+new = 0x90dd0514
+group = "ui"  # field 0x370 -> 0x514 in 802222D4
+
+[[patch]]
+name = "ui_80222320"
+address = 0x80222320
+original = 0x90dd0374
+new = 0x90dd0518
+group = "ui"  # field 0x374 -> 0x518 in 802222D4
+
+[[patch]]
+name = "ui_80222324"
+address = 0x80222324
+original = 0x901d0378
+new = 0x901d051c
+group = "ui"  # field 0x378 -> 0x51c in 802222D4
+
+[[patch]]
+name = "ui_80222328"
+address = 0x80222328
+original = 0x90dd037c
+new = 0x90dd0520
+group = "ui"  # field 0x37c -> 0x520 in 802222D4
+
+[[patch]]
+name = "ui_80222330"
+address = 0x80222330
+original = 0x93dd0380
+new = 0x93dd0524
+group = "ui"  # field 0x380 -> 0x524 in 802222D4
+
+[[patch]]
+name = "ui_80222334"
+address = 0x80222334
+original = 0x90dd0384
+new = 0x90dd0528
+group = "ui"  # field 0x384 -> 0x528 in 802222D4
+
+[[patch]]
+name = "ui_80222338"
+address = 0x80222338
+original = 0x90dd0388
+new = 0x90dd052c
+group = "ui"  # field 0x388 -> 0x52c in 802222D4
+
+[[patch]]
+name = "ui_8022233c"
+address = 0x8022233c
+original = 0x90dd0390
+new = 0x90dd0534
+group = "ui"  # field 0x390 -> 0x534 in 802222D4
+
+[[patch]]
+name = "ui_80222340"
+address = 0x80222340
+original = 0x90dd038c
+new = 0x90dd0530
+group = "ui"  # field 0x38c -> 0x530 in 802222D4
+
+[[patch]]
+name = "ui_80222348"
+address = 0x80222348
+original = 0x90dd0394
+new = 0x90dd0538
+group = "ui"  # field 0x394 -> 0x538 in 802222D4
+
+[[patch]]
+name = "ui_8022234c"
+address = 0x8022234c
+original = 0x90dd0398
+new = 0x90dd053c
+group = "ui"  # field 0x398 -> 0x53c in 802222D4
+
+
+# The main Item List window (class vtable 0x804D1688, created by 0x8027AD5C, constructor 0x8027AEDC) is built for 36 rows
+# (found with the G2j dump: object 0x80DB7410 has used rows 36 and maximum rows 36 at +0x72 and +0x76). Both 36s become 45:
+# the layout constant handed to 0x80267F9C and the row count handed to the base constructor 0x802683F4.
+[[patch]]
+name = "ui_item_list_rows_layout"
+address = 0x8027ad6c
+original = 0x38800024
+new = 0x3880002e
+group = "ui"
+
+[[patch]]
+name = "ui_item_list_rows"
+address = 0x8027aee8
+original = 0x38a00024
+new = 0x38a0002e
+group = "ui"
