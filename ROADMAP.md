@@ -38,7 +38,7 @@ All of it is experimental and was built on pre:burst `0ba8b3b`.
 |---|---|
 | The bank shows no meseta | Fixed in our copy, ready to offer |
 | Episode 2 floors 5 to 9 crash while loading | v0.1.0 crashes too (floors 5 and 7 tried). Cause not known |
-| GameCube saves show as damaged | The port reads the numbers in PC byte order. Not fixed |
+| GameCube saves show as damaged | pre:burst reads and writes them since 2026-12-30. We still have to try it with RtR characters |
 
 ## Next
 
@@ -73,7 +73,7 @@ All of it is experimental and was built on pre:burst `0ba8b3b`.
 
 **Menus and saves**
 
-- Load GameCube and Dolphin saves without changing the original card.
+- Try pre:burst's new GameCube and Dolphin saves with RtR characters and full Item Packs.
 - Saving that never pauses the game.
 - "Party" in place of "Team" where it means the people in one room.
 - A "Quit game" choice on the title screen, and first-start screens that make sense on a PC.
@@ -90,7 +90,7 @@ All of it is experimental and was built on pre:burst `0ba8b3b`.
 4. How do you like to get changes: small pull requests to `staging`, or something else?
 5. How did you do Pioneer 2's reflections, and can the same be used in other areas?
 6. What do you plan for Episode 4? Where would its models, maps and quests come from, so that nobody has to share game files?
-7. Are you working on GameCube saves or the Episode 2 crash?
+7. Are you working on the Episode 2 crash?
 8. How should mods such as RtR plug in, so that your updates don't break them?
 
 ## Where to report things
